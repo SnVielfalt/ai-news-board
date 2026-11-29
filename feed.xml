@@ -13,6 +13,19 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>第6号　政府の有識者会議、AI法改正の骨子をまとめる　高性能AIの事業者に報告義務と罰則</title>
+      <description>政府の有識者会議は27日、AI法の改正に向けて、高性能AIの事業者に安全対策と重大な事故の報告を義務づけ、国の命令に従わない場合は罰則を科す骨子をまとめました。機械学習ポテンシャルでは、速度を優先した汎用モデルILMlipが、コードと学習済みモデルを付けてarXivに出ています。
+
+記事一覧: https://snvielfalt.github.io/ai-news-board/#2026-11-30
+音声：VOICEVOX:四国めたん、VOICEVOX:ずんだもん</description>
+      <link>https://snvielfalt.github.io/ai-news-board/#2026-11-30</link>
+      <guid isPermaLink="false">2026-11-30</guid>
+      <pubDate>Mon, 30 Nov 2026 07:00:00 +0900</pubDate>
+      <enclosure url="https://snvielfalt.github.io/ai-news-board/audio/2026-11-30.mp3" length="1537322" type="audio/mpeg"/>
+      <itunes:duration>192</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>第5号　OpenAIの非公開モデル、行列積の指数は9/4だとする証明を公開</title>
       <description>OpenAIは24日、社内の未公開モデルが書いた数学の原稿9本を公開し、その中に行列積の計算量の指数がちょうど9/4だとする証明が含まれていました。NVIDIAでは23日、取締役会がジェンスン・フアン氏を社長・CEOに復帰させ、暫定CEOだったCFOのコレット・クレス氏はCFOに専念します。
 
