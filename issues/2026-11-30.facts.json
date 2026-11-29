@@ -1,0 +1,271 @@
+{
+  "issue": "2026-11-30",
+  "checkedAt": "2026-11-30",
+  "claims": [
+    {
+      "item": "a1",
+      "claim": "政府は11月27日、有識者会議でAI法改正の骨子（概要）をまとめた。高性能AIの事業者にサイバー攻撃やテロ（生物兵器など）への悪用を防ぐ安全対策と、重大事故の報告を求める",
+      "values": [
+        "2026-11-27",
+        "11",
+        "27"
+      ],
+      "source": "https://www.oanda.jp/lab-education/market_news/kn_2026112701001590/",
+      "evidence": "共同通信の配信（2026年11月27日19時03分）本文冒頭：政府が同日の有識者会議でAI法改正の概要を固めた。安全対策の例として攻撃方法やテロ関連の回答拒否、他社サーバーへの意図しない侵入の防止を挙げる",
+      "selfReport": false
+    },
+    {
+      "item": "a1",
+      "claim": "国はまず是正を勧告し、従わなければ命令、それでも従わない事業者に罰則。対象は国内に一定数の利用者がいる高性能AIの提供事業者で、利用者は対象外。詳しい要件は今後",
+      "values": [],
+      "source": "https://www.oanda.jp/lab-education/market_news/kn_2026112701001590/",
+      "evidence": "共同通信の配信の中盤：勧告→命令→罰則の流れ、対象の要件（国内の一定数の利用者）、利用者は除外、要件の詳細は今後と記載。罰則の種類・金額の記載なし",
+      "selfReport": false
+    },
+    {
+      "item": "a1",
+      "claim": "共同通信と時事通信はOpenAIのChatGPTやAnthropicのClaudeを想定例に挙げる。時事は人工知能戦略専門調査会が27日に骨子をまとめ、早期の国会提出を目指すと報じた（会期の記載なし）",
+      "values": [
+        "27"
+      ],
+      "source": "https://www.nippon.com/ja/articles/-/58130",
+      "evidence": "時事通信の配信（nippon.com、2026年11月27日21時12分）：高性能AI事業者にサイバー攻撃防止と重大事案の報告を義務づけ、命令違反に罰則。ChatGPTやClaudeを想定。改正案を早期にまとめ国会提出を目指す",
+      "selfReport": false
+    },
+    {
+      "item": "a1",
+      "claim": "骨子の案（とりまとめ案）を示したのは人工知能戦略専門調査会の下に10月に設けた制度の在り方検討ワーキンググループ。AI法は2025年5月に成立。事業者は重大な被害を適時に評価し防止措置。国はAISIに技術的調査を指示でき、AISIの人員・予算を拡充し他国に頼らない評価体制を目指す。国会提出を目指す。時事は「早期に」改正案をまとめ国会提出、電波新聞は国会提出を目指す（早期の語なし）",
+      "values": [
+        "10",
+        "10月",
+        "2025"
+      ],
+      "source": "https://dempa-digital.com/article/732182",
+      "evidence": "電波新聞デジタル（2026年11月29日掲載）本文：27日の有識者会議でとりまとめ案。WGは10月に調査会の下に設置。AISIへの調査指示と体制拡充。AI法は2025年5月成立・9月全面施行",
+      "selfReport": false
+    },
+    {
+      "item": "a1",
+      "claim": "11月18日付の「とりまとめ骨子（案）」：既存法で対応する方針を維持し新規律は高リスクの限られた場面に。開発や利活用そのものの規制は妥当でない。国内で一定程度使われる海外事業者も対象。他社AIを組み込む事業者に上流と同じ義務を一律に課すことは慎重に検討。罰則は行為を直接罰しない間接的な罰則",
+      "values": [
+        "11",
+        "18",
+        "11月18日"
+      ],
+      "source": "https://www8.cao.go.jp/cstp/ai/ai_expert_wg/seido_3kai/shiryo1.pdf",
+      "evidence": "内閣府PDF（令和8年11月18日、人工知能戦略専門調査会 制度の在り方検討WG）の基本的な考え方・対象事業者・罰則の節",
+      "selfReport": false
+    },
+    {
+      "item": "a2",
+      "claim": "ILMlipの論文は2026年11月24日23:29 UTC（日本時間11月25日）に投稿。著者はJonas HänserothとChristian Dreßler",
+      "values": [
+        "2026-11-25",
+        "2026",
+        "11",
+        "25"
+      ],
+      "source": "https://arxiv.org/abs/2611.33538",
+      "evidence": "要旨ページのSubmission history：Tue, 24 Nov 2026 23:29:41 UTC。+9時間で日本時間2026-11-25 08:29",
+      "selfReport": false
+    },
+    {
+      "item": "a2",
+      "claim": "ASEを通して1枚のGPUで、MACE（medium）などより最大で約1000倍（10^3倍）、NEP89とDPA-4.1Cより最大5倍速い（著者らの説明。比べる相手はMACE medium、NEP89、DPA-4.1C）",
+      "values": [
+        "1000",
+        "10^3",
+        "5",
+        "5倍",
+        "89",
+        "4.1",
+        "1"
+      ],
+      "source": "https://arxiv.org/abs/2611.33538",
+      "evidence": "要旨：up to about 10^3 times faster than message-passing potentials such as MACE (medium), up to five times faster than NEP89 and DPA-4.1C, through ASE on one GPU。1000は10^3を書き直したもの",
+      "selfReport": true
+    },
+    {
+      "item": "a2",
+      "claim": "2026年11月時点のMatbench Discovery首位はF1 0.935、パラメータ9.9×10^7、学習3,600 GPU時間（3.6千）",
+      "values": [
+        "2026",
+        "11",
+        "0.935",
+        "9.9",
+        "10",
+        "7",
+        "3600",
+        "3,600"
+      ],
+      "source": "https://arxiv.org/abs/2611.33538",
+      "evidence": "要旨冒頭：current leader as of November 2026, F1 0.935, 9.9×10^7 parameters, 3.6 thousand GPU-hours",
+      "selfReport": false
+    },
+    {
+      "item": "a2",
+      "claim": "6つの大きさ、パラメータ1.4×10^5〜2.8×10^7、F1は0.75〜0.91、最大モデルは首位と0.03以内。6材料で微調整したSモデルは微調整MACEの力の誤差に近づき、fcc銅で約50 ns/原子/ステップ",
+      "values": [
+        "6",
+        "1.4",
+        "10",
+        "5",
+        "2.8",
+        "7",
+        "0.75",
+        "0.91",
+        "0.03",
+        "50"
+      ],
+      "source": "https://arxiv.org/abs/2611.33538",
+      "evidence": "要旨：Six sizes 1.4×10^5 to 2.8×10^7 parameters; F1 0.75 to 0.91; largest within 0.03 of leader; fine-tuned to six materials, size-S close to fine-tuned MACE, about 50 ns per atom and step (Cu fcc)",
+      "selfReport": true
+    },
+    {
+      "item": "a2",
+      "claim": "学習データはOMat24、sAlex、MPtrj、MatPES（PBEとr2SCAN）、OMol25、SOLID-ACID-0",
+      "values": [
+        "24",
+        "2",
+        "25",
+        "0"
+      ],
+      "source": "https://raw.githubusercontent.com/jhaens/ilmlip/main/README.md",
+      "evidence": "README の Features：Pretrained models … OMat24, sAlex, MPtrj; MatPES at PBE and r2SCAN; OMol25; SOLID-ACID-0",
+      "selfReport": false
+    },
+    {
+      "item": "a2",
+      "claim": "公開状況：コードとモデルファイルはGitHubで公開、PolyForm Noncommercial License 1.0.0（非商用は無料、商用は著者に相談）。学習データは各自のライセンス",
+      "values": [
+        "1.0.0",
+        "1",
+        "0"
+      ],
+      "source": "https://raw.githubusercontent.com/jhaens/ilmlip/main/README.md",
+      "evidence": "README の License 節：Code and model files are free for noncommercial use under the PolyForm Noncommercial License 1.0.0。要旨にも実装がGitHubにあると記載",
+      "selfReport": false
+    },
+    {
+      "item": "a2",
+      "claim": "必要な環境：ASE（GPUはJAX、CPUはC++エンジン）とLAMMPSでMD。速度の図はNVIDIA B200 1枚とIntel Core Ultra 5 125UのCPU 2コア。学習は1枚のGPUから。全重み・LoRAで微調整",
+      "values": [
+        "200",
+        "1",
+        "2",
+        "5"
+      ],
+      "source": "https://raw.githubusercontent.com/jhaens/ilmlip/main/README.md",
+      "evidence": "README の速度図の注記（one NVIDIA B200、two performance cores）と Features（JAX on a GPU, C++ engine on a CPU, LAMMPS; Training from scratch on one GPU; all weights, LoRA）",
+      "selfReport": false
+    },
+    {
+      "item": "a3",
+      "claim": "Kiem、Berlijnらの論文は2026年11月24日23:41 UTC（日本時間11月25日）投稿。機械学習で第一原理計算を不規則スピン・フェルミオン模型にくりこみ、数百万の非等価な長距離交換相互作用を予測。SbドープMnTeで交替磁性はSb約25%まで",
+      "values": [
+        "2026-11-25",
+        "11",
+        "25"
+      ],
+      "source": "https://arxiv.org/abs/2611.33544",
+      "evidence": "Submission history：Tue, 24 Nov 2026 23:41:02 UTC（+9時間で日本時間2026-11-25 08:41）。要旨：millions of inequivalent long-range exchange couplings; altermagnetism persists up to about 25% Sb; disorder broadening as a new factor controlling spin selectivity",
+      "selfReport": true
+    },
+    {
+      "item": "a3",
+      "claim": "10ページ、図8枚、分類はcond-mat.mtrl-sci、dis-nn、str-el",
+      "values": [
+        "10",
+        "8"
+      ],
+      "source": "https://arxiv.org/abs/2611.33544",
+      "evidence": "要旨ページの Comments：10 pages, 8 figures。Subjects 欄",
+      "selfReport": false
+    },
+    {
+      "item": "a3",
+      "claim": "公開状況：要旨ページにコード・データの公開の記載なし（未確認）。必要な環境も要旨ページに記載なし",
+      "values": [],
+      "source": "https://arxiv.org/abs/2611.33544",
+      "evidence": "要旨ページの Code, Data and Media 欄に著者のリポジトリへのリンクなし。本文は読めていない",
+      "selfReport": false
+    },
+    {
+      "item": "a4",
+      "claim": "PerovAgentの論文は2026年11月25日投稿。CsPbBr3表面で独立した10回の探索、35の原理のうち19が前向きの（その後の新たな）検証で支持、うち7が交絡の監査も通過。アルキニルホスホネートの原理はDFTで再現",
+      "values": [
+        "2026-11-25",
+        "11",
+        "25",
+        "3",
+        "10",
+        "35",
+        "19",
+        "7"
+      ],
+      "source": "https://arxiv.org/abs/2611.33913",
+      "evidence": "Submission history：Wed, 25 Nov 2026 07:33:00 UTC。要旨：ten independent campaigns on CsPbBr3 surfaces; Of 35 formulated principles, 19 were prospectively supported, of which seven also passed the confound audit",
+      "selfReport": true
+    },
+    {
+      "item": "a4",
+      "claim": "公開状況：要旨ページにコード公開の記載なし（未確認）。必要な環境も要旨ページに記載なし",
+      "values": [],
+      "source": "https://arxiv.org/abs/2611.33913",
+      "evidence": "要旨ページに著者のリポジトリへのリンクなし。本文は読めていない",
+      "selfReport": false
+    },
+    {
+      "item": "a5",
+      "claim": "FTは11月26日（木）、NVIDIAが取引先にマレーシア・シンガポール・タイ・インドネシアの4か国へのサーバー出荷を止めるよう伝えたと報道。情報源は3人。一時的か不明。DellとSupermicroが買い手に伝えた",
+      "values": [
+        "2026-11-26",
+        "11",
+        "26",
+        "4",
+        "3"
+      ],
+      "source": "https://www.investing.com/news/stock-market-news/nvidia-halts-server-shipments-to-four-southeast-asian-countries-ft-reports-5053574",
+      "evidence": "ロイター配信（日付行 Nov 26 (Reuters)、Investing.com 2026年11月27日掲載）：FTが木曜に報道、three people familiar、unclear whether temporary",
+      "selfReport": false
+    },
+    {
+      "item": "a5",
+      "claim": "前の週に発効した米国の規制は東南アジア数か国への先端チップ出荷に輸出許可を求める。規則はフアン氏の辞任の数日後に公表。取締役会は11月23日にフアン氏をCEOに戻した。3社はすぐにコメントせず",
+      "values": [
+        "11",
+        "23"
+      ],
+      "source": "https://www.investing.com/news/stock-market-news/nvidia-halts-server-shipments-to-four-southeast-asian-countries-ft-reports-5053574",
+      "evidence": "同記事の後半：new US curbs took effect the previous week; rule published days after Huang resigned; board reinstated Huang on Nov 23; did not immediately respond",
+      "selfReport": false
+    },
+    {
+      "item": "u1",
+      "claim": "quacc 1.11.0 は PyPI に 2026-11-29 15:45 UTC（日本時間 2026-11-30）に公開",
+      "values": [
+        "2026-11-30",
+        "1.11.0",
+        "1.11",
+        "0"
+      ],
+      "source": "https://pypi.org/pypi/quacc/1.11.0/json",
+      "evidence": "PyPI の JSON の upload_time：2026-11-29T15:45:01（UTC）。日本時間では11月30日0時45分",
+      "selfReport": false
+    },
+    {
+      "item": "u1",
+      "claim": "1.11.0：VASP推奨PBEポテンシャル（potpaw.64、2026年10月から）の設定、ENCUT 650 eV・D4分散補正のRosenSet系プリセットを追加。BaderとChargemolの解析は既定で行わない（オプトイン）",
+      "values": [
+        "2026",
+        "10",
+        "64",
+        "650",
+        "4"
+      ],
+      "source": "https://raw.githubusercontent.com/Quantum-Accelerators/quacc/main/CHANGELOG.md",
+      "evidence": "CHANGELOG の [1.11.0] 節 Added と Changed",
+      "selfReport": false
+    }
+  ]
+}
