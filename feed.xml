@@ -13,6 +13,19 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>第7号　Anthropic、研究用Claudeが見つけた格子問題の量子アルゴリズムを証明付きで公開</title>
+      <description>Anthropicは11月30日（米国時間）、社内の研究用Claudeが見つけたとする格子問題の論文4本と、Lean 4で書いた証明を公開しました。AWSは年次イベントre:Inventで、総パラメータ1.1兆の重み公開モデルErgoを発表しています。
+
+記事一覧: https://snvielfalt.github.io/ai-news-board/#2026-12-03
+音声：VOICEVOX:四国めたん、VOICEVOX:ずんだもん</description>
+      <link>https://snvielfalt.github.io/ai-news-board/#2026-12-03</link>
+      <guid isPermaLink="false">2026-12-03</guid>
+      <pubDate>Thu, 03 Dec 2026 07:00:00 +0900</pubDate>
+      <enclosure url="https://snvielfalt.github.io/ai-news-board/audio/2026-12-03.mp3" length="1478768" type="audio/mpeg"/>
+      <itunes:duration>185</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>第6号　政府の有識者会議、AI法改正の骨子をまとめる　高性能AIの事業者に報告義務と罰則</title>
       <description>政府の有識者会議は27日、AI法の改正に向けて、高性能AIの事業者に安全対策と重大な事故の報告を義務づけ、国の命令に従わない場合は罰則を科す骨子をまとめました。機械学習ポテンシャルでは、速度を優先した汎用モデルILMlipが、コードと学習済みモデルを付けてarXivに出ています。
 
