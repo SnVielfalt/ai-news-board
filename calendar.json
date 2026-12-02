@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "events": [
     {
       "id": "osakad3y27",
@@ -90,6 +90,15 @@
       "note": "沖縄科学技術大学院大学（OIST）。参加登録は締切済み",
       "url": "https://www.oist.jp/conference/bridging-theoretical-and-experimental-frontiers-quantum-materials",
       "checked": "2026-11-30"
+    },
+    {
+      "id": "issp-lec27",
+      "date": "2027-01-31",
+      "kind": "開催",
+      "title": "東京大学物性研究所 一般講演会「AIは物質を作れるか？ -賢くて不器用なAI-」",
+      "note": "14時30分〜16時。柏の葉キャンパス駅前サテライトとオンライン（Zoom）。参加無料、事前申込制",
+      "url": "https://prtimes.jp/main/html/rd/p/000000012.000088291.html",
+      "checked": "2026-12-03"
     },
     {
       "id": "jps27s-gaiyou",

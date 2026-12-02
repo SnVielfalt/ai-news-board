@@ -1,0 +1,314 @@
+{
+  "issue": "2026-12-03",
+  "checkedAt": "2026-12-03",
+  "claims": [
+    {
+      "item": "a1",
+      "claim": "Anthropicは2026年11月30日（米国時間、市場の取引終了後）に格子暗号の理論論文4本を公開。主論文は Galactic quasi-polynomial quantum algorithms for integral and module lattices。社内の研究用Claudeモデルが発見し、モデル名は非公表",
+      "values": [
+        "2026-11-30",
+        "11",
+        "30",
+        "4"
+      ],
+      "source": "https://247wallst.com/investing/2026/12/01/anthropic-says-unreleased-claude-models-found-a-theoretical-attack-on-post-quantum-encryption/",
+      "evidence": "24/7 Wall St.（2026年12月1日 8:53 ET）冒頭：Anthropic published four theoretical papers after market close on November 30; discovered by an internal research Claude model, which Anthropic hasn't named",
+      "selfReport": false
+    },
+    {
+      "item": "a1",
+      "claim": "READMEによると、結果は社内の研究用Claudeモデルが発見し、Lean 4による形式化はAIモデルが書いた。4本の論文（主論文、近似SVPからSIS・LWEへの帰着、双対攻撃の逆、GapSVPからの公開鍵暗号）。ライセンスはApache 2.0",
+      "values": [
+        "4",
+        "2.0"
+      ],
+      "source": "https://raw.githubusercontent.com/anthropics/formal-math/main/lattices/README.md",
+      "evidence": "README冒頭（discovered by an internal research Claude model. The formalization was written by AI models）、The papers の表、末尾の License 節（Apache 2.0）",
+      "selfReport": false
+    },
+    {
+      "item": "a1",
+      "claim": "形式化で主定理132件と、中間の定理・注意・詳細な形190件をComparatorで照合。引用した既存の定理も形式化し、予想を仮定しない。検証は12コア・メモリ12 GB・ディスク21 GBで1時間あまり（必要な環境）。Leanの文が論文と同じ意味かは読者が判断し、AIの読み手が本文と比べた",
+      "values": [
+        "132",
+        "190",
+        "12",
+        "21",
+        "1"
+      ],
+      "source": "https://raw.githubusercontent.com/anthropics/formal-math/main/lattices/README.md",
+      "evidence": "README の What is formalized の表（The main theorems: 132 statements／Intermediate theorems, remarks and detailed forms: 190 statements）と How to check it 節（a little over an hour on 12 cores, with 12 GB of memory and 21 GB of disk）、What a reader has to trust の段落",
+      "selfReport": false
+    },
+    {
+      "item": "a1",
+      "claim": "公開状況：Leanの形式化と論文PDFはGitHubのリポジトリで公開（Apache 2.0）。発見に使ったモデルは非公開（README と24/7 Wall St.でモデル名非公表）",
+      "values": [],
+      "source": "https://raw.githubusercontent.com/anthropics/formal-math/main/lattices/README.md",
+      "evidence": "README の The papers の表に papers/ のPDFへのリンク、License 節に Apache 2.0",
+      "selfReport": false
+    },
+    {
+      "item": "a1",
+      "claim": "主論文の要旨：整数格子の双対で離散ガウス分布をサンプルする量子的な手続きが主な道具。2のべき乗の円分体環上の多重対数の階数のモジュール格子で、SVP・SIVP・CVPを次元に比例する因子で近似、短い秘密と誤差のModule-LWEのランダムな問題を解く、NTRU格子で鍵を含む部分加群を見つける。galacticで、ML-KEMとML-DSAのパラメータでは実用的でない。主論文は283ページ",
+      "values": [
+        "2",
+        "283"
+      ],
+      "source": "https://raw.githubusercontent.com/anthropics/formal-math/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
+      "evidence": "主論文PDFの1ページ目の Abstract（power-of-two cyclotomic rings, polylogarithmic rank, approximate SVP, SIVP and CVP within a factor linear in the dimension, search Module-LWE, NTRU, galactic, not practical for ML-KEM and ML-DSA）。pdfinfo で Pages: 283",
+      "selfReport": false
+    },
+    {
+      "item": "a1",
+      "claim": "ML-KEM-512（n = 256）に当てはめると、Remark 23.9により一部の標本の問題で格子の階数（Z上）が2の10400乗を超える",
+      "values": [
+        "512",
+        "10400",
+        "2"
+      ],
+      "source": "https://raw.githubusercontent.com/anthropics/formal-math/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
+      "evidence": "主論文の Overview の Parameter sets の項（49ページ付近）と Section 12 の Parameter sets of ML-KEM and ML-DSA：some sampling instances have rank over Z greater than 2^10400",
+      "selfReport": false
+    },
+    {
+      "item": "a1",
+      "claim": "古典計算機での攻撃の改善はなく、構造のない格子には効かない",
+      "values": [],
+      "source": "https://cryptobriefing.com/anthropic-faster-attacks-lattice-encryption/",
+      "evidence": "Crypto Briefing（2026年12月2日）：the findings show no improvement to classical attacks, and do nothing against unstructured lattices",
+      "selfReport": false
+    },
+    {
+      "item": "a1",
+      "claim": "Anthropicは公開前に外部の暗号研究者と米政府に原稿を共有。21人の研究者からなるCIRGが11月30日に声明を出し、攻撃は既知の最良の攻撃よりはるかに多くの計算を要するとし、耐量子暗号への移行継続を勧めた",
+      "values": [
+        "21",
+        "11",
+        "30"
+      ],
+      "source": "https://247wallst.com/investing/2026/12/01/anthropic-says-unreleased-claude-models-found-a-theoretical-attack-on-post-quantum-encryption/",
+      "evidence": "24/7 Wall St. の Cryptographer assessment と Anthropic's view の段落：a panel of 21 researchers issued a statement on November 30; vastly more computation than the best previously known attacks; shared drafts with outside cryptographers and the U.S. government",
+      "selfReport": false
+    },
+    {
+      "item": "a2",
+      "claim": "Elabid、Kühne、Cangiの論文は2026年11月27日（UTC）にarXivへ投稿。cond-mat.mtrl-sci（physics.comp-phにも）",
+      "values": [
+        "2026-11-27",
+        "11",
+        "27"
+      ],
+      "source": "https://arxiv.org/abs/2611.36958",
+      "evidence": "要旨ページの Submission history：Fri, 27 Nov 2026 06:23:38 UTC。Subjects 欄",
+      "selfReport": false
+    },
+    {
+      "item": "a2",
+      "claim": "事前学習済みMALAモデルの密度を、Quantum ESPRESSOの原子密度の重ね合わせの初期値と比較（アルミニウムとホウ素の単位胞、空孔あり含む）。MALAの密度はどの場合も収束した価電子密度に近いが、ホウ素空孔の近くで誤差が大きい。収束密度からの再始動による反復の減り方のかなりの部分を取り戻し、空孔なしのほうが効果が大きい。最終自由エネルギーはほぼ同じ。転移性のあるモデルの動機になると著者ら",
+      "values": [],
+      "source": "https://arxiv.org/abs/2611.36958",
+      "evidence": "要旨（Abstract）全体の内容。具体的な反復回数は要旨にない",
+      "selfReport": true
+    },
+    {
+      "item": "a2",
+      "claim": "公開状況：要旨ページにコード・データ公開の記載なし（未確認）。必要な環境：Quantum ESPRESSOを使う。計算機の記載は要旨ページになし",
+      "values": [],
+      "source": "https://arxiv.org/abs/2611.36958",
+      "evidence": "要旨ページに論文固有のリポジトリへのリンクなし。本文（HTML・PDF）はアクセス制限で読めていない",
+      "selfReport": false
+    },
+    {
+      "item": "a3",
+      "claim": "Amazonは2026年12月1日にErgoを発表。FMRが開発。MoEで総パラメータ1.1兆、1トークンあたり550億が働く。文脈長100万トークン、最大出力128K",
+      "values": [
+        "2026-12-01",
+        "12",
+        "1",
+        "1.1",
+        "550",
+        "100",
+        "128"
+      ],
+      "source": "https://www.aboutamazon.com/amazon-ergo",
+      "evidence": "Amazon の発表ページ（December 1, 2026）の概要：1.1 trillion total parameters and 55 billion active per token; 1 million token context; 128K max output",
+      "selfReport": true
+    },
+    {
+      "item": "a3",
+      "claim": "公開状況：重みはHugging Faceで公開。ライセンスはAmazon Ergo Open-Weights License（無料、利用規定のもとで実行・微調整・改変・再配布・商用利用可）",
+      "values": [],
+      "source": "https://www.aboutamazon.com/amazon-ergo",
+      "evidence": "Amazon の発表ページの License と Weights の記述（available for download on Hugging Face）",
+      "selfReport": false
+    },
+    {
+      "item": "a3",
+      "claim": "Bedrockの料金は入力100万トークンあたり1ドル、キャッシュ入力0.03ドル、出力3ドル。Trainium3で毎秒400トークン超、Trainium3SRのTurboで毎秒2,200トークン、Turboは限定プレビューで料金は後日",
+      "values": [
+        "100",
+        "1",
+        "3",
+        "0.03",
+        "400",
+        "2200",
+        "3"
+      ],
+      "source": "https://www.aboutamazon.com/amazon-ergo",
+      "evidence": "Amazon の発表ページの Pricing と Speed の節",
+      "selfReport": true
+    },
+    {
+      "item": "a3",
+      "claim": "同社の表：DeepSWE 74.2%（Kimi K3.1 Pro 77.9%、Opus 5.5 71.3%）。Terminal-Bench Science 0.1 は21.3（GPT-6 Astra 67.9、Opus 5.5 61.2、ともに60を超える）。AI SWE 65.4（Opus 5.5 85.3、GPT-6 Astra 80.8）。pass@1",
+      "values": [
+        "74.2",
+        "3.1",
+        "77.9",
+        "5.5",
+        "71.3",
+        "0.1",
+        "21.3",
+        "6",
+        "67.9",
+        "61.2",
+        "60",
+        "65.4",
+        "85.3",
+        "80.8",
+        "1"
+      ],
+      "source": "https://www.aboutamazon.com/amazon-ergo",
+      "evidence": "Amazon の発表ページのベンチマークの表（DeepSWE pass@1、Terminal-Bench Science 0.1 pass@1、FMR-Bench AI SWE）",
+      "selfReport": true
+    },
+    {
+      "item": "a3",
+      "claim": "必要な環境：BedrockのAPIで利用可能、自前ではSGLangかvLLMで動く。必要なGPUの台数は発表ページに記載なし",
+      "values": [],
+      "source": "https://www.aboutamazon.com/amazon-ergo",
+      "evidence": "Amazon の発表ページ：run on your own hardware using SGLang or vLLM with day-one support。ハードウェア要件の記載なし",
+      "selfReport": false
+    },
+    {
+      "item": "a3",
+      "claim": "DeSantis氏はBedrockの料金は導入時だけのものではないと述べ、Matt Wood氏は公開ベンチマークのすべてで1位である必要は感じないと話した。同社は社内の技術的な問題から作った非公開のテストを重視、Wood氏は市販GPUでは同じ速さは出ないと説明",
+      "values": [
+        "1"
+      ],
+      "source": "https://www.geekwire.com/2026/amazon-shifts-ai-strategy-with-new-open-weights-ergo-model-and-faster-trainium3sr-system/",
+      "evidence": "GeekWire（2026年12月1日）の料金の段落、Matt Wood の引用（We do not feel the need to be at the number one on all of these public benchmarks）、社内テストと市販GPUについての段落",
+      "selfReport": false
+    },
+    {
+      "item": "a4",
+      "claim": "電気通信大学とJSTは2026年12月1日に発表。加治佐貴大特任助教。NeurIPS 2026（12月6日〜12日、シドニー）で発表。JST ERATOの支援",
+      "values": [
+        "2026-12-01",
+        "12",
+        "1",
+        "2026",
+        "6"
+      ],
+      "source": "https://www.jst.go.jp/pr/announce/20261201/index.html",
+      "evidence": "JST の共同発表ページ（2026年12月1日）の冒頭と発表先の項",
+      "selfReport": false
+    },
+    {
+      "item": "a4",
+      "claim": "従来はおよそ20通りの測定方向が要るとされる場面で6通り、光子損失（σ = 0.9）の雑音を加えた条件で、反復最尤推定では干渉縞がほぼ消え、この手法では保たれた。2つの山までは再現しきれない。精度の数値は記載なし。シミュレーションのみで実験データは今後。2つの光のモードの猫状態",
+      "values": [
+        "20",
+        "6",
+        "0.9",
+        "2"
+      ],
+      "source": "https://www.uec.ac.jp/news/newsrelease/2026/20261201_8081.html",
+      "evidence": "電通大のニュースリリース本文の研究成果の節と今後の課題の節",
+      "selfReport": true
+    },
+    {
+      "item": "a4",
+      "claim": "公開状況：発表文にコード公開の記載なし（未確認）。必要な環境：発表文に記載なし",
+      "values": [],
+      "source": "https://www.uec.ac.jp/news/newsrelease/2026/20261201_8081.html",
+      "evidence": "電通大とJSTの発表文の全体にソフトウェア・計算機の記載がない",
+      "selfReport": false
+    },
+    {
+      "item": "u1",
+      "claim": "quacc 1.12.0 は PyPI に 2026-11-30T23:40 UTC（日本時間 2026-12-01 8時40分）に公開",
+      "values": [
+        "2026-12-01",
+        "1.12.0",
+        "1.12",
+        "0"
+      ],
+      "source": "https://pypi.org/pypi/quacc/1.12.0/json",
+      "evidence": "PyPI の JSON の upload_time：2026-11-30T23:40:03（UTC）。+9時間で日本時間12月1日",
+      "selfReport": false
+    },
+    {
+      "item": "u1",
+      "claim": "1.12.0：INCARの点検機能が四面体法（ISMEAR = -4, -5 など）でガンマ点中心のメッシュを勧め、DFT+Uで ALGO = All を勧める。RosenSet系をNov2026に改名、KSPACING = 0.25",
+      "values": [
+        "2026",
+        "0.25",
+        "4",
+        "5"
+      ],
+      "source": "https://raw.githubusercontent.com/Quantum-Accelerators/quacc/main/CHANGELOG.md",
+      "evidence": "CHANGELOG の [1.12.0] 節 Added と Changed",
+      "selfReport": false
+    },
+    {
+      "item": "u2",
+      "claim": "phonopy 4.13.0 は2026年12月1日（Dec-01-2026）。symfcの penalty でリッジ回帰、一般には勧めない、symfc 1.9以上。設定の誤りはエラーに",
+      "values": [
+        "2026-12-01",
+        "4.13.0",
+        "4.13",
+        "0"
+      ],
+      "source": "https://raw.githubusercontent.com/phonopy/phonopy/develop/doc/changelog.md",
+      "evidence": "doc/changelog.md の Dec-01-2026: Version 4.13.0 節。PyPI の upload_time も 2026-12-01T09:02 UTC",
+      "selfReport": false
+    },
+    {
+      "item": "a1",
+      "claim": "lake build は12コア・12 GB・21 GBで1時間あまり。Comparatorの照合は3設定でおよそ60分・40分・5分、メモリ最大14 GB（環境）。注釈2つは未形式化、計算時間の上限の一部は対数の因子だけ異なる",
+      "values": [
+        "12",
+        "21",
+        "1",
+        "3",
+        "60",
+        "40",
+        "5",
+        "14",
+        "2"
+      ],
+      "source": "https://raw.githubusercontent.com/anthropics/formal-math/main/lattices/README.md",
+      "evidence": "README の How to check it 節（Its three configurations take about 60, 40 and 5 minutes and up to 14 GB of memory）と Not formalized, or formalized weaker than printed 節",
+      "selfReport": false
+    },
+    {
+      "item": "a2",
+      "claim": "収束密度からの再始動による反復の減り方のうち、MALAで得られたのは空孔なしで23.08〜37.50%、空孔ありで16.67%まで（2〜4割程度、23〜38%、17%）",
+      "values": [
+        "23.08",
+        "37.50",
+        "16.67",
+        "23",
+        "38",
+        "17",
+        "2",
+        "4"
+      ],
+      "source": "https://arxiv.org/abs/2611.36958",
+      "evidence": "要旨：captures 23.08--37.50% of those savings in pristine cells and up to 16.67% in cells with vacancies",
+      "selfReport": true
+    }
+  ]
+}

@@ -1,0 +1,216 @@
+{
+  "id": "2026-12-03",
+  "title": "第7号　Anthropic、研究用Claudeが見つけた格子問題の量子アルゴリズムを証明付きで公開",
+  "period": "2026年12月1日〜3日",
+  "published": "2026-12-03",
+  "editorNote": "Anthropicは11月30日（米国時間）、社内の研究用Claudeが見つけたとする格子問題の論文4本と、Lean 4で書いた証明を公開しました。AWSは年次イベントre:Inventで、総パラメータ1.1兆の重み公開モデルErgoを発表しています。",
+  "leadId": "a1",
+  "items": [
+    {
+      "id": "a1",
+      "cat": "AIの研究力",
+      "date": "2026-11-30",
+      "title": "Anthropic、研究用Claudeが見つけた格子問題の量子アルゴリズムを公開　主定理132件をLean 4で機械検証",
+      "summary": "Anthropicは11月30日（米国時間）、社内の研究用Claudeモデルが見つけたとする格子問題の結果を4本の論文にまとめ、証明をLean 4で形式化して公開しました。主論文は、ある種のモジュール格子の問題を準多項式時間で解く量子アルゴリズムです。耐量子暗号の標準ML-KEMとML-DSAの実際のパラメータでは実用にならないと、論文自身が書いています。",
+      "detail": "公開したリポジトリの説明（README）によると、結果は社内の研究用Claudeモデルが見つけ、形式化（証明を計算機で検証できる形に書くこと）もAIモデルが書きました。モデルの名前は明らかにしていません。4本の論文は、主論文「Galactic quasi-polynomial quantum algorithms for integral and module lattices」（283ページ）のほか、近似SVPからSIS・LWEへの帰着、双対攻撃の逆、GapSVPからの公開鍵暗号を扱うものです。ライセンスはApache 2.0です。\n\n主論文の要旨によると、中心となる道具は、整数格子の双対の上で離散ガウス分布から標本をとる量子的な手続きです。これを使い、2のべき乗の円分体の環の上で階数が小さい（多重対数の）モジュール格子について、SVP・SIVP・CVPを次元に比例する因子で近似し、短い秘密と誤差をもつModule-LWEのランダムな問題を解きます。NTRU格子では、鍵を含む部分加群を見つけます。\n\nREADMEによると、論文の主定理132件と、中間の定理や注意など190件の文を、Comparatorという道具でLeanの証明と照合しています。証明に使う既存の定理も形式化してあり、未証明の予想は仮定していないとしています。手元でのビルド（lake build）は、12コア・メモリ12 GB・ディスク21 GBで1時間あまりかかり、Comparatorによる照合は3つの設定でおよそ60分・40分・5分、メモリは最大14 GBを使います。注釈のうち2つは形式化しておらず、計算時間の上限の一部は論文の値と対数の因子だけ違う、とも書いています。Leanの文が論文の文と同じ意味かどうかは読者が判断することで、AIの読み手が本文と比べたとREADMEは書いています。\n\n論文は、この算法を「galactic（実用にならないほど大きな規模でだけ速い）」と呼びます。ML-KEM-512に当てはめると、途中で扱う格子の階数が2の10400乗を超える場面があると書いています。Crypto Briefingによると、古典計算機での攻撃は改善されておらず、構造のない格子には効きません。24/7 Wall St.によると、Anthropicは公開前に外部の暗号研究者と米政府に原稿を渡しました。21人の研究者からなるCryptography Incident Review Group（CIRG）は11月30日、この攻撃はこれまでに知られた最良の攻撃よりはるかに多くの計算を要するとし、耐量子暗号への移行を続けるよう勧める声明を出したと同紙は伝えています。CIRGの声明そのものは、今回は開けていません。",
+      "sources": [
+        {
+          "name": "Anthropic：formal-math リポジトリの lattices の説明（README）",
+          "url": "https://raw.githubusercontent.com/anthropics/formal-math/main/lattices/README.md",
+          "type": "primary"
+        },
+        {
+          "name": "Anthropic：Galactic quasi-polynomial quantum algorithms for integral and module lattices（主論文PDF）",
+          "url": "https://raw.githubusercontent.com/anthropics/formal-math/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
+          "type": "primary"
+        },
+        {
+          "name": "24/7 Wall St.：Anthropic Says Unreleased Claude Models Found a Theoretical Attack on Post-Quantum Encryption",
+          "url": "https://247wallst.com/investing/2026/12/01/anthropic-says-unreleased-claude-models-found-a-theoretical-attack-on-post-quantum-encryption/",
+          "type": "news"
+        },
+        {
+          "name": "Crypto Briefing：Anthropic finds faster quantum attacks on lattice encryption, but only at galactic sizes",
+          "url": "https://cryptobriefing.com/anthropic-faster-attacks-lattice-encryption/",
+          "type": "news"
+        }
+      ],
+      "visual": {
+        "type": "stats",
+        "headline": "AIが書いた形式化で、4本の論文の主定理132件を機械で検証できる形にした",
+        "items": [
+          {
+            "value": "132件",
+            "label": "Leanの証明と照合した主定理",
+            "note": "4本の論文の合計。READMEの説明"
+          },
+          {
+            "value": "190件",
+            "label": "中間の定理や注意など"
+          },
+          {
+            "value": "283ページ",
+            "label": "主論文の長さ"
+          }
+        ]
+      },
+      "access": {
+        "code": "公開",
+        "license": "Apache 2.0",
+        "url": "https://raw.githubusercontent.com/anthropics/formal-math/main/lattices/README.md"
+      },
+      "resources": "Leanのビルドは12コア・メモリ12 GB・ディスク21 GBで1時間あまり、Comparatorの照合はメモリ最大14 GB（READMEの説明）。発見に使ったモデルは公開されていない"
+    },
+    {
+      "id": "a2",
+      "cat": "AI×第一原理計算",
+      "date": "2026-11-27",
+      "title": "機械学習で予測した電子密度を平面波DFTのSCFの初期値に　アルミニウムとホウ素で標準の初期値と比べる",
+      "summary": "Zakaria Elabid氏、Thomas D. Kühne氏、Attila Cangi氏は、事前学習したMALAのモデルが予測した電子密度を、Quantum ESPRESSOの自己無撞着場（SCF）計算の初期値に使う研究をarXivに投稿しました（査読前、11月27日投稿）。どの場合も、原子の密度を重ねる標準の初期値より収束後の密度に近い所から始まったと報告しています。反復の減り方は、空孔のあるセルでは小さくなりました。",
+      "detail": "平面波基底のコーン・シャム密度汎関数理論（DFT）では、SCF計算をどの電子密度から始めるかで、収束までの反復の回数が変わります。Quantum ESPRESSOなどでは、孤立した原子の密度を重ね合わせたものを初期値にするのが標準です。\n\n著者らは、機械学習で電子密度を予測するMALA（Materials Learning Algorithms）の事前学習済みモデルの密度を初期値にして、アルミニウムとホウ素の単位胞で試しました。空孔を含むセルも調べています。要旨によると、MALAの密度は、どの場合も標準の初期値より、収束した価電子の密度に近いものでした。一方で、ホウ素の空孔の近くでは誤差が大きくなりました。\n\n比べる基準として、標準の初期値から収束させた密度をそのまま初期値に使い直したときの反復の減り方をとると、MALAの初期値で得られたのは、空孔のないセルでその23.08〜37.50%、空孔のあるセルでは16.67%まででした。最終的な自由エネルギーは、どちらの初期値でもほぼ同じでした。著者らは、日常のDFT計算向けに、初期値の密度を予測する転移性の高いモデルを作る動機になると書いています。\n\n今回読めたのはarXivの要旨ページだけで、反復の回数そのもの、セルの原子数、汎関数やカットオフなどの計算条件は確かめていません。要旨ページには、コードやデータの公開についての記載はありません。分類はcond-mat.mtrl-sciとphysics.comp-phです。",
+      "sources": [
+        {
+          "name": "arXiv:2611.36958（要旨ページ）",
+          "url": "https://arxiv.org/abs/2611.36958",
+          "type": "primary"
+        }
+      ],
+      "access": {
+        "code": "未確認",
+        "weights": "未確認"
+      },
+      "resources": "Quantum ESPRESSOでの計算が前提。必要な計算機は、今回読んだ要旨ページに記載なし",
+      "visual": {
+        "type": "stats",
+        "headline": "収束した密度で始め直したときの反復の減り方のうち、MALAの初期値で得られたのは、空孔のないセルで2〜4割程度",
+        "items": [
+          {
+            "value": "23〜38%",
+            "label": "空孔のないセル",
+            "note": "23.08〜37.50%。著者らの要旨"
+          },
+          {
+            "value": "17%まで",
+            "label": "空孔のあるセル",
+            "note": "16.67%まで"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a3",
+      "cat": "環境・ツール",
+      "date": "2026-12-01",
+      "title": "Amazon、総パラメータ1.1兆の重み公開モデルErgoを発表　科学の作業を試すベンチマークでは21.3",
+      "summary": "Amazonは12月1日、コーディングとAIエージェント向けの言語モデルErgoを発表し、重みをHugging Faceで公開しました。総パラメータは1.1兆、1トークンごとに使うのは550億の専門家混合（MoE）型です。Amazon Bedrockでの料金は、入力100万トークンあたり1ドル、出力3ドルです。",
+      "detail": "同社の発表によると、Ergoは同社のFrontier Model Research（FMR）が開発しました。文脈長は100万トークン、出力は最長128Kトークンです。ライセンスは「Amazon Ergo Open-Weights License」で、利用規定を守れば、無料で動かし、微調整し、改変し、再配布し、商用に使えるとしています。自前の計算機ではSGLangかvLLMで動かせます。\n\n同社が示した表では、ソフトウェア開発のDeepSWEで74.2%でした。Kimi K3.1 Proは77.9%、Claude Opus 5.5は71.3%です。科学の作業を試すTerminal-Bench Science 0.1では21.3で、GPT-6 Astraの67.9、Claude Opus 5.5の61.2と開きがあります。同社内部の評価AI SWEでは65.4で、Opus 5.5は85.3、GPT-6 Astraは80.8でした。数字はいずれも同社の発表ベースです。\n\n速さは、Bedrockで同社のチップTrainium3を使うと毎秒400トークンを超え、新しいシステムTrainium3SRで動かす「Turbo」では最大で毎秒2,200トークンです。Turboは限られたプレビューで、料金は後で発表するとしています。GeekWireによると、AWSのDeSantis氏はBedrockの料金は導入時だけの値ではないと述べ、Matt Wood氏は公開ベンチマークのすべてで1位である必要は感じないと話しています。同紙によると、同社は社内の技術的な問題から作った非公開のテストを重視しており、Wood氏は市販のGPUでは同じ速さは出ないと説明しています。",
+      "sources": [
+        {
+          "name": "Amazon：Introducing Amazon Ergo",
+          "url": "https://www.aboutamazon.com/amazon-ergo",
+          "type": "primary"
+        },
+        {
+          "name": "GeekWire：Amazon shifts AI strategy with new open-weights Ergo model and faster Trainium3SR system",
+          "url": "https://www.geekwire.com/2026/amazon-shifts-ai-strategy-with-new-open-weights-ergo-model-and-faster-trainium3sr-system/",
+          "type": "news"
+        }
+      ],
+      "visual": {
+        "type": "bars",
+        "title": "科学の作業を試すTerminal-Bench Scienceで、Ergoは21.3。GPT-6 AstraとClaude Opus 5.5は60を超える",
+        "unit": "",
+        "highlight": 2,
+        "items": [
+          {
+            "label": "GPT-6 Astra",
+            "value": 67.9
+          },
+          {
+            "label": "Claude Opus 5.5",
+            "value": 61.2
+          },
+          {
+            "label": "Ergo",
+            "value": 21.3
+          }
+        ],
+        "note": "Terminal-Bench Science 0.1（pass@1）。Amazonが発表した表の値"
+      },
+      "access": {
+        "weights": "公開",
+        "license": "Amazon Ergo Open-Weights License",
+        "url": "https://www.aboutamazon.com/amazon-ergo"
+      },
+      "resources": "Amazon BedrockのAPIで使える。自前ではSGLangかvLLMで動かせると同社。必要なGPUの台数は、今回読んだ同社の発表に記載なし"
+    },
+    {
+      "id": "a4",
+      "cat": "AI×模型計算",
+      "date": "2026-12-01",
+      "title": "電通大、少ない測定から光の量子状態をニューラルネットで推定する手法　6方向の測定で猫状態を復元",
+      "summary": "電気通信大学の加治佐貴大特任助教は12月1日、光の量子状態の波動関数をニューラルネットワークで表し、最適輸送の距離で測定データに合わせる推定手法を発表しました。計算機シミュレーションでは、ふつうはおよそ20通り要るとされる測定方向を6通りにしても、標準の反復最尤推定と違って干渉縞を保って復元できたとしています。",
+      "detail": "量子コンピュータや量子センサーの動作を確かめるには、測定から量子状態を推定する「量子状態トモグラフィー」が要ります。電通大とJSTの発表によると、測定の回数や方向が少なく雑音が多いと、推定が難しくなります。\n\nこの手法では、波動関数をニューラルネットワークで直接表し、答えが必ず純粋状態になるようにしています。測定データとのずれは、最適輸送にもとづく距離で測ります（論文の題名にはSliced Wassersteinとあります）。ニューラルネットワークが十分に大きいなどの条件のもとで、学習が偽の最適解で止まらないことを数学的に証明したとしています。\n\n対象は、2つの光のモードにまたがるシュレーディンガーの猫状態です。測定方向を6通りに絞り、光子の損失（σ = 0.9）による雑音も加えた条件で、反復最尤推定では干渉縞がほぼ消えたのに対し、この手法では保たれたと著者らは説明しています。ただし、この条件では猫状態の2つの山までは再現しきれていません。精度の数値は発表文に書かれていません。\n\n結果は計算機シミュレーションによるもので、実験装置のデータでの検証は今後の課題です。論文「Sliced Wasserstein Meets Quantum Optics: Provable Wavefunction Tomography with Scarce Noisy Measurements」は、12月6日から12日にシドニーで開かれる機械学習の国際会議NeurIPS 2026で発表されます。JSTのERATOの支援を受けています。",
+      "sources": [
+        {
+          "name": "JST・電気通信大学：わずかな測定データから光の量子状態を高精度で推定する機械学習手法の開発",
+          "url": "https://www.jst.go.jp/pr/announce/20261201/index.html",
+          "type": "primary"
+        },
+        {
+          "name": "電気通信大学：ニュースリリース（同じ発表）",
+          "url": "https://www.uec.ac.jp/news/newsrelease/2026/20261201_8081.html",
+          "type": "primary"
+        }
+      ],
+      "visual": {
+        "type": "stats",
+        "headline": "ふつうはおよそ20通り要るとされる測定方向を、6通りに減らして猫状態を復元した",
+        "items": [
+          {
+            "value": "6通り",
+            "label": "使った測定方向の数",
+            "note": "従来の考え方ではおよそ20通り（電通大の説明）"
+          }
+        ]
+      },
+      "access": {
+        "code": "未確認"
+      },
+      "resources": "発表文に記載なし"
+    }
+  ],
+  "updates": [
+    {
+      "id": "u1",
+      "name": "quacc 1.12.0",
+      "date": "2026-12-01",
+      "text": "計算ワークフローのライブラリ。VASPのINCARを点検する機能が、四面体法でガンマ点中心のk点メッシュを勧め、DFT+Uでは ALGO = All を勧めるようになった。RosenSet系のプリセットは名前をNov2026に改め、KSPACING = 0.25 を使う。",
+      "sources": [
+        {
+          "name": "quacc の変更履歴（CHANGELOG）",
+          "url": "https://raw.githubusercontent.com/Quantum-Accelerators/quacc/main/CHANGELOG.md",
+          "type": "primary"
+        },
+        {
+          "name": "PyPI：quacc 1.12.0",
+          "url": "https://pypi.org/pypi/quacc/1.12.0/json",
+          "type": "primary"
+        }
+      ]
+    },
+    {
+      "id": "u2",
+      "name": "phonopy 4.13.0",
+      "date": "2026-12-01",
+      "text": "symfcで力の定数を求めるときに、リッジ回帰の penalty を指定できるようになった（開発者は一般には勧めず、変位を加えたスーパーセルを足すよう書いている）。symfcの設定の誤りはエラーになる。",
+      "sources": [
+        {
+          "name": "phonopy の変更履歴",
+          "url": "https://raw.githubusercontent.com/phonopy/phonopy/develop/doc/changelog.md",
+          "type": "primary"
+        }
+      ]
+    }
+  ]
+}
