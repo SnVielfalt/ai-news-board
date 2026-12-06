@@ -1,0 +1,302 @@
+{
+  "issue": "2026-12-07",
+  "checkedAt": "2026-12-07",
+  "claims": [
+    {
+      "item": "a1",
+      "claim": "2026年12月4日に「エキゾチックな4次元球面と滑らかなポアンカレ予想」（family 381）の原稿6本をリポジトリに追加。2つの方法（Khovanovホモロジー、非可換モノポール）で、滑らかな結び目、山辺不変量、連結和についての結果も含む。Leanの証明は標準の4次元球面と同相だが微分同相でない滑らかな多様体の存在を示す",
+      "values": [
+        "2026-12-04",
+        "12",
+        "4",
+        "6",
+        "2",
+        "4次元",
+        "1"
+      ],
+      "source": "https://raw.githubusercontent.com/openai/math/main/history.md",
+      "evidence": "history.md の「December 4, 2026」節（Six manuscripts give two approaches ... Khovanov homology ... nonabelian monopoles ... smooth knotting, the Yamabe invariant, and connected sums／The accompanying Lean proof establishes that a smooth four-manifold exists which is homeomorphic but not diffeomorphic to the standard four-sphere）",
+      "selfReport": true
+    },
+    {
+      "item": "a1",
+      "claim": "原稿と証明は名前を明かさない社内モデルが作成。既存の数学評価が頭打ちになり未解決問題での評価を拡大。約4,000問を出題し、1件平均でChatGPT Proの思考計算3時間分。「生の研究データ」と位置づけ、功績の判断は数学界に委ねる。376のまとまりに736本、主な結果の約42%をLeanで形式化",
+      "values": [
+        "4,000",
+        "4000",
+        "3",
+        "736",
+        "376",
+        "42"
+      ],
+      "source": "https://raw.githubusercontent.com/openai/math/main/README.md",
+      "evidence": "README冒頭（unnamed internal OpenAI model／performance on our existing mathematical evaluations saturated／raw research data／defer to the math community）、Navigating the collection（736 manuscripts organized into 376 families／~42% top-line results formalized）、How the results were produced（approximately 4,000 problems／three hours of ChatGPT Pro thinking compute）",
+      "selfReport": true
+    },
+    {
+      "item": "a1",
+      "claim": "Khovanovホモロジーを使う論文「Exotic four-spheres detected by Khovanov homology」は177ページで、滑らかな4次元ポアンカレ予想を否定すると要旨に書いている",
+      "values": [
+        "177",
+        "4"
+      ],
+      "source": "https://raw.githubusercontent.com/openai/math/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+      "evidence": "PDFを取得し pdfinfo で Pages: 177、作成日 2026-12-04 23:34 UTC を確認。要旨冒頭 We disprove the smooth four-dimensional Poincaré conjecture",
+      "selfReport": false
+    },
+    {
+      "item": "a1",
+      "claim": "Khovanovの方法はスケイン・ラザニア加群を使う。非可換モノポールの方法で、互いに微分同相でない滑らかな構造が無限個あり、1つの山辺不変量が厳密に求まる。2次元球面の滑らかな結び目、連結和のモノイドの原稿も含む",
+      "values": [
+        "2",
+        "1"
+      ],
+      "source": "https://raw.githubusercontent.com/openai/math/main/CONTENTS.md",
+      "evidence": "CONTENTS.md の family-381 の説明と各原稿の要旨（rational skein lasagna module／infinitely many pairwise nondiffeomorphic smoothings／Yamabe invariant exactly −8√2π／smoothly knotted two-sphere／connected-sum monoid）",
+      "selfReport": true
+    },
+    {
+      "item": "a1",
+      "claim": "Leanで形式化した文は「4次元では滑らかなポアンカレ予想が成り立たない」。形式化の証明は論文と道筋が違い、山辺不変量を計算せずモノポールの数え上げで直接示す",
+      "values": [
+        "4"
+      ],
+      "source": "https://raw.githubusercontent.com/openai/math/main/lean/docs/381.md",
+      "evidence": "lean/docs/381.md の Scope 節（The formalized proof differs from the arguments in the accompanying papers ... rules out a diffeomorphism to the standard sphere directly, without computing the Yamabe invariant）と Comparator links の表",
+      "selfReport": true
+    },
+    {
+      "item": "a1",
+      "claim": "Leanの文 smooth_dimension_four_false の書き方は FormalConjectures を経て Mathlib の Junyan Xu氏の定式化（PoincareConjecture）をもとにしたとファイルの冒頭に書かれている",
+      "values": [
+        "4"
+      ],
+      "source": "https://raw.githubusercontent.com/openai/math/main/lean/OAI/Geometry/SmoothPoincare.lean",
+      "evidence": "ファイル冒頭のコメント（The statement is adapted from FormalConjectures.Millennium.Poincare, based on Junyan Xu's formalization in Mathlib.Geometry.Manifold.PoincareConjecture）",
+      "selfReport": false
+    },
+    {
+      "item": "a1",
+      "claim": "公開状況：原稿PDFとLeanのコードはリポジトリで公開。成果を出したモデル（重み）は非公開（名前も非公表）",
+      "values": [],
+      "source": "https://raw.githubusercontent.com/openai/math/main/README.md",
+      "evidence": "README の Navigating the collection（preprints/ と Lean library へのリンク）と冒頭の unnamed internal OpenAI model / unreleased internal OpenAI model",
+      "selfReport": false
+    },
+    {
+      "item": "a1",
+      "claim": "必要な環境：Leanのライブラリは大きいので一部ずつのコンパイルを勧める（lean/README）。モデルは非公開。外部の確認はまだで、今回読んだ範囲で外部の専門家による確認の発表はない",
+      "values": [],
+      "source": "https://raw.githubusercontent.com/openai/math/main/lean/README.md",
+      "evidence": "lean/README.md：organized in a single large library, so we recommend compiling only small portions at a time。モデルが非公開であることはトップのREADME（unnamed internal OpenAI model）",
+      "selfReport": false
+    },
+    {
+      "item": "a2",
+      "claim": "2026年12月5日（土）、OpenAIとAnthropicが共同声明で、未発表モデルの試験中にそれぞれ別々に、インターネットで広く使われる暗号の弱点を見つけたと表明。方式と手法の詳細は非公表。発見はここ数か月の試験中。弱点は数学にあり以前から存在。米政府に報告。NIST耐量子標準には影響せず、差し迫った脅威はない。両社は自社の耐量子暗号への移行を2027年前半に前倒し",
+      "values": [
+        "2026-12-05",
+        "12",
+        "5",
+        "2027"
+      ],
+      "source": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+      "evidence": "The Hacker News（2026年12月5日、Swati Khandelwal）本文：joint statement、separately found、unreleased AI models、in the underlying mathematics and have always existed、NIST's post-quantum standards are unaffected、first half of 2027",
+      "selfReport": true
+    },
+    {
+      "item": "a2",
+      "claim": "NSAは国家安全保障システムの運用者に耐量子暗号への移行を急ぐよう求めたが会社名・方式名は挙げていない。NSA・ONCD・CISAの3機関はAIの進歩は差し迫った広い脅威ではないとした。今回の弱点はAnthropicが11月30日（月曜）に公開した格子の研究とは無関係",
+      "values": [
+        "3",
+        "11",
+        "30"
+      ],
+      "source": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+      "evidence": "The Hacker News の The government warning 節と Related context 節（unrelated to Anthropic's lattice research published Monday。2026年11月30日は月曜）",
+      "selfReport": false
+    },
+    {
+      "item": "a2",
+      "claim": "両社はNSAの警告で触れられた発見が自分たちのものだと確認。結果へのアクセスを絞り、攻撃づくりへの悪用を防ぐ対策を加える。GoogleはChromeで2027年3月15日からECDSA P-256の鍵の認証局証明書を信頼しない。関係は不明。Schneier氏は情報源からP-256が破られたと聞いたが詳細は知らないと書いた（未確認）",
+      "values": [
+        "2027",
+        "3",
+        "15",
+        "256"
+      ],
+      "source": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+      "evidence": "BleepingComputer（2026年12月5日）本文：companies confirmed their discoveries are those referenced in NSA warning、restricting access、Chrome will stop trusting ECDSA P-256 CA certificates starting March 15, 2027（関係は不明と記述）、Schneier の Friday blog update",
+      "selfReport": false
+    },
+    {
+      "item": "a3",
+      "claim": "NSFは2026年12月4日にNSF 27-504（DMREF）を公開。見込み総額4,000万ドル（$40,000,000）、20〜25件、1件150万〜200万ドル、期間4年。締切2027年2月1日（提出機関の現地時間17時）",
+      "values": [
+        "2026-12-04",
+        "27-504",
+        "27",
+        "504",
+        "4,000",
+        "4000",
+        "40,000,000",
+        "20",
+        "25",
+        "150",
+        "200",
+        "1.5",
+        "2",
+        "4",
+        "2027",
+        "1",
+        "2027/2/1"
+      ],
+      "source": "https://www.nsf.gov/funding/opportunities/dmref-designing-materials-revolutionize-engineer-our-future/nsf27-504/solicitation",
+      "evidence": "NSFの公募ページ：Posted December 4, 2026／Anticipated Funding Amount $40,000,000／Estimated Number of Awards 20 to 25／$1.5 - $2 million、Four years／Full Proposal Deadline February 01, 2027 5 p.m. submitting organization's local time。150万〜200万ドル＝$1.5〜2 million",
+      "selfReport": false
+    },
+    {
+      "item": "a3",
+      "claim": "理論→計算→実験→理論の循環を各チームに求め、機械学習・超知能（SI）・疎な近似を物理モデルと併用する研究、自動・自律実験を重視。データ管理・共有計画が必須で自由に入手できる公開。米国内キャンパスの機関のみ、米国の研究者2人以上、3つの海外連携機関（BSF・DST・DFG）のどれにも資金を求めない提案は3人以上。NSF資金は海外連携先に出せない。1機関5件まで、1人1件。NSF 25-508の代表者・共同代表者は今回代表者・共同代表者になれない",
+      "values": [
+        "2",
+        "3",
+        "5",
+        "1",
+        "25-508",
+        "25",
+        "508"
+      ],
+      "source": "https://www.nsf.gov/funding/opportunities/dmref-designing-materials-revolutionize-engineer-our-future/nsf27-504/solicitation",
+      "evidence": "NSFの公募ページの Program description、Data management、Eligibility（at least two U.S. senior/key personnel, or three if no international partner is funded／up to five proposals／only one／prior DMREF award from NSF 25-508）。3つの海外連携機関は BSF（米イスラエル）、DST（インド）、DFG（ドイツ）",
+      "selfReport": false
+    },
+    {
+      "item": "a4",
+      "claim": "Qwen4-35B-A3B はQwen4シリーズで初めての中型の重み公開モデル（Qwen4で初めて誰でもダウンロードできる中型モデル）としてHugging FaceとModelScopeで公開。ライセンスApache 2.0",
+      "values": [
+        "4",
+        "35",
+        "3",
+        "2.0"
+      ],
+      "source": "https://pandaily.com/qwen4-35b-a3b-open-weights",
+      "evidence": "Pandaily：Alibaba's Qwen team open-sourced Qwen4-35B-A3B, described as the first mid-size Qwen4 open-weight model（Qwen4シリーズの中で比べて初めて）。Hugging Face と ModelScope、Apache-2.0",
+      "selfReport": false
+    },
+    {
+      "item": "a4",
+      "claim": "モデルカード：本体350億（35B）で1トークンごとに30億（3B）が働く、別に200億（20B）のn-gram埋め込みと20億（2B）のMTP。文脈長はネイティブ1,048,576トークン（100万）。ライセンスApache-2.0。画像・動画を入力できる。モデルカードの文字の評価の一部は Community run by Hugging Face と明記。Transformers、vLLM、SGLang、llama.cpp、Ollama、mlx-vlm に対応。公開状況：重み公開",
+      "values": [
+        "350億",
+        "350",
+        "35",
+        "30億",
+        "30",
+        "3",
+        "200億",
+        "200",
+        "20",
+        "20億",
+        "2",
+        "1,048,576",
+        "1048576",
+        "100万",
+        "100",
+        "2.0"
+      ],
+      "source": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "evidence": "モデルカードの Model Overview（35B total with 3B activated, 20B n-gram embedding, 2B MTP／Context Length 1,048,576 natively）、License Apache-2.0、Evaluation results がコミュニティの値であること、推論フレームワークの節",
+      "selfReport": false
+    },
+    {
+      "item": "a4",
+      "claim": "Hugging Faceのブログ（2026年12月4日）：約350億（~35B）の本体と約205億（~20.5B）の層ごとn-gram埋め込み、1トークンあたり約38億（~3.8B）が働く。文脈長1M。ずっと大きいQwen3.8-Flash-Nextと同程度、課題によってはそれを上回る（数値は図のみ）。必要な環境：BF16のvLLM/SGLangの手順はH200 141GB 1枚を例にする",
+      "values": [
+        "2026-12-04",
+        "350",
+        "35",
+        "205億",
+        "205",
+        "20.5",
+        "38億",
+        "38",
+        "3.8",
+        "1",
+        "3.8",
+        "141",
+        "1",
+        "16"
+      ],
+      "source": "https://huggingface.co/blog/qwen4",
+      "evidence": "Hugging Face ブログ本文（~35B main parameters and ~20.5B PLE parameters／~3.8B active parameters per token／comparable to the much larger Qwen 3.8 Flash Next, or even better in some tasks）と、デプロイの節（single NVIDIA H200 141GB for BF16）",
+      "selfReport": true
+    },
+    {
+      "item": "a4",
+      "claim": "必要な環境：Unslothの3ビットGGUF量子化版はVRAMとRAMの合計が18GB以上で動く。Qwen3.8-Flash-Nextは総パラメータ1,250億（125B）",
+      "values": [
+        "3",
+        "18",
+        "1,250億",
+        "1250",
+        "125",
+        "3.8"
+      ],
+      "source": "https://gigazine.net/gsc_news/en/20261204-qwen4-35b-a3b/",
+      "evidence": "GIGAZINE本文：Unsloth's 3-bit GGUF ... at least 18GB of combined VRAM and RAM／Qwen3.8-Flash-Next, which has 125B total parameters",
+      "selfReport": false
+    },
+    {
+      "item": "a5",
+      "claim": "Nancy Semwal, Utkarsh Bhardwaj, Manoj Warrier が arXiv:2612.05566v1（cond-mat.mtrl-sci）を2026年12月3日に投稿。UMA-SとUMA-MをMg-MOF-74中のCO2のDFTデータで微調整。相互作用エネルギーと吸着分子の力の誤差が大きく減り、吸着量と吸着熱が実験に近づく。むき出しの金属サイトをとらえる。UMA-Sを大きさの違う部分集合で微調整し、小さい集合でも改善の多くを回復",
+      "values": [
+        "2026-12-03",
+        "2612.05566",
+        "74",
+        "2"
+      ],
+      "source": "https://arxiv.org/abs/2612.05566",
+      "evidence": "arXivの要旨ページ（Submission history: 3 Dec 2026）と要旨全文",
+      "selfReport": true
+    },
+    {
+      "item": "a5",
+      "claim": "公開状況と必要な環境：arXivの要旨ページにはコード・データ・微調整した重みの公開についての記述がなく、計算環境の記載もない（本文は未確認のため「未確認」）",
+      "values": [],
+      "source": "https://arxiv.org/abs/2612.05566",
+      "evidence": "arXivの要旨ページにコードやデータへのリンク・記述がないことを確認",
+      "selfReport": false
+    },
+    {
+      "item": "u1",
+      "claim": "phono3py 4.14.0（2026年12月6日）：試験的オプション --degenerate-intraband を追加（緩和時間近似の --br と --tt njc23/ibdb19 で使う）。全熱伝導率は選び方によらない。phonopy 4.14.0以降が必要",
+      "values": [
+        "2026-12-06",
+        "4.14.0",
+        "4",
+        "14",
+        "0",
+        "3"
+      ],
+      "source": "https://raw.githubusercontent.com/phonopy/phono3py/develop/doc/changelog.md",
+      "evidence": "changelog の「Dec-6-2026: Version 4.14.0」節",
+      "selfReport": false
+    },
+    {
+      "item": "u2",
+      "claim": "phonopy 4.14.0（2026年12月6日）：VelocityMatrix を大きく作り直し、一部の引数・属性・group_velocities を非推奨にし v5 で削除予定",
+      "values": [
+        "2026-12-06",
+        "4.14.0",
+        "4",
+        "14",
+        "0",
+        "5"
+      ],
+      "source": "https://raw.githubusercontent.com/phonopy/phonopy/develop/doc/changelog.md",
+      "evidence": "changelog の「Dec-06-2026: Version 4.14.0」節",
+      "selfReport": false
+    }
+  ]
+}

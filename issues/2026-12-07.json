@@ -1,0 +1,240 @@
+{
+  "id": "2026-12-07",
+  "title": "第8号　OpenAI、4次元の滑らかなポアンカレ予想を否定したとする結果を含む原稿6本をAIの出力として公開",
+  "period": "2026年12月4日〜7日",
+  "published": "2026-12-07",
+  "editorNote": "OpenAIは12月4日、社内の未発表モデルが書いたとする、4次元の滑らかなポアンカレ予想を否定したとする結果を含む原稿6本を数学の公開リポジトリに加えました。翌5日にはOpenAIとAnthropicが、未発表モデルの試験中に広く使われる暗号の弱点を見つけたと共同で表明しています。",
+  "leadId": "a1",
+  "items": [
+    {
+      "id": "a1",
+      "cat": "AIの研究力",
+      "date": "2026-12-04",
+      "title": "OpenAI、4次元の滑らかなポアンカレ予想は成り立たないとする結果を含む原稿6本を公開　社内の未発表モデルが書いたと説明",
+      "summary": "OpenAIは12月4日、社内の未発表モデルによる数学の成果を集めた公開リポジトリに、4次元の「エキゾチックな球面」を構成したとする原稿6本を加えました。うち、Khovanovホモロジーを使う177ページの論文は、要旨で滑らかな4次元ポアンカレ予想を否定すると書いています。Leanによる形式化も付けています。外部の専門家が確かめたという発表は、今回読んだ範囲では見当たりません。",
+      "detail": "OpenAIのリポジトリの説明（README）によると、ここに置いた原稿と証明のデータは、名前を明かしていない社内モデルが作ったものです。同社は、既存の数学の評価で成績が頭打ちになったため未解決問題での評価を広げたとし、モデルにはおよそ4,000問を出したと書いています。1件の結果には平均でChatGPT Proの思考計算3時間分を使いました。同社は原稿を「磨かれた論文ではなく生の研究データ」と位置づけ、功績や先行研究の判断は数学界に委ねるとしています。リポジトリ全体は376のまとまりに736本の原稿があり、主な結果のおよそ42%をLeanで形式化したとしています。\n\n更新履歴によると、12月4日に加えたのは「エキゾチックな4次元球面と滑らかなポアンカレ予想」のまとまりの6本です。標準の4次元球面と同相だが微分同相ではない滑らかな多様体を、2つの道筋で作ったとしています。1つはKhovanovホモロジー（スケイン・ラザニア加群）を使う方法、もう1つは非可換モノポールの数え上げを使う方法です。後者からは、互いに微分同相でない滑らかな構造が無限個あることと、そのうち1つの山辺不変量の値も導いたとしています。ほかに、2次元球面の滑らかな結び目や、連結和がなす構造についての原稿も含みます。\n\nLeanの形式化の説明では、証明した文は「4次元では滑らかなポアンカレ予想が成り立たない」という1つの文で、その書き方は、Mathlibにある既存の定式化をもとにしたとLeanのファイルに書かれています。形式化の証明は論文の議論とは道筋が違い、山辺不変量を計算せずに、モノポールの数え上げで直接、標準の球面と微分同相でないことを示すと書いています。今回、Leanの証明を手元で検証することはしていません。外部の位相幾何学者がこの結果を確かめたという発表は、今回読んだ範囲では見つかっていません。",
+      "sources": [
+        {
+          "name": "OpenAI：math リポジトリの説明（README）",
+          "url": "https://raw.githubusercontent.com/openai/math/main/README.md",
+          "type": "primary"
+        },
+        {
+          "name": "OpenAI：math リポジトリの更新履歴（history.md）",
+          "url": "https://raw.githubusercontent.com/openai/math/main/history.md",
+          "type": "primary"
+        },
+        {
+          "name": "OpenAI：Exotic four-spheres detected by Khovanov homology（主論文PDF）",
+          "url": "https://raw.githubusercontent.com/openai/math/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+          "type": "primary"
+        },
+        {
+          "name": "OpenAI：まとまり381のLean形式化の説明",
+          "url": "https://raw.githubusercontent.com/openai/math/main/lean/docs/381.md",
+          "type": "primary"
+        },
+        {
+          "name": "OpenAI：math リポジトリの原稿一覧（CONTENTS.md）",
+          "url": "https://raw.githubusercontent.com/openai/math/main/CONTENTS.md",
+          "type": "primary"
+        },
+        {
+          "name": "OpenAI：滑らかなポアンカレ予想の否定を示すLeanのファイル",
+          "url": "https://raw.githubusercontent.com/openai/math/main/lean/OAI/Geometry/SmoothPoincare.lean",
+          "type": "primary"
+        },
+        {
+          "name": "OpenAI：math リポジトリのLeanライブラリの説明（lean/README.md）",
+          "url": "https://raw.githubusercontent.com/openai/math/main/lean/README.md",
+          "type": "primary"
+        }
+      ],
+      "visual": {
+        "type": "stats",
+        "headline": "Khovanovホモロジーを使う論文は177ページ。外部の確認はこれから",
+        "items": [
+          {
+            "value": "177ページ",
+            "label": "Khovanovホモロジーを使う論文の長さ",
+            "note": "12月4日に加えた6本のうちの1本"
+          },
+          {
+            "value": "6本",
+            "label": "今回加えた原稿"
+          },
+          {
+            "value": "736本",
+            "label": "リポジトリ全体の原稿",
+            "note": "376のまとまり"
+          }
+        ]
+      },
+      "access": {
+        "code": "公開",
+        "weights": "非公開",
+        "url": "https://raw.githubusercontent.com/openai/math/main/README.md"
+      },
+      "resources": "原稿のPDFとLeanのコードは誰でも読める。Leanのライブラリは大きいので一部ずつコンパイルするよう、Leanの説明（lean/README.md）は勧めている。成果を出したモデルは公開されていない"
+    },
+    {
+      "id": "a2",
+      "cat": "AIの大きな動き",
+      "date": "2026-12-05",
+      "title": "OpenAIとAnthropic、未発表モデルの試験中に広く使われる暗号の弱点を見つけたと共同で表明",
+      "summary": "OpenAIとAnthropicは12月5日の共同声明で、それぞれの研究者が未発表モデルを試すなかで、インターネットで広く使われる暗号の弱点を別々に見つけたと明らかにしました。どの方式かや攻撃の手間は公表していません。両社は自社の耐量子暗号への移行を2027年前半に前倒しします。",
+      "detail": "BleepingComputerとThe Hacker Newsによると、両社は、米国家安全保障局（NSA）が今週出した警告で触れられた発見が自分たちのものだと認めました。弱点は新しく入り込んだ不具合ではなく、方式の数学そのものにあって以前からあったものだとしています。発見はここ数か月の未発表モデルの試験中のものです。米政府には報告済みで、手法の詳細は公表せず、結果へのアクセスを絞り、モデルが攻撃づくりに使われないよう対策を加えるとしています。NISTの耐量子暗号の標準には影響しない、市民への差し迫った脅威はない、とも述べています。いずれも両社の発表ベースです。\n\nThe Hacker Newsによると、NSAは国家安全保障システムの運用者に耐量子暗号への移行を急ぐよう求めましたが、会社名も方式名も挙げていません。NSAなど3機関は、AIの進歩が差し迫った広い脅威にはまだなっていないとしています。今回の弱点は、Anthropicが11月30日（米国時間）に公開した格子問題の研究とは別のものだと同紙は伝えています。\n\n周辺の動きとして、GoogleはChromeで、ECDSA P-256の鍵を使う認証局の証明書を2027年3月15日から信頼しないと発表しました。両紙とも、これが今回の発見と関係するかは分からないとしています。BleepingComputerによると、暗号研究者のBruce Schneier氏は、情報源からP-256が破られたと聞いたと書きましたが、詳細は知らないと断っています。どの方式が影響を受けるかは、両社からは確認されていません。",
+      "sources": [
+        {
+          "name": "The Hacker News：OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+          "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+          "type": "news"
+        },
+        {
+          "name": "BleepingComputer：Anthropic, OpenAI confirm flaws in cryptography securing the internet",
+          "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+          "type": "news"
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "cat": "政策・資金",
+      "date": "2026-12-04",
+      "title": "米NSF、材料研究の大型公募DMREFを開始　理論・計算と実験を回す閉じたループを全チームに求める",
+      "summary": "米国立科学財団（NSF）は12月4日、材料設計の研究費DMREFの新しい公募（NSF 27-504）を出しました。総額は約4,000万ドルで、20〜25件に4年間で1件150万〜200万ドルを配る見込みです。締切は2027年2月1日です。",
+      "detail": "公募要項によると、DMREFは、理論が計算を導き、計算が合成と測定を導き、実験の結果が理論と計算に戻る、という循環を各チームに求めます。どこから循環に入ってもよく、結果はその後の計算の改善にも使うことを求めています。データを使う手法として、機械学習や「超知能（SI）」、疎な近似を物理モデルと組み合わせて振る舞いを予測したり、多次元のデータ解析を簡単にしたりする研究を重視するとしています。自動化した高スループットの実験や自律的な実験も勧めています。\n\nデータの扱いでは、すべての提案にデータ管理と共有の計画が必要で、データは研究者に頼まなくても自由に入手できる形で公開することを求めています。使うオープンソースのライセンスと保存先も書く必要があります。\n\n応募できるのは米国内にキャンパスを持つ大学などで、提案ごとに米国の研究者が2人以上必要で、3つの海外の連携機関（イスラエル、インド、ドイツの資金配分機関）のどれにも資金を求めない提案では3人以上です。NSFの資金は海外の連携先には出せません。1機関が代表として出せる提案は5件までで、1人が加われるのは1件だけです。前回の公募（NSF 25-508）で採択された課題の代表者・共同代表者は、今回は代表者・共同代表者になれません。",
+      "sources": [
+        {
+          "name": "NSF：NSF 27-504 Designing Materials to Revolutionize and Engineer our Future (DMREF)",
+          "url": "https://www.nsf.gov/funding/opportunities/dmref-designing-materials-revolutionize-engineer-our-future/nsf27-504/solicitation",
+          "type": "primary"
+        }
+      ],
+      "visual": {
+        "type": "stats",
+        "headline": "総額約4,000万ドルを20〜25件に。1件は4年間で150万〜200万ドル",
+        "items": [
+          {
+            "value": "4,000万ドル",
+            "label": "見込みの総額",
+            "note": "予算の状況による"
+          },
+          {
+            "value": "20〜25件",
+            "label": "採択の見込み"
+          },
+          {
+            "value": "2027/2/1",
+            "label": "提案の締切"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a4",
+      "cat": "環境・ツール",
+      "date": "2026-12-04",
+      "title": "Alibaba、Qwen4の中型モデルを重み公開　文脈長は100万トークン、ライセンスはApache 2.0",
+      "summary": "AlibabaのQwenチームは12月4日、Qwen4シリーズで初めての中型の重み公開モデルQwen4-35B-A3BをHugging Faceなどで公開しました。専門家混合（MoE）型で、画像や動画も入力でき、文脈長は100万トークンです。",
+      "detail": "Hugging Faceのモデルカードによると、パラメータは本体が350億で、そのうち1トークンごとに使うのは30億です。これとは別に、200億のn-gram埋め込みと20億の多トークン予測（MTP）の部分があります。Hugging Faceのブログは、本体約350億と層ごとのn-gram埋め込み約205億、1トークンあたり約38億が働くと書いており、使うパラメータの数え方がモデルカードと少し違います。文脈長はネイティブで1,048,576トークン、ライセンスはApache 2.0です。\n\n性能について、Hugging Faceのブログは、ずっと大きいQwen3.8-Flash-Nextと同程度で、課題によってはそれを上回るとしていますが、数値は画像の図にしかありません。この比較は開発元の発表ベースです。GIGAZINEによると、Qwen3.8-Flash-Nextは総パラメータ1,250億のモデルです。モデルカードに文字で載っている評価の一部は、Hugging Faceが回した値だと明記されています。\n\n動かし方は、Transformers、vLLM、SGLangのほか、llama.cppやOllama、MLXにも対応します。GIGAZINEによると、Unslothの3ビットに量子化した版は、GPUのメモリとメインメモリを合わせて18 GB以上あれば動きます。",
+      "sources": [
+        {
+          "name": "Hugging Face：Qwen/Qwen4-35B-A3B（モデルカード）",
+          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+          "type": "primary"
+        },
+        {
+          "name": "Hugging Face Blog：Welcome Qwen 4: Cutting-edge intelligence on-device",
+          "url": "https://huggingface.co/blog/qwen4",
+          "type": "primary"
+        },
+        {
+          "name": "GIGAZINE：High-performance locally running AI 'Qwen4-35B-A3B' has been released",
+          "url": "https://gigazine.net/gsc_news/en/20261204-qwen4-35b-a3b/",
+          "type": "news"
+        },
+        {
+          "name": "Pandaily：Alibaba Releases Qwen4-35B-A3B, the First Mid-Size Qwen4 Open Weights",
+          "url": "https://pandaily.com/qwen4-35b-a3b-open-weights",
+          "type": "news"
+        }
+      ],
+      "visual": {
+        "type": "stats",
+        "headline": "本体350億パラメータのうち、1トークンごとに働くのは30億",
+        "items": [
+          {
+            "value": "30億",
+            "label": "1トークンごとに使うパラメータ",
+            "note": "モデルカードの値。HFのブログは約38億"
+          },
+          {
+            "value": "350億",
+            "label": "本体のパラメータ"
+          },
+          {
+            "value": "100万",
+            "label": "文脈長（トークン）"
+          }
+        ]
+      },
+      "access": {
+        "weights": "公開",
+        "license": "Apache 2.0",
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+      },
+      "resources": "3ビット量子化版はGPUとメインメモリを合わせて18 GB以上（GIGAZINE）。BF16での推奨手順はH200（141 GB）1枚を例にしている（Hugging Faceのブログ）"
+    },
+    {
+      "id": "a5",
+      "cat": "AI×第一原理計算",
+      "date": "2026-12-03",
+      "title": "汎用の機械学習ポテンシャルUMAをMOFのCO2吸着向けに微調整　学習データを減らしても改善の多くが残る",
+      "summary": "Nancy Semwal氏らは、事前学習済みの汎用機械学習ポテンシャルUMA-SとUMA-Mを、Mg-MOF-74の中のCO2についてのDFTデータで微調整した研究をarXivに投稿しました（査読前、12月3日投稿）。相互作用エネルギーと力の誤差が大きく減り、吸着量と吸着熱が実験に近づいたと報告しています。",
+      "detail": "Mg-MOF-74は、室温でCO2を多く吸着する金属有機構造体です。汎用の機械学習ポテンシャルは幅広い化学を学習していますが、特定の系に合わせてはいません。著者らは、少ないデータと計算で精度を上げる方法として微調整を使いました。\n\n要旨によると、2つのモデルとも、微調整で相互作用エネルギーと吸着したCO2にかかる力の誤差が大きく減り、吸着量の計算が実験に近づき、吸着熱の予測も実験値に近づきました。どちらのモデルも、低い圧力での強い吸着のもとになる「むき出しの金属サイト」をとらえていると書いています。\n\n必要なデータの量を調べるため、著者らは、CO2の量が違う条件を含む大きさの違う部分集合でUMA-Sを微調整しました。小さい部分集合でも、全データより少ない軌跡で改善の多くを取り戻せたとしています。著者らは、ほかのホストとゲストの組み合わせにも広げられると見ています。誤差の具体的な値は、今回読んだarXivの要旨ページには書かれていません。",
+      "sources": [
+        {
+          "name": "arXiv：Fine-tuning universal machine-learning interatomic potentials for adsorption isotherms",
+          "url": "https://arxiv.org/abs/2612.05566",
+          "type": "primary"
+        }
+      ],
+      "access": {
+        "code": "未確認",
+        "weights": "未確認",
+        "data": "未確認",
+        "url": "https://arxiv.org/abs/2612.05566"
+      },
+      "resources": "arXivの要旨ページに記載なし（本文は未確認）"
+    }
+  ],
+  "updates": [
+    {
+      "id": "u1",
+      "name": "phono3py 4.14.0",
+      "date": "2026-12-06",
+      "text": "緩和時間近似（--br）の熱伝導率で --tt njc23 か ibdb19 を使うとき、縮退したバンドのバンド内の寄与のまとめ方を選ぶ試験的なオプション --degenerate-intraband を追加した（熱伝導率の合計は選び方によらない）。phonopy 4.14.0 以降が必要。",
+      "sources": [
+        {
+          "name": "phono3py の変更履歴",
+          "url": "https://raw.githubusercontent.com/phonopy/phono3py/develop/doc/changelog.md",
+          "type": "primary"
+        }
+      ]
+    },
+    {
+      "id": "u2",
+      "name": "phonopy 4.14.0",
+      "date": "2026-12-06",
+      "text": "群速度の行列を扱う VelocityMatrix を大きく作り直した。一部の引数と属性は非推奨になり、v5で削除される予定。",
+      "sources": [
+        {
+          "name": "phonopy の変更履歴",
+          "url": "https://raw.githubusercontent.com/phonopy/phonopy/develop/doc/changelog.md",
+          "type": "primary"
+        }
+      ]
+    }
+  ]
+}
