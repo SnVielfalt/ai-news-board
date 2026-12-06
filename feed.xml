@@ -13,6 +13,19 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>第8号　OpenAI、4次元の滑らかなポアンカレ予想を否定したとする結果を含む原稿6本をAIの出力として公開</title>
+      <description>OpenAIは12月4日、社内の未発表モデルが書いたとする、4次元の滑らかなポアンカレ予想を否定したとする結果を含む原稿6本を数学の公開リポジトリに加えました。翌5日にはOpenAIとAnthropicが、未発表モデルの試験中に広く使われる暗号の弱点を見つけたと共同で表明しています。
+
+記事一覧: https://snvielfalt.github.io/ai-news-board/#2026-12-07
+音声：VOICEVOX:四国めたん、VOICEVOX:ずんだもん</description>
+      <link>https://snvielfalt.github.io/ai-news-board/#2026-12-07</link>
+      <guid isPermaLink="false">2026-12-07</guid>
+      <pubDate>Mon, 07 Dec 2026 07:00:00 +0900</pubDate>
+      <enclosure url="https://snvielfalt.github.io/ai-news-board/audio/2026-12-07.mp3" length="1533105" type="audio/mpeg"/>
+      <itunes:duration>192</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>第7号　Anthropic、研究用Claudeが見つけた格子問題の量子アルゴリズムを証明付きで公開</title>
       <description>Anthropicは11月30日（米国時間）、社内の研究用Claudeが見つけたとする格子問題の論文4本と、Lean 4で書いた証明を公開しました。AWSは年次イベントre:Inventで、総パラメータ1.1兆の重み公開モデルErgoを発表しています。
 
