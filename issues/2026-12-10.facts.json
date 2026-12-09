@@ -1,0 +1,313 @@
+{
+  "issue": "2026-12-10",
+  "checkedAt": "2026-12-10",
+  "claims": [
+    {
+      "item": "a1",
+      "claim": "Anthropic経済研究チーム（Lyttelton, Massenkoff, Wilmers）が2026年12月7日に公表。米国・カナダの量的社会科学者が対象。2026年3月開始",
+      "values": [
+        "2026-12-07",
+        "12",
+        "7",
+        "2026",
+        "3"
+      ],
+      "source": "https://anthropic.com/research/social-science-rct",
+      "evidence": "ページ冒頭の日付（December 7, 2026）と著者。Trial design の節（launched March 2026, US- and Canada-based）",
+      "selfReport": true
+    },
+    {
+      "item": "a1",
+      "claim": "条件に合った1,208人のうち、すでにコーディングエージェントを使っていた248人を除外し、残る960人を無作為化。400人にClaude Maxを2か月無料、560人は対照群。調査は開始時・3か月後・6か月後",
+      "values": [
+        "1,208",
+        "248",
+        "960",
+        "400",
+        "2",
+        "560",
+        "3",
+        "6"
+      ],
+      "source": "https://anthropic.com/research/social-science-rct",
+      "evidence": "Trial design の節（1,208 qualified; 248 already using coding agents excluded; 960 randomized; 400 treatment with two months free Claude Max; 560 control; baseline, three-month, six-month surveys）",
+      "selfReport": true
+    },
+    {
+      "item": "a1",
+      "claim": "6か月後の回答率は渡した群82%、対照群79%",
+      "values": [
+        "82",
+        "79",
+        "6"
+      ],
+      "source": "https://anthropic.com/research/social-science-rct",
+      "evidence": "Trial design の節の six-month response rates（82% treated, 79% control）",
+      "selfReport": true
+    },
+    {
+      "item": "a1",
+      "claim": "渡した群は6か月で始めた実証研究が対照群より14%多く有意。投稿・公開した論文は4%多いが区間が0をまたぎ有意でない",
+      "values": [
+        "14",
+        "+14%",
+        "4",
+        "+4%",
+        "6"
+      ],
+      "source": "https://anthropic.com/research/social-science-rct",
+      "evidence": "Main results の節（14% more empirical projects, significant; papers submitted or posted 4% higher, confidence interval crossing zero）",
+      "selfReport": true
+    },
+    {
+      "item": "a1",
+      "claim": "参加者が答えた最近の論文1本でAIを使った論文の割合：データの整理34%対25%、分析・コーディング42%対35%、頑健性の確認39%対28%。アイデア出し・設計は差なし",
+      "values": [
+        "34",
+        "25",
+        "42",
+        "35",
+        "39",
+        "28"
+      ],
+      "source": "https://anthropic.com/research/social-science-rct",
+      "evidence": "Main results の AI use by task（share of papers on which an AI tool did each step; data cleaning 34% vs. 25%, analysis 42% vs. 35%, robustness checks 39% vs. 28%; ideation and design no difference）",
+      "selfReport": true
+    },
+    {
+      "item": "a1",
+      "claim": "10月時点で日常的に使っていたのは46%対27%。無料期間後に有料プランを払ったのは31%対14%",
+      "values": [
+        "46",
+        "27",
+        "31",
+        "14",
+        "10"
+      ],
+      "source": "https://anthropic.com/research/social-science-rct",
+      "evidence": "Main results の Regular use in October（46% vs 27%）と Paid conversion（31% vs 14%）",
+      "selfReport": true
+    },
+    {
+      "item": "a1",
+      "claim": "論文の質と手間はClaude Opus 5.5で採点し、質＋0.02標準偏差、手間＋0.05標準偏差で区間は0をまたぐ",
+      "values": [
+        "5.5",
+        "0.02",
+        "0.05"
+      ],
+      "source": "https://anthropic.com/research/social-science-rct",
+      "evidence": "Main results の Paper quality（+0.02 SD）と Paper effort（+0.05 SD）、Caveats の LLM grader（Claude Opus 5.5）",
+      "selfReport": true
+    },
+    {
+      "item": "a1",
+      "claim": "試験前から使っていた人は対照群より着手した研究が24%、論文が27%多いが、無作為化されておらず自分で選んで使い始めた人たち",
+      "values": [
+        "24",
+        "27"
+      ],
+      "source": "https://anthropic.com/research/social-science-rct",
+      "evidence": "Main results の Early adopters（24% more projects, 27% more papers）と Caveats（not randomized; selected positively into coding agent use）",
+      "selfReport": true
+    },
+    {
+      "item": "a1",
+      "claim": "限界：成果は自己申告、6か月は短いかもしれない、研究用のアカウントと利用枠（トークン）はAnthropicが提供。参加者はデータの入手と執筆を大きな壁に挙げた",
+      "values": [
+        "6"
+      ],
+      "source": "https://anthropic.com/research/social-science-rct",
+      "evidence": "Caveats の節（self-reported; six months may be too short; Anthropic provided accounts and tokens for research; data access and writing as bottlenecks）",
+      "selfReport": false
+    },
+    {
+      "item": "a1",
+      "claim": "The Next Webは論文数の推定の増え幅を3.5%と報道（同社ページの約4%と食い違い）",
+      "values": [
+        "3.5",
+        "4"
+      ],
+      "source": "https://thenextweb.com/news/anthropic-claude-code-social-scientists-trial-projects-not-papers",
+      "evidence": "The Next Web の Results 部分（Estimated paper output rose 3.5%, a gap too small to rule out chance）",
+      "selfReport": false
+    },
+    {
+      "item": "a2",
+      "claim": "Anthropicが火曜（2026年12月8日）に発表。トロント大学の天体物理学の博士課程学生Nolan Koblischke氏が11月にClaude Fable 5.2に第9惑星の探索を依頼。第9惑星は見つからず、5時間足らず（5時間未満）で準惑星候補になりうる外縁天体を挙げた",
+      "values": [
+        "2026-12-08",
+        "12",
+        "8",
+        "5.2",
+        "5",
+        "9",
+        "11"
+      ],
+      "source": "https://www.anews.com.tr/tech/2026/12/09/claude-ai-helps-researcher-identify-dwarf-planet-candidate",
+      "evidence": "アナドル通信の記事（12月9日付、Anthropic announced this on a Tuesday ／ In November, Koblischke asked Claude Fable 5.2 ／ just under five hours）。2026-12-09は水曜なので火曜は12月8日",
+      "selfReport": true
+    },
+    {
+      "item": "a2",
+      "claim": "Claudeはシフト・アンド・スタックのソフトを自分で書き、空の領域を選び、何千もの経路を試した。TESSの2019年12月の画像で最初に検出し、2022年と2023年の観測にも写っていた。さらに古い地上望遠鏡の画像にさかのぼり、すばる望遠鏡の画像で天文学者が予測位置に天体を見つけた",
+      "values": [
+        "2019",
+        "12",
+        "2022",
+        "2023"
+      ],
+      "source": "https://www.anews.com.tr/tech/2026/12/09/claude-ai-helps-researcher-identify-dwarf-planet-candidate",
+      "evidence": "記事中盤（wrote its own shift-and-stack software ... tested thousands of possible object paths ／ first detected in TESS images from December 2019, then 2022 and 2023 ／ traced back to older ground-based images ／ Subaru Telescope image at predicted position）",
+      "selfReport": true
+    },
+    {
+      "item": "a2",
+      "claim": "推定の直径は反射率により700〜900キロで冥王星の約3分の1。太陽から最も遠いときの距離は冥王星のほぼ2倍（Anthropicによる）",
+      "values": [
+        "700",
+        "900",
+        "700〜900km",
+        "3",
+        "1",
+        "2"
+      ],
+      "source": "https://www.anews.com.tr/tech/2026/12/09/claude-ai-helps-researcher-identify-dwarf-planet-candidate",
+      "evidence": "記事後半（roughly 700 to 900 km ... about one-third the width of Pluto ／ at its farthest point nearly twice as far as Pluto, according to Anthropic）",
+      "selfReport": true
+    },
+    {
+      "item": "a2",
+      "claim": "MITが率いるチームがTESSの画像を広く探し同じ天体をTESS TNO-2と報告。11月に公開した論文は新たな外縁天体11個を報告。Koblischke氏は約1週間後にこの論文を見つけた。準惑星かどうかは未確定",
+      "values": [
+        "2",
+        "11",
+        "1"
+      ],
+      "source": "https://www.anews.com.tr/tech/2026/12/09/claude-ai-helps-researcher-identify-dwarf-planet-candidate",
+      "evidence": "記事中盤（MIT-led team ... designated it TESS TNO-2 ／ paper posted online in November reported 11 newly identified TNOs ／ About a week after starting ... ／ do not establish that the object is formally a dwarf planet）",
+      "selfReport": false
+    },
+    {
+      "item": "a3",
+      "claim": "Microsoftのブラッド・スミス副会長兼社長が2026年12月8日、65ページの白書「AI Safety Can't Wait」を公表し、超党派のAI安全法を2027年前半に成立させるよう米議会に要求。危険と判断した最先端モデルの公開を政府が止める権限を求める",
+      "values": [
+        "2026-12-08",
+        "12",
+        "8",
+        "65",
+        "2027"
+      ],
+      "source": "https://thenextweb.com/news/microsoft-ai-safety-law-halt-frontier-models-brad-smith",
+      "evidence": "The Next Web（2026年12月8日付）の冒頭と Primary sources（white paper, 65 pages）、Core proposal の節",
+      "selfReport": false
+    },
+    {
+      "item": "a3",
+      "claim": "白書は5段階（5つの段階）を挙げる：最も危険な能力（the most dangerous AI capabilities、他の能力と比べて最も危険なもの）に法律で上限、公開前の政府試験、クラウド事業者の本人確認、インシデント対応、国際協力（5つの対策）。試験は本当の最先端のみで、重み公開モデルは除外し本人確認で対応",
+      "values": [
+        "5",
+        "5段階"
+      ],
+      "source": "https://thenextweb.com/news/microsoft-ai-safety-law-halt-frontier-models-brad-smith",
+      "evidence": "Five steps の節と Other proposals の節（true frontier only; open-weight models excluded, KYC at cloud providers instead）",
+      "selfReport": false
+    },
+    {
+      "item": "a3",
+      "claim": "暗号を破るAIと、際限のない計算資源による自律的な再帰的自己改善は民間に認めない。最先端での民間の計算量の上限を検討。スミス氏はCNBCで2029年か2030年ごろには計算資源は国立研究所に置くべきかもと発言。重大インシデントは確認から72時間以内に報告。研究の自律性を3段階で定義",
+      "values": [
+        "72",
+        "72時間",
+        "3",
+        "2029",
+        "2030"
+      ],
+      "source": "https://thenextweb.com/news/microsoft-ai-safety-law-halt-frontier-models-brad-smith",
+      "evidence": "Off-limits to private companies の節、Other proposals（compute limits; 72 hours; three levels of AI research autonomy）、Quotes（CNBC, national lab）",
+      "selfReport": false
+    },
+    {
+      "item": "a3",
+      "claim": "企業が安全対策を加えるまで規制当局が公開を遅らせられるようにすることを明記。Microsoftは2023年に免許制を提案",
+      "values": [
+        "2023"
+      ],
+      "source": "https://finance.yahoo.com/technology/article/microsoft-government-should-be-able-to-block-dangerous-ai-models-132417973.html",
+      "evidence": "Yahoo Finance（2026年12月8日）の本文（explicitly calls for regulators to be able to delay a launch until a company implements safety fixes ／ since at least 2023 proposed licensing）",
+      "selfReport": false
+    },
+    {
+      "item": "a3",
+      "claim": "FTによるとトランプ政権はAI規制に反対しており、超党派法案には拒否権の可能性",
+      "values": [],
+      "source": "https://thenextweb.com/news/microsoft-ai-safety-law-halt-frontier-models-brad-smith",
+      "evidence": "Political context の節（Financial Times reports the Trump administration opposes AI regulation ... could face a veto）",
+      "selfReport": false
+    },
+    {
+      "item": "a4",
+      "claim": "GPTFF-metalの論文が2026年12月8日にarXivに投稿（v1）。既存のGPTFFの構造を金属向けに作り替え、OMat24（Open Materials 2024）の金属・合金構造2,400万個超（24 million）で学習、学習可能パラメータ約122万（1.22 million）。エネルギー・力・応力を同時に予測",
+      "values": [
+        "2026-12-08",
+        "12",
+        "8",
+        "2024",
+        "24",
+        "2,400万",
+        "2,400",
+        "1.22",
+        "122万",
+        "約122万",
+        "122"
+      ],
+      "source": "https://arxiv.org/abs/2612.12825",
+      "evidence": "arXivの要旨ページの投稿履歴（v1, Tue, 8 Dec 2026）と要旨前半（more than 24 million metal and alloy structures from OMat24; about 1.22 million trainable parameters; jointly predicts energies, forces, stresses）",
+      "selfReport": true
+    },
+    {
+      "item": "a4",
+      "claim": "OMat24の検証用の56元素・397,129構造で評価。力を優先した版の力の平均絶対誤差78.9 meV/Å、エネルギーと力を同じ重みにした版のエネルギーの平均絶対誤差19.0 meV/atom",
+      "values": [
+        "56",
+        "397,129",
+        "397129",
+        "78.9",
+        "19.0",
+        "19",
+        "24",
+        "1",
+        "2"
+      ],
+      "source": "https://arxiv.org/abs/2612.12825",
+      "evidence": "要旨中盤（validation subset of 397,129 configurations across 56 metallic elements; force-prioritized version force MAE 78.9 meV/Å; equal-weight version energy MAE 19.0 meV/atom）",
+      "selfReport": true
+    },
+    {
+      "item": "a4",
+      "claim": "弾性定数、フォノン分散、格子熱伝導率、融点、空孔の移動障壁がDFTや実験とおおむね合うと著者らは主張",
+      "values": [],
+      "source": "https://arxiv.org/abs/2612.12825",
+      "evidence": "要旨後半（for selected systems, predictions generally agree with DFT or experimental references for elastic constants, phonon dispersions, ...）",
+      "selfReport": true
+    },
+    {
+      "item": "a4",
+      "claim": "公開状況：arXivの要旨ページにコード・学習済みモデルへのリンクはなく、公開は未確認。必要な環境も要旨ページに記載なし（本文は未確認）",
+      "values": [],
+      "source": "https://arxiv.org/abs/2612.12825",
+      "evidence": "arXivの要旨ページ。コードやデータへのリンクはなく、DOI・PDFと一般的な外部サービスへのリンクのみ。計算機資源の記述は要旨にない",
+      "selfReport": false
+    },
+    {
+      "item": "a1",
+      "claim": "試験はMITの研究者2人が主導し、Anthropicがアカウントを提供",
+      "values": [
+        "2"
+      ],
+      "source": "https://thenextweb.com/news/anthropic-claude-code-social-scientists-trial-projects-not-papers",
+      "evidence": "The Next Web の試験の説明（Two MIT researchers led the study, and Anthropic provided the accounts）",
+      "selfReport": false
+    }
+  ]
+}
