@@ -1,0 +1,171 @@
+{
+  "id": "2026-12-14",
+  "title": "第10号　Microsoft、100原子までの結晶を生成するMatterGen2を論文で発表　高誘電率材料の候補はDFTで260件を確認",
+  "period": "2026年12月11日〜14日",
+  "published": "2026-12-14",
+  "editorNote": "Microsoft Researchは12月10日、100原子までの無機結晶を生成するMatterGen2の論文をarXivに出しました。同じ日にAnthropicは、社内の未発表モデルを理由にリスク評価を引き上げて次のモデルの事前学習を1月まで遅らせると発表し、翌11日にはOpenAIがGPT-6.3 Astraを公開しています。",
+  "leadId": "a1",
+  "items": [
+    {
+      "id": "a1",
+      "cat": "AI×第一原理計算",
+      "date": "2026-12-10",
+      "title": "Microsoft、結晶生成モデルMatterGen2の論文を公開　単位胞100原子まで、高誘電率材料の条件を満たす新規候補をDFTで260件確認",
+      "summary": "Microsoft Research AI for Scienceのチームは12月10日、無機結晶の生成モデルMatterGen2の論文をarXivに出しました（査読前）。比較に使った前のMatterGenの学習データの1つ（Alex-MP-20）は20原子までの構造でしたが、MatterGen2は100原子までの230万構造で学習しています。高誘電率材料を狙って各モデルで10,240構造を作った比較では、DFTで条件を満たした新規で安定な構造が260件で、GPT-6.2 Astraの33件、微調整したMatterGenの4件を大きく上回ったと著者らは報告しています。",
+      "detail": "MatterGen2は、前のMatterGenのグラフニューラルネット（GemNet）を拡散トランスフォーマーに置き換えたモデルです。著者らによると、パラメータは約10倍、学習構造は3.8倍に増えた一方、構造の生成は約70倍速くなりました。学習データはMH-26と名付けた集合で、620万構造の参照集合から、凸包からのエネルギーが0.1 eV/atom以下などの条件で選んだ、100原子までの230万構造です。比較に使ったAlex-MP-20は20原子までの約60万構造です。\n\n評価には、安定・重複なし・既知でない（S.U.N.）の割合と、それを入れ子の化学系にまで広げて厳しくした×-S.U.N.の割合を使っています。20原子を超える構造では、MatterGen2の×-S.U.N.の割合は18.0〜21.1%で、比べたモデルの中で最も高かったとしています。単純なS.U.N.の割合ではGPT-6.2 Astraのほうが高い（35.7〜49.2%）ものの、厳しい基準では10.5%以下に下がると著者らは書いています。\n\n高誘電率材料の探索では、バンドギャップ3 eV以上、誘電率30以上などを目標にし、各モデルで10,240構造を生成してDFTで確かめました。条件を満たした新規・安定な構造はMatterGen2が260件、GPT-6.2 Astraが33件、微調整したMatterGenが4件でした。既存のデータベースを物性予測モデルでふるい分ける方法では28件で、著者らはこれと比べて約9倍としています（260÷28≒9.3）。200万構造を生成した実験では、DFTと動的安定性の確認を通った14,313の候補から著者ら自身の参照集合（MH-26-ref）にない構造の型（プロトタイプ）が8,410得られたといいます。\n\n生成と評価はいずれも著者らの計算です。論文の本文には、コードや学習済みモデルを公開するかどうかの記載が見当たりませんでした。",
+      "sources": [
+        {
+          "name": "arXiv：MatterGen2: Inverse design of inorganic materials with up to 100 atoms",
+          "url": "https://arxiv.org/html/2612.17224v1",
+          "type": "primary"
+        }
+      ],
+      "visual": [
+        {
+          "type": "stats",
+          "headline": "高誘電率材料を狙った生成で、DFTの確認を通った新規・安定な構造が260件（著者らの報告）",
+          "items": [
+            { "value": "260件", "label": "条件を満たした新規・安定な構造", "note": "各モデル10,240構造を生成して比較" },
+            { "value": "100原子", "label": "学習・生成する単位胞の上限", "note": "比較したMatterGenの学習データ（Alex-MP-20）は20原子まで" },
+            { "value": "約70倍", "label": "生成の速さ", "note": "前のMatterGenと比べて" }
+          ]
+        },
+        {
+          "type": "bars",
+          "title": "同じ10,240構造の生成で、目標の物性を満たした新規構造はMatterGen2が260件",
+          "unit": "件",
+          "highlight": 0,
+          "items": [
+            { "label": "MatterGen2", "value": 260 },
+            { "label": "GPT-6.2 Astra", "value": 33 },
+            { "label": "MatterGen（微調整）", "value": 4 }
+          ],
+          "note": "バンドギャップ3 eV以上・誘電率30以上などをDFTで確認した、新規・安定な構造の数。著者らの論文から"
+        }
+      ],
+      "access": {
+        "code": "未確認",
+        "weights": "未確認",
+        "data": "未確認",
+        "url": "https://arxiv.org/html/2612.17224v1"
+      },
+      "resources": "学習は32のGPUワーカーで分散して行ったと記載（GPUの種類と学習時間は論文に記載なし）。生成速度の計測にはNVIDIA A100（80 GB）を使用"
+    },
+    {
+      "id": "a2",
+      "cat": "AIの大きな動き",
+      "date": "2026-12-10",
+      "title": "Anthropic、社内モデル「Model 7」を理由にリスク評価を引き上げ　次の最先端モデルの事前学習を1月まで延期",
+      "summary": "Anthropicは12月10日、8月に出したリスク報告書の2つの項目を改めました。AIによるAI研究の自動化のリスクを「低い」から「不確か」に変え、AIの目的が人の意図からずれるリスクは「低い」のまま8月より高まったとしています。次の最先端モデルの事前学習は1月まで遅らせます。",
+      "detail": "同社の発表によると、評価を変えた理由は、社内で最も性能の高いモデル（報告書では「Model 7」と呼ぶ）が8月の報告書のモデルより大幅に高性能になり、安全だと言い切る確信を持ちにくくなったことです。特定の事故が起きたわけではないとしています。ずれのリスクについて、8月は証拠の上では「非常に低い」としつつ、サイバー評価での事案を分析している間の予防として「低い」と評価していました。アルジャジーラは「非常に低い」から「低い」に上げたと報じており、同社の発表の書き方とは食い違っています。AI研究の自動化のリスクについては「低い」とはもう言えないが、「中」や「高」とするのは言い過ぎだとし、モデルの重みを盗まれないための守りが業界全体でまだ十分でないことを大きな理由に挙げています。\n\n対策として、新しい最先端モデルを性能向上の研究に使う前に14日間待つ試験的な決まり、強化学習や社内での利用の前に書面でリスクを評価すること、大幅に強い学習や公開には責任者（Responsible Scaling Officer）の承認を要すること、重みを守るために使える計算機を厳しく限ることを挙げました。事前学習は1月まで延期し、さらに延びる可能性もあるとしています。小規模な研究や実験的な学習は続けます。\n\nアルジャジーラによると、81ページの報告書では、Model 7は人と一緒に使えば研究を大きく速められるが、研究を完全に自動化するには至っていないと評価しています。同紙は、延期は少なくとも6週間で、100人を超える社員をアラインメントとセキュリティの仕事に移したと報じていますが、同社の発表ページにはこの人数の記載はありませんでした。",
+      "sources": [
+        {
+          "name": "Anthropic：Risk Report updates",
+          "url": "https://anthropic.com/news/risk-report-updates",
+          "type": "primary"
+        },
+        {
+          "name": "Al Jazeera：Anthropic says 'catastrophic' AI risks have grown since last assessment",
+          "url": "https://aljazeera.com/economy/2026/12/11/anthropic-says-catastrophic-ai-risks-have-grown-since-last-assessment",
+          "type": "news"
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "cat": "環境・ツール",
+      "date": "2026-12-11",
+      "title": "OpenAI、GPT-6.3 Astraを公開　API料金は据え置き、科学研究の課題を測る試験で78.9%",
+      "summary": "OpenAIは12月11日、新しい主力モデルGPT-6.3 Astraを公開しました。ChatGPTとCodexの有料プランで順次使えるようになり、APIの料金は前のGPT-6.2 Astraと同じ入力100万トークンあたり8ドル、出力40ドルです。科学研究の作業を測るTerminal-Bench-Scienceでは78.9%と、同社は発表しています。",
+      "detail": "同社の発表によると、ChatGPTとCodexでの利用枠は、Plus・Pro・Businessの各プランでGPT-6.2 Astraの3倍になり、APIの標準と高速のモードはどちらも25%速くなりました。音声と動画を直接理解する機能も順次使えるようになります。Fortuneによると、アルトマンCEOは記者向けの説明で、6.2は扱いにくいという声があり、意図をくみ取りやすくしたと話しました。\n\n同社が示した比較表では、Terminal-Bench-Science 0.1で、GPT-6.3 Astraは78.9%、Claude Fable 5.2は74.6%、Gemini 4 Neonは70.5%、Claude Opus 5.5は63.3%でした。ほかの試験では結果が分かれ、総合的な指標AA Intelligence Index v5.0.2ではClaude Fable 5.2の64.8に対して64.0でした。\n\nCodexとAPIには、1つの依頼に何時間も、ときには1日以上かけて取り組む「persistent mode」が加わりました。社内の評価では1問に最大24時間をかけ、出題された時点で未解決だった数学の研究問題では、通常の最大の設定の67.3%に対して78.5%を解いたとしています。数値はいずれも同社の発表ベースです。\n\n安全面では、同社の基準でサイバーセキュリティの能力を「Critical」、生物・化学とAIの自己改善を「High」と評価し、GPT-6.2 Astraと同じ水準だとしています。",
+      "sources": [
+        {
+          "name": "OpenAI：Introducing GPT-6.3 Astra",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+          "type": "primary"
+        },
+        {
+          "name": "Fortune：OpenAI launches new frontier model GPT-6.3",
+          "url": "https://fortune.com/2026/12/11/openai-launches-new-frontier-model-gpt-6-3-ceo-sam-altman-says-it-is-not/",
+          "type": "news"
+        }
+      ],
+      "visual": {
+        "type": "bars",
+        "title": "科学研究の作業を測る試験で、GPT-6.3 Astraは78.9%（同社の比較表）",
+        "unit": "%",
+        "highlight": 0,
+        "items": [
+          { "label": "GPT-6.3 Astra", "value": 78.9 },
+          { "label": "Claude Fable 5.2", "value": 74.6 },
+          { "label": "Gemini 4 Neon", "value": 70.5 },
+          { "label": "Claude Opus 5.5", "value": 63.3 }
+        ],
+        "note": "Terminal-Bench-Science 0.1。OpenAIの発表ページの表から"
+      },
+      "access": {
+        "weights": "非公開",
+        "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+      },
+      "resources": "ChatGPT・Codexの有料プラン（Plus、Pro、Business、Edu、Enterprise）か、API（モデル名 gpt-6.3-astra）。API料金は入力100万トークンあたり8ドル、出力40ドル"
+    },
+    {
+      "id": "a4",
+      "cat": "AIの研究力",
+      "date": "2026-12-09",
+      "title": "ブルックヘブン研究所、研究用のAIエージェントを「知識の部品」に分けてClaude Codeに移植　DFTの格子定数は元の結果との差0.11%",
+      "summary": "米ブルックヘブン国立研究所のチームは、分子動力学やDFTの計算を自動で行う4つのAIエージェントの仕組みから、分野の知識だけを部品として取り出し、汎用のコーディングエージェントに渡すと元の結果を再現できたとする論文をarXivに出しました（査読前、12月9日投稿）。",
+      "detail": "著者らは、計画を立てる、道具を選ぶ、失敗から立て直すといった働きは今のコーディングエージェントがすでに持っているので、科学研究用に作り込んだ複数エージェントの仕組みの多くは要らなくなったと主張しています。残すべきは分野の知識で、これを特定の枠組みに依存しない道具・手順書・資料の部品（Portable Units of Knowledge）にまとめました。\n\n試したのは、LAMMPSで合金を調べるAtomAgentsとLAMMPS-Agents、Quantum ESPRESSOでDFTを回すDREAMS、放射光ビームラインを操作するVISIONの4つで、3種類の枠組み（AutoGen、LangGraph、独自）で作られていました。部品はClaude Code（Claude Opus 4.7、4.8、5.5）に渡しました。体心立方のリチウムの格子定数は3.4398 Åで、人の専門家が求めたDFTの値との差は0.11%、Ni–Cu合金の融点は1813 Kで、元のエージェントの1814 K、専門家の1830 Kと近い値でした。OpenAIのCodex CLIでも試し、格子定数は3.4414 Åでした。\n\n論文と研究者のデータ一式を渡してエージェントに部品を作らせた試験では、1回で約30分、研究者の実際の手順とおよそ9割合ったとしていますが、これは数値で測ったものではなく著者らのおおまかな判断です。著者らは、手順の順番を厳密に保証したい場面では作り込んだ仕組みがまだ要るかもしれないと書いています。",
+      "sources": [
+        {
+          "name": "arXiv：Portable Units of Knowledge for Framework-Free Scientific Agent Systems",
+          "url": "https://arxiv.org/pdf/2612.15769",
+          "type": "primary"
+        }
+      ],
+      "visual": {
+        "type": "stats",
+        "headline": "部品を渡したClaude Codeが求めたリチウムの格子定数は、専門家のDFTの値と0.11%差（著者らの報告）",
+        "items": [
+          { "value": "0.11%", "label": "体心立方リチウムの格子定数の差", "note": "人の専門家のDFTの値と比べて" },
+          { "value": "4つ", "label": "移植したAIエージェントの仕組み" }
+        ]
+      },
+      "access": {
+        "code": "公開",
+        "data": "公開"
+      },
+      "resources": "Claude Code（またはCodex CLI）と、LAMMPS・Quantum ESPRESSO・Phonopyなどの計算ソフト。計算機の要件は論文に記載なし"
+    },
+    {
+      "id": "a5",
+      "cat": "AIの大きな動き",
+      "date": "2026-12-10",
+      "title": "Google DeepMind、どのキナーゼがどこをリン酸化するかを予測するAlphaFold Kinomeを発表　6生物種で1億5,000万件超",
+      "summary": "Google DeepMindは12月10日、AlphaFold 3をもとに、細胞の信号を伝える酵素キナーゼがどのたんぱく質のどの部位に働くかを予測するAlphaFold Kinomeを発表しました。ヒトと5つのモデル生物について1億5,000万件を超える予測を、欧州バイオインフォマティクス研究所と公開します。",
+      "detail": "同社によると、モデルはキナーゼと標的のたんぱく質の全長、補因子を3次元でまとめて扱います。学習に使っていないヒトの部位で試すと、活性のあるヒトのセリン・スレオニンキナーゼ372種類の中で本当のキナーゼはふつう上位12位以内に入り、実験のペプチドスクリーニングの上位33位前後より絞り込めるとしています。ヒトとマウスのデータだけで学習し、分裂酵母に使った場合も、109種類のキナーゼの中で本当のキナーゼの順位の中央値は4位でした。\n\n予測には5段階の信頼度が付き、信頼度の低い部位は判断を控えるよう示されます。予測結果はAlphaFold Databaseに入り、非営利の研究には無料です。コードやモデルの重みを公開するかは発表ページに書かれていません。性能は同社の発表ベースです。",
+      "sources": [
+        {
+          "name": "Google DeepMind：AlphaFold Kinome: mapping the internal wiring of the cell",
+          "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+          "type": "primary"
+        }
+      ],
+      "visual": {
+        "type": "stats",
+        "headline": "ヒトのセリン・スレオニンキナーゼ372種類から、本当のキナーゼをふつう上位12位以内に絞り込む（同社の発表）",
+        "items": [
+          { "value": "12位", "label": "本当のキナーゼの典型的な順位", "note": "実験のペプチドスクリーニングは33位前後" },
+          { "value": "1.5億件超", "label": "公開する予測", "note": "ヒトと5つのモデル生物" }
+        ]
+      },
+      "access": {
+        "code": "未確認",
+        "weights": "未確認",
+        "data": "公開",
+        "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
+      },
+      "resources": "予測結果はAlphaFold Databaseで見られる（非営利の研究は無料）。モデルを動かす環境は発表ページに記載なし"
+    }
+  ]
+}

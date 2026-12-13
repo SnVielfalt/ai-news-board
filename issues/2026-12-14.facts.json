@@ -1,0 +1,238 @@
+{
+  "issue": "2026-12-14",
+  "checkedAt": "2026-12-14",
+  "claims": [
+    {
+      "item": "a1",
+      "claim": "Microsoft Research AI for ScienceのチームがMatterGen2の論文をarXivに出した（v1は2026年12月10日、cond-mat.mtrl-sci、査読前）。論文タイトルは100原子まで",
+      "values": ["2026-12-10", "12", "10", "2", "100", "2026"],
+      "source": "https://arxiv.org/html/2612.17224v1",
+      "evidence": "arXiv HTML版の冒頭（arXiv:2612.17224v1、10 Dec 2026）と著者の所属（全員Microsoft Research AI for Science）",
+      "selfReport": true
+    },
+    {
+      "item": "a1",
+      "claim": "MatterGenのGemNetを拡散トランスフォーマーに置き換え。パラメータ約10倍、学習構造3.8倍、生成は約70倍速い（前のMatterGenと比べて）",
+      "values": ["10", "3.8", "70"],
+      "source": "https://arxiv.org/html/2612.17224v1",
+      "evidence": "序論・手法の節のMatterGenとの比較（about 10x parameters, 3.8x structures, about 70x faster generation。表4の実測は69倍：A100で3,414.77 GPU分÷49.38 GPU分）",
+      "selfReport": true
+    },
+    {
+      "item": "a1",
+      "claim": "学習データMH-26は620万構造の参照集合MH-26-refから、凸包から0.1 eV/atom以下などの条件で選んだ100原子までの230万構造。比較のAlex-MP-20（比較したMatterGenの学習データの1つ）は20原子までの約60万構造",
+      "values": ["620", "0.1", "100", "230", "26", "20", "60", "2.3", "6.2", "0.6"],
+      "source": "https://arxiv.org/html/2612.17224v1",
+      "evidence": "データの節（MH-26: 2.3M structures up to 100 atoms from 6.2M MH-26-ref; 0.1 eV/atom above hull; Alex-MP-20 about 0.6M structures up to 20 atoms）",
+      "selfReport": false
+    },
+    {
+      "item": "a1",
+      "claim": "20原子を超える構造で、MatterGen2の×-S.U.N.の割合は18.0〜21.1%で、比べたモデルの中で最も高い。単純なS.U.N.ではGPT-6.2 Astraが35.7〜49.2%と高いが、×-S.U.N.では10.5%以下",
+      "values": ["20", "18.0", "21.1", "6.2", "35.7", "49.2", "10.5"],
+      "source": "https://arxiv.org/html/2612.17224v1",
+      "evidence": "無条件生成の結果の節と表（atom-count bins above 20, ×-S.U.N. 18.0-21.1% highest among models; GPT-6.2 Astra S.U.N. 35.7-49.2%, ×-S.U.N. at most 10.5%）",
+      "selfReport": true
+    },
+    {
+      "item": "a1",
+      "claim": "高誘電率材料（バンドギャップ3 eV以上、誘電率30以上など）で各モデル10,240構造を生成しDFTで確認。条件を満たした新規・安定構造はMatterGen2が260件で、GPT-6.2 Astraの33件、微調整MatterGenの4件を上回る。既存データベースのふるい分けは28件で、約9倍（260÷28≒9.3）",
+      "values": ["3", "30", "10,240", "260", "6.2", "33", "4", "28", "9", "9.3"],
+      "source": "https://arxiv.org/html/2612.17224v1",
+      "evidence": "高誘電率材料の節（targets band gap >=3 eV, total kappa >=30, FoM >=210 eV; 10,240 structures per model; DFT-validated ×-S.U.N.T.: 260 / 33 / 4; screening MH-26 gave 28 meeting targets; nine-fold claim = 260 vs 28）。260÷28=9.29",
+      "selfReport": true
+    },
+    {
+      "item": "a1",
+      "claim": "200万構造を生成し、DFTと動的安定性の確認を通った14,313の候補から8,410のプロトタイプ（新規かどうかは著者らの参照集合MH-26-refとの照合）",
+      "values": ["200", "14,313", "8,410"],
+      "source": "https://arxiv.org/html/2612.17224v1",
+      "evidence": "新規プロトタイプの節（two million samples; 8,410 prototypes from 14,313 candidates passing DFT and dynamical stability）",
+      "selfReport": true
+    },
+    {
+      "item": "a1",
+      "claim": "公開状況：論文本文（HTML版の全体）にコード・学習済みモデル・データの公開に関する記載が見当たらず、いずれも未確認",
+      "values": [],
+      "source": "https://arxiv.org/html/2612.17224v1",
+      "evidence": "HTML版を最初から最後まで分けて読み、code/data availability の節やリポジトリへのリンクがないことを確認。ページ下部のライセンスはarXivの論文自体のもの",
+      "selfReport": false
+    },
+    {
+      "item": "a1",
+      "claim": "必要な環境：学習は32のGPUワーカーで分散（GPUの種類と学習時間は記載なし）。生成速度の計測はNVIDIA A100（80 GB）",
+      "values": ["32", "100", "80"],
+      "source": "https://arxiv.org/html/2612.17224v1",
+      "evidence": "付録A.3と表2（global batch 1,536 = 32 GPU workers x 48）、表4の注記（sampling timings on NVIDIA A100 80 GB）",
+      "selfReport": false
+    },
+    {
+      "item": "a2",
+      "claim": "Anthropicが2026年12月10日、8月のリスク報告書の2項目を更新。AI研究自動化のリスクを「低い」から「不確か」に。ずれ（misalignment）のリスクは「低い」のまま8月より高まった（8月は証拠上very lowだが予防的にlowと評価）。アルジャジーラの「非常に低い→低い」とは食い違い。次の最先端モデルの事前学習を1月まで延期（さらに延びる可能性）",
+      "values": ["2026-12-10", "12", "10", "8", "1", "2"],
+      "source": "https://anthropic.com/news/risk-report-updates",
+      "evidence": "発表ページ冒頭の日付（December 10, 2026）と本文の評価の変更、事前学習の延期（until January）",
+      "selfReport": false
+    },
+    {
+      "item": "a2",
+      "claim": "Model 7は社内で最も性能の高いモデル（current best internal model。社内のモデルと比べて）で、8月のモデルより大幅に高性能で確信を持ちにくくなったことが理由。特定の事故ではない。「中」「高」は言い過ぎ。重みの盗難への守りが不十分なことが大きな理由",
+      "values": ["7", "8"],
+      "source": "https://anthropic.com/news/risk-report-updates",
+      "evidence": "発表ページの評価理由の段落（not tied to an internal incident; medium or high would overstate; security as central reason）",
+      "selfReport": false
+    },
+    {
+      "item": "a2",
+      "claim": "対策：14日間の試験的な待機期間、書面のリスク評価、Responsible Scaling Officerの承認、計算機の制限。小規模な研究は続ける",
+      "values": ["14"],
+      "source": "https://anthropic.com/news/risk-report-updates",
+      "evidence": "発表ページの新しい安全策の列挙（experimental 14-day waiting period 等）",
+      "selfReport": false
+    },
+    {
+      "item": "a2",
+      "claim": "アルジャジーラ：81ページの報告書、Model 7は完全自動化に至らないが人と一緒なら大きく加速。延期は少なくとも6週間、100人超をアラインメントとセキュリティに配置換え",
+      "values": ["81", "7", "6", "100"],
+      "source": "https://aljazeera.com/economy/2026/12/11/anthropic-says-catastrophic-ai-risks-have-grown-since-last-assessment",
+      "evidence": "アルジャジーラ記事（2026年12月11日）の本文。人数は同社の発表ページになく、記事にその旨を書いた",
+      "selfReport": false
+    },
+    {
+      "item": "a3",
+      "claim": "OpenAIが2026年12月11日にGPT-6.3 Astraを公開。API料金は入力100万トークンあたり8ドル、出力40ドルで、GPT-6.2 Astraから据え置き",
+      "values": ["2026-12-11", "6.3", "6.2", "100", "8", "40", "12", "11"],
+      "source": "https://fortune.com/2026/12/11/openai-launches-new-frontier-model-gpt-6-3-ceo-sam-altman-says-it-is-not/",
+      "evidence": "Fortune記事の日付（December 11, 2026）と料金の段落（unchanged from GPT-6.2 Astra）。OpenAIのページにも同じ料金",
+      "selfReport": false
+    },
+    {
+      "item": "a3",
+      "claim": "Plus・Pro・Businessの利用枠はGPT-6.2 Astraの3倍、APIの標準・高速モードは25%速い（同社の発表）",
+      "values": ["6.2", "3", "25"],
+      "source": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "evidence": "OpenAI発表ページの提供の節",
+      "selfReport": true
+    },
+    {
+      "item": "a3",
+      "claim": "Terminal-Bench-Science 0.1：GPT-6.3 Astra 78.9%、Claude Fable 5.2 74.6%、Gemini 4 Neon 70.5%、Claude Opus 5.5 63.3%。AA Intelligence Index v5.0.2はFable 5.2の64.8に対し64.0",
+      "values": ["0.1", "78.9", "5.2", "74.6", "4", "70.5", "5.5", "63.3", "5.0.2", "5.0", "2", "64.8", "64.0", "6.3"],
+      "source": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "evidence": "OpenAI発表ページの比較表",
+      "selfReport": true
+    },
+    {
+      "item": "a3",
+      "claim": "persistent mode：1日以上かかることもあり、社内評価では1問最大24時間。出題時点で未解決だった数学研究問題（open when first posed）で78.5%（最大の通常設定は67.3%）",
+      "values": ["1", "24", "78.5", "67.3"],
+      "source": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "evidence": "OpenAI発表ページのpersistent modeの節",
+      "selfReport": true
+    },
+    {
+      "item": "a3",
+      "claim": "安全面：サイバーはCritical、生物・化学とAIの自己改善はHighで、GPT-6.2 Astraと同水準",
+      "values": ["6.2"],
+      "source": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "evidence": "OpenAI発表ページのPreparedness Frameworkの段落",
+      "selfReport": false
+    },
+    {
+      "item": "a3",
+      "claim": "公開状況：重みは非公開（ChatGPT・Codex・APIでの提供のみで、重みの配布はない）",
+      "values": [],
+      "source": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "evidence": "OpenAI発表ページの提供方法の節（ChatGPT、Codex、API as gpt-6.3-astra）",
+      "selfReport": false
+    },
+    {
+      "item": "a3",
+      "claim": "必要な環境：ChatGPT・Codexの有料プラン（Plus、Pro、Business、Edu、Enterprise）かAPI（gpt-6.3-astra）。料金は入力100万トークンあたり8ドル、出力40ドル",
+      "values": ["6.3", "100", "8", "40"],
+      "source": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "evidence": "OpenAI発表ページの提供と料金の節",
+      "selfReport": false
+    },
+    {
+      "item": "a4",
+      "claim": "ブルックヘブン国立研究所Center for Functional NanomaterialsのMathur、Tsai、Yagerが論文をarXivに投稿（v1は2026年12月9日、査読前）",
+      "values": ["2026-12-09", "12", "9"],
+      "source": "https://arxiv.org/pdf/2612.15769",
+      "evidence": "PDFの著者・所属とarXivの日付スタンプ（9 Dec 2026, v1）",
+      "selfReport": false
+    },
+    {
+      "item": "a4",
+      "claim": "4つの仕組み（AtomAgents、LAMMPS-Agents、DREAMS、VISION）、3種類の枠組み（AutoGen、LangGraph、独自）から部品を取り出し、Claude Code（Claude Opus 4.7、4.8、5.5）に渡して元の結果を再現",
+      "values": ["4", "3", "4.7", "4.8", "5.5"],
+      "source": "https://arxiv.org/pdf/2612.15769",
+      "evidence": "要旨と実験の節（four existing systems across three frameworks; Claude Code with Claude Opus 4.7, 4.8, 5.5）",
+      "selfReport": true
+    },
+    {
+      "item": "a4",
+      "claim": "体心立方Liの格子定数3.4398 Åで、人の専門家のDFT参照値との差0.11%。Ni–Cuの融点1813 K（元のエージェント1814 K、専門家1830 K）。Codex CLIでは3.4414 Å",
+      "values": ["3.4398", "0.11", "1813", "1814", "1830", "3.4414"],
+      "source": "https://arxiv.org/pdf/2612.15769",
+      "evidence": "結果の節（DREAMS BCC Li 3.4398 Å, 0.11% from human-expert DFT reference; LAMMPS-Agents Ni–Cu 1813 K vs 1814 K vs 1830 K）と付録D（Codex 3.4414 Å）",
+      "selfReport": true
+    },
+    {
+      "item": "a4",
+      "claim": "論文とデータ一式を渡した構築は1回約30分、研究者の手順とおよそ9割一致（数値ではなく著者らのおおまかな判断）",
+      "values": ["1", "30", "9"],
+      "source": "https://arxiv.org/pdf/2612.15769",
+      "evidence": "表8（paper + corpus: 30 min, about 90% correct）。90%は定性的な見積もりと本文にある",
+      "selfReport": true
+    },
+    {
+      "item": "a4",
+      "claim": "公開状況：コードとデータはGitHub（CFN-softbio/PUK）で公開と論文に記載。ライセンスの記載なし。リポジトリのページはこの号では開けていない",
+      "values": [],
+      "source": "https://arxiv.org/pdf/2612.15769",
+      "evidence": "論文のData and Code Availabilityの節",
+      "selfReport": false
+    },
+    {
+      "item": "a4",
+      "claim": "必要な環境：Claude Code（またはCodex CLI）と、LAMMPS・Quantum ESPRESSO・Phonopyなど。計算機の要件は論文に記載なし",
+      "values": [],
+      "source": "https://arxiv.org/pdf/2612.15769",
+      "evidence": "実験の節と付録D（使ったソフト）。GPUやコア数などの記載はない",
+      "selfReport": false
+    },
+    {
+      "item": "a5",
+      "claim": "Google DeepMindが2026年12月10日にAlphaFold Kinomeを発表。AlphaFold 3がもと。ヒトと5つのモデル生物（6生物種）で1億5,000万件（1.5億件）超の予測をEMBL-EBIと公開",
+      "values": ["2026-12-10", "12", "10", "3", "5", "6", "1", "5,000", "1.5", "150"],
+      "source": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "evidence": "ブログの日付（December 10, 2026）と本文（built on AlphaFold 3; more than 150 million predictions across six species with EMBL-EBI）",
+      "selfReport": false
+    },
+    {
+      "item": "a5",
+      "claim": "活性のあるヒトのセリン・スレオニンキナーゼ372種類で本当のキナーゼはふつう上位12位以内、ペプチドスクリーニングは33位前後。分裂酵母の109種類で順位の中央値4位。信頼度は5段階",
+      "values": ["372", "12", "33", "109", "4", "5"],
+      "source": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "evidence": "ブログの性能の段落と図の説明",
+      "selfReport": true
+    },
+    {
+      "item": "a5",
+      "claim": "公開状況：予測結果はAlphaFold Databaseで公開（非営利研究は無料）。コード・重みの公開は記載なし",
+      "values": [],
+      "source": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "evidence": "ブログの提供の段落",
+      "selfReport": false
+    },
+    {
+      "item": "a5",
+      "claim": "必要な環境：予測結果はAlphaFold Databaseで見られる。モデルを動かす環境の記載はなし",
+      "values": [],
+      "source": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "evidence": "ブログの提供の段落",
+      "selfReport": false
+    }
+  ]
+}

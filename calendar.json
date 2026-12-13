@@ -1,15 +1,6 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-14",
   "events": [
-    {
-      "id": "mlpfits27-reg",
-      "date": "2026-12-10",
-      "kind": "参加登録締切",
-      "title": "MLPfits 2027（機械学習ポテンシャルの5日間ハンズオン、独ボーフム大）参加登録締切",
-      "note": "参加費無料・現地のみ。会期は2027年2月15〜19日。空きがあれば延長の可能性あり",
-      "url": "https://www.theochem2.ruhr-uni-bochum.de/tc/workshops.html.de",
-      "checked": "2026-11-18"
-    },
     {
       "id": "ai4s27oral",
       "date": "2026-12-20",
