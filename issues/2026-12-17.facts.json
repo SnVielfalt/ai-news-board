@@ -1,0 +1,323 @@
+{
+  "issue": "2026-12-17",
+  "checkedAt": "2026-12-17",
+  "claims": [
+    {
+      "item": "a1",
+      "claim": "Google DeepMindの科学チームが2026年12月15日にブログ記事「How Gemini 4 is helping scientists accelerate their research」を公開。Gemini 4をAntigravityで使った事例",
+      "values": [
+        "2026-12-15",
+        "12",
+        "15",
+        "4"
+      ],
+      "source": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+      "evidence": "記事冒頭の日付（Dec 15, 2026）と著者表記（Google DeepMind Science team）",
+      "selfReport": false
+    },
+    {
+      "item": "a1",
+      "claim": "引用数の多いオープンソースのシミュレーションエンジン上位10本のうち9本を高速化。8系統（CP2K、xTB/tblite、APBS/PDB2PQR、AutoDock Vina、LAMMPS、GROMACS、SWAT+、CESM）で63件のプルリクエストが取り込まれた。WRFは審査中",
+      "values": [
+        "10",
+        "9",
+        "8",
+        "63"
+      ],
+      "source": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+      "evidence": "シミュレーションソフトの節（speed up 9 of the 10 most-cited open-source simulation engines / 63 pull requests have been merged across eight package families と系統名の列挙）",
+      "selfReport": true
+    },
+    {
+      "item": "a1",
+      "claim": "代表的なワークフローの実行時間は平均で最大54%短縮、個別の例では最大96%短縮。標準的なxTBは平均44%短縮。年に3万7,000本を超える論文で引用（高速化する前の各ソフトと比べて）",
+      "values": [
+        "54",
+        "96",
+        "44",
+        "37,000",
+        "3",
+        "7,000"
+      ],
+      "source": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+      "evidence": "同節（runs take up to 54% less time on average / individual cases take up to 96% less time / standard xTB workflows taking 44% less time on average / cited in over 37,000 papers a year）。「3万7,000」は37,000の和文表記",
+      "selfReport": true
+    },
+    {
+      "item": "a1",
+      "claim": "スタンフォード大学のPatrick Hayden氏（客員研究者）がGeminiとともに3次元の受動的な量子メモリが数学的に可能であることを示す証明を作り、Lean 4で形式検証。arXivに査読前で公開",
+      "values": [
+        "3",
+        "4"
+      ],
+      "source": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+      "evidence": "物理の事例の節（formally verified the proof in Lean 4 / passive 3D quantum memory is mathematically possible / arXiv preprint ahead of peer review）",
+      "selfReport": false
+    },
+    {
+      "item": "a1",
+      "claim": "Antigravityの無償提供の試行に約5万件の応募、100以上の国と地域で1万人を超える大学・非営利の研究者が利用開始",
+      "values": [
+        "5",
+        "100",
+        "1"
+      ],
+      "source": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+      "evidence": "研究者向け提供の節（around 50,000 applications / onboarded over 10,000 academic and nonprofit researchers across more than 100 countries and regions）",
+      "selfReport": true
+    },
+    {
+      "item": "a2",
+      "claim": "東京科学大学の若宮・石川がCatHamIPの論文をarXivに出した（arXiv:2612.21401v1、2026年12月14日、査読前）。77元素、eSEN型等変GNNでエネルギー・力・応力とスピン分極のハミルトニアン（OpenMXの擬原子軌道基底）を出す",
+      "values": [
+        "2026-12-14",
+        "2612.21401",
+        "77"
+      ],
+      "source": "https://arxiv.org/html/2612.21401",
+      "evidence": "arXiv HTML版の冒頭（14 Dec 2026、著者と所属 Institute of Science Tokyo）と要旨・手法の節",
+      "selfReport": false
+    },
+    {
+      "item": "a2",
+      "claim": "事前学習はMatPESの約39.1万PBE構造、ハミルトニアンはUni-HamGNN 2.1を教師に66,367構造。微調整はDFTの3,072構造（表面2,056、バルク1,000、気相分子16）。DFTはOpenMX 4.0、PBE、コリニア。ハバードU・スピン軌道相互作用・分散補正なし",
+      "values": [
+        "39.1",
+        "391",
+        "2.1",
+        "66,367",
+        "3,072",
+        "2,056",
+        "1,000",
+        "16",
+        "4.0"
+      ],
+      "source": "https://arxiv.org/html/2612.21401",
+      "evidence": "データと計算条件の節（about 391k PBE structures from MatPES v2025.2; Uni-HamGNN 2.1 teacher on 66,367 structures; 3,072 spin-polarized DFT structures: 2,056 surface, 1,000 bulk, 16 gas-phase; OpenMX 4.0, PBE, collinear, no Hubbard U, SOC, dispersion）",
+      "selfReport": false
+    },
+    {
+      "item": "a2",
+      "claim": "表面のエネルギー・力の誤差13.8 meV/atom・46.6 meV/Å（単独の機械学習ポテンシャルより3.2・4.9大きい）。吸着エネルギー誤差0.103 eV（139反応、単独のポテンシャルは0.088 eV）。±2 eVのバンドエネルギー誤差0.116 eV（表面0.083、バルク0.347）。dバンド中心0.055 eV。ハミルトニアン要素4.50 meV（教師3.77 meV）。パラメータは単独2モデルの合計より42.3%少ない",
+      "values": [
+        "13.8",
+        "46.6",
+        "3.2",
+        "4.9",
+        "0.103",
+        "139",
+        "0.088",
+        "2",
+        "0.116",
+        "0.083",
+        "0.347",
+        "0.055",
+        "4.50",
+        "3.77",
+        "42.3"
+      ],
+      "source": "https://arxiv.org/html/2612.21401",
+      "evidence": "結果の節と表（surface energy/force MAE 13.8 meV/atom, 46.6 meV/Å, larger by 3.2 and 4.9; E_ads MAE 0.103 vs 0.088 eV on 139 reactions; band energy MAE within ±2 eV 0.116 eV, surfaces 0.083, bulk 0.347; d-band center 0.055 eV; ΔH 4.50 vs 3.77 meV; 42.3% fewer parameters）",
+      "selfReport": true
+    },
+    {
+      "item": "a2",
+      "claim": "公開状況：論文にコードはGitHub（ishikawa-group/cathamip）と記載があるがリポジトリは未確認。教師ハミルトニアンとDFTの微調整・評価データは出版時に公開予定。学習済み重みの記載は未確認",
+      "values": [],
+      "source": "https://arxiv.org/html/2612.21401",
+      "evidence": "Code/Data availability の節（code on GitHub ishikawa-group/cathamip; teacher Hamiltonian matrices and DFT fine-tuning/evaluation data will be made publicly available upon publication）。GitHubのページは取得できず開いて確認できていない",
+      "selfReport": false
+    },
+    {
+      "item": "a2",
+      "claim": "必要な環境：本文に計算機の要件や速度の記載なし（補足資料 Table S3(b) は未確認）。謝辞にTSUBAME4.0の利用",
+      "values": [
+        "4.0",
+        "3"
+      ],
+      "source": "https://arxiv.org/html/2612.21401",
+      "evidence": "謝辞（TSUBAME4.0, Institute of Science Tokyo）。本文で読めた範囲にGPUの機種や推論速度の記載なし",
+      "selfReport": false
+    },
+    {
+      "item": "a3",
+      "claim": "IIT Bombay、VASP Software GmbH、ウィーン大学（Kresse、Marsmanら）がFiTPESの論文を出した。論文の日付は2026年12月10日（査読前）",
+      "values": [
+        "2026-12-10",
+        "2026",
+        "12",
+        "10"
+      ],
+      "source": "https://arxiv.org/pdf/2612.14588",
+      "evidence": "論文冒頭の著者・所属と日付表記（Dated: December 10, 2026）",
+      "selfReport": false
+    },
+    {
+      "item": "a3",
+      "claim": "ワンショットのフローズンフォノン法で材料ごとに1構造。データは64元素の268,487構造（ワンショット174,347、0 K 94,140）、MatPESの約43.5万構造より約38%少ない",
+      "values": [
+        "1",
+        "64",
+        "268,487",
+        "174,347",
+        "0",
+        "94,140",
+        "43.5",
+        "435,000",
+        "38"
+      ],
+      "source": "https://arxiv.org/pdf/2612.14588",
+      "evidence": "手法とデータの節（268,487 configurations across 64 elements; 174,347 one-shot, 94,140 zero-Kelvin; about 38% fewer than MatPES's roughly 435,000）。計算：(435,000−268,487)/435,000≈0.383",
+      "selfReport": false
+    },
+    {
+      "item": "a3",
+      "claim": "FiTPESはMACEを一から学習、比較相手はMACE-OMATをMatPESで微調整したモデル。MatterGenの緩和前962構造で、エネルギーMAE約26 meV/atom（MatPES側24、Baを含む16構造を除く）、力誤差中央値64 meV/Å（同66）、1 eV/Å超の原子168個（同64個）、応力4.7 meV/Å³（同3.6）、20 cm⁻¹以内のフォノン振動数84%（同80%）",
+      "values": [
+        "962",
+        "26",
+        "24",
+        "64",
+        "66",
+        "1",
+        "168",
+        "4.7",
+        "3",
+        "3.6",
+        "20",
+        "84",
+        "80",
+        "16"
+      ],
+      "source": "https://arxiv.org/pdf/2612.14588",
+      "evidence": "結果の節（test set of 962 unrelaxed MatterGen structures; energy MAE about 26 vs 24 meV/atom; median force error 64 vs 66 meV/Å; 168 vs 64 atoms above 1 eV/Å; stress MAE 4.7 vs 3.6 meV/Å^3; 84% vs 80% of modes within 20 cm^-1）。Å³・cm⁻¹の上付き数字は単位。比較モデルの学習条件（pretrained MACE-OMAT fine-tuned on MatPES）とBa含有16構造の除外は別エージェントの検証で本文から確認",
+      "selfReport": true
+    },
+    {
+      "item": "a3",
+      "claim": "公開状況：手法は今後のVASP（ライセンス制）のリリースに入る予定で、オープンなコード公開ではないため code は書かない。データセット・重みの公開の記載は読めた範囲になく未確認",
+      "values": [],
+      "source": "https://arxiv.org/pdf/2612.14588",
+      "evidence": "本文の実装の節（will be available in a future VASP release と INCARタグの説明）。補足資料の末尾まで読んだがデータ・コードの公開の記載は見つからなかった",
+      "selfReport": false
+    },
+    {
+      "item": "a3",
+      "claim": "必要な環境：モデルの学習はNVIDIA A100 4枚で約6時間。謝辞にLeonardo（CINECA/EuroHPC）とPARAM Rudra（IIT Bombay）",
+      "values": [
+        "100",
+        "4",
+        "6"
+      ],
+      "source": "https://arxiv.org/pdf/2612.14588",
+      "evidence": "本文の学習の説明（4 NVIDIA A100 GPUs for about 6 hours）と謝辞。別エージェントの検証で確認",
+      "selfReport": false
+    },
+    {
+      "item": "a4",
+      "claim": "Anthropicが2026年12月15日に技術報告「Evidence from scaling agents at Anthropic」を公開（Anthropic Institute、Zhengdong Wang、Marina Favaro、Jack Clark）",
+      "values": [
+        "2026-12-15",
+        "12",
+        "15"
+      ],
+      "source": "https://assets.claude.com/0cc541ea7ca88ae952caee54060fba473d45947d.pdf",
+      "evidence": "報告の表紙（日付 Dec 15, 2026、著者）",
+      "selfReport": false
+    },
+    {
+      "item": "a4",
+      "claim": "10月に最も使われている社内基盤で約4万3,000のエージェントが同時稼働（8月は約3万）。社員は約5,300人で、エージェント数が社員数を上回る。約8倍",
+      "values": [
+        "43,000",
+        "4",
+        "3,000",
+        "3",
+        "5,300",
+        "8",
+        "10",
+        "2026",
+        "4.3"
+      ],
+      "source": "https://assets.claude.com/0cc541ea7ca88ae952caee54060fba473d45947d.pdf",
+      "evidence": "報告の冒頭の数字（about 43,000 agents running at once in October 2026, up from about 30,000 in August; about 5,300 employees）。計算：43,000÷5,300≈8.1。「4万3,000」「約4.3万」は43,000の和文表記",
+      "selfReport": true
+    },
+    {
+      "item": "a4",
+      "claim": "研究チームの社員1人の1日のピークは3月約3体→10月約10体。10体以上のチームのエージェントは3月1%→10月72%。1週間以上の仕事は出力トークンで約4%→約70%。月間作業量は3月の約200倍（報告自身が過大評価と注意）",
+      "values": [
+        "3",
+        "10",
+        "1",
+        "72",
+        "4",
+        "70",
+        "200"
+      ],
+      "source": "https://assets.claude.com/0cc541ea7ca88ae952caee54060fba473d45947d.pdf",
+      "evidence": "エージェント利用の推移の節（median daily peak about 3 in March to about 10 in October; share in teams of 10 or more 1% to 72%; workweek-or-more work about 4% to about 70% of output tokens; monthly volume about 200 times March, warned as overstating capability）",
+      "selfReport": true
+    },
+    {
+      "item": "a4",
+      "claim": "14の社内試験でチーム拡大の効果は0.38〜0.91。100体のチームは10体のチームと比べ最終スコアの50%に約4倍、95%に約10倍速く到達。抗体設計で100体が10体と同じ最終スコアに約半分の時間",
+      "values": [
+        "14",
+        "0.38",
+        "0.91",
+        "100",
+        "10",
+        "50",
+        "4",
+        "95"
+      ],
+      "source": "https://assets.claude.com/0cc541ea7ca88ae952caee54060fba473d45947d.pdf",
+      "evidence": "チーム拡大の試験の節（team scaling factor 0.38 to 0.91 across 14 internal tests; 100-agent team reached 50% of final score about 4x faster and 95% about 10x faster than 10-agent team）と科学の例の節（antibody design: 100-agent team matched 10-agent final score in about half the time）",
+      "selfReport": true
+    },
+    {
+      "item": "a4",
+      "claim": "顕微鏡観察で16体が10分で4体の24分分を観察。顕微鏡1台では8体→32体で観察は約20%増のみ。がん生物学で約40体が35時間で約400件の結果",
+      "values": [
+        "16",
+        "10",
+        "4",
+        "24",
+        "1",
+        "8",
+        "32",
+        "20",
+        "40",
+        "35",
+        "400"
+      ],
+      "source": "https://assets.claude.com/0cc541ea7ca88ae952caee54060fba473d45947d.pdf",
+      "evidence": "AI以外の科学の例の節（16 agents observed in 10 minutes what 4 observed in 24; with one microscope 8 to 32 agents added only about 20%; about 40 agents posted about 400 results in 35 hours）",
+      "selfReport": true
+    },
+    {
+      "item": "u1",
+      "claim": "torch-sim-atomistic 0.8.0 は2026年12月16日にPyPIに公開。MITライセンス、MLIPで材料の性質を計算するPyTorchのツールキット",
+      "values": [
+        "2026-12-16",
+        "0.8.0",
+        "0",
+        "8"
+      ],
+      "source": "https://pypi.org/project/torch-sim-atomistic/0.8.0/",
+      "evidence": "PyPIのリリース日（Dec 16, 2026）と概要（A pytorch toolkit for calculating material properties using MLIPs）。PyPI JSONでもアップロード時刻 2026-12-16T08:46 UTC を確認",
+      "selfReport": false
+    },
+    {
+      "item": "u1",
+      "claim": "0.8.0の変更：TrajectoryReporterを記録プランに置き換え、parallel tempering、RMSDメタダイナミクス、結晶のヘルムホルツ自由エネルギー、異方・三斜晶セルの能勢・フーバーNPTなどを追加。後方互換のない変更を含む",
+      "values": [
+        "0.8.0"
+      ],
+      "source": "https://torchsim.github.io/torch-sim/about/changelog.html",
+      "evidence": "変更履歴の v0.8.0 の節（Breaking changes と New features の一覧）",
+      "selfReport": false
+    }
+  ]
+}
