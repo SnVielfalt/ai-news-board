@@ -13,6 +13,19 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>第11号　Google DeepMind、Gemini 4でCP2KやLAMMPSなど8系統の計算ソフトを高速化　63件の変更が本体に取り込まれる</title>
+      <description>Google DeepMindは12月15日、Gemini 4を使ってCP2KやLAMMPSなどのシミュレーションソフトに入れた高速化の変更が63件取り込まれたと発表しました。同じ日にAnthropicは社内で約4万3,000のAIエージェントが同時に動いているとする報告を出し、前日の14日には東京科学大学のグループが、原子間ポテンシャルとハミルトニアンを1つにまとめたモデルの論文をarXivに出しています。
+
+記事一覧: https://snvielfalt.github.io/ai-news-board/#2026-12-17
+音声：VOICEVOX:四国めたん、VOICEVOX:ずんだもん</description>
+      <link>https://snvielfalt.github.io/ai-news-board/#2026-12-17</link>
+      <guid isPermaLink="false">2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 07:00:00 +0900</pubDate>
+      <enclosure url="https://snvielfalt.github.io/ai-news-board/audio/2026-12-17.mp3" length="1423275" type="audio/mpeg"/>
+      <itunes:duration>178</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>第10号　Microsoft、100原子までの結晶を生成するMatterGen2を論文で発表　高誘電率材料の候補はDFTで260件を確認</title>
       <description>Microsoft Researchは12月10日、100原子までの無機結晶を生成するMatterGen2の論文をarXivに出しました。同じ日にAnthropicは、社内の未発表モデルを理由にリスク評価を引き上げて次のモデルの事前学習を1月まで遅らせると発表し、翌11日にはOpenAIがGPT-6.3 Astraを公開しています。
 

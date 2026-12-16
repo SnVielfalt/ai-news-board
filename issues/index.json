@@ -4,7 +4,13 @@
     {
       "id": "2026-12-17",
       "label": "第11号",
-      "published": "2026-12-17"
+      "published": "2026-12-17",
+      "audio": {
+        "src": "audio/2026-12-17.mp3",
+        "duration": 178,
+        "bytes": 1423275,
+        "hash": "2a9ae6eb55f6d1b8"
+      }
     },
     {
       "id": "2026-12-14",
