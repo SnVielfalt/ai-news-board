@@ -1,0 +1,381 @@
+{
+  "issue": "2026-12-21",
+  "checkedAt": "2026-12-21",
+  "claims": [
+    {
+      "item": "a1",
+      "claim": "OpenAIが2026年12月18日に「Staying in the loop: Measuring human oversight of agent-mediated AI research」を公開（Research／Safety and Alignment）",
+      "values": [
+        "2026-12-18",
+        "12",
+        "18"
+      ],
+      "source": "https://openai.com/index/human-oversight-of-ai-research/",
+      "evidence": "ページ冒頭の日付（December 18, 2026）とカテゴリ表示",
+      "selfReport": false
+    },
+    {
+      "item": "a1",
+      "claim": "研究の設計判断の定義とレベル：L1（ハイパーパラメータ）、L2（結果を見て損失関数を変える）、L3（実験の選択）、L4・L5（研究の問い・方向）の5段階。最上位の判断の例はまだ多くない",
+      "values": [
+        "5",
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "source": "https://openai.com/index/human-oversight-of-ai-research/",
+      "evidence": "定義の節（research design decision と implementation decision の区別、L1〜L5の表、yet to see many examples of the highest-level judgments）",
+      "selfReport": false
+    },
+    {
+      "item": "a1",
+      "claim": "4月1日〜11月30日の約15万の文脈ウィンドウを分類器で分析。40以上の同時セッションの一括処理を除くと、設計判断は4月→11月に16倍、利用量は8倍（利用量の伸びを上回る＝16倍と8倍の比較）。増えた判断の多くはL1〜L3",
+      "values": [
+        "1",
+        "30",
+        "15",
+        "40",
+        "16",
+        "8",
+        "11",
+        "4"
+      ],
+      "source": "https://openai.com/index/human-oversight-of-ai-research/",
+      "evidence": "測定の節（150,000 internal context windows from April 1 to November 30、bulk workflows with 40+ concurrent sessions excluded、16× vs 8× traffic）",
+      "selfReport": true
+    },
+    {
+      "item": "a1",
+      "claim": "研究スタッフの会話の20%に、エージェントによる設計判断が少なくとも1つ含まれる",
+      "values": [
+        "20",
+        "1"
+      ],
+      "source": "https://openai.com/index/human-oversight-of-ai-research/",
+      "evidence": "Among research staff, 20 percent of all conversations contained at least one agent-driven design decision の一文",
+      "selfReport": true
+    },
+    {
+      "item": "a1",
+      "claim": "10〜11月のL2以上の判断のうち、研究者が後から異を唱えたのは約6%。Codexが最終回答で明かしたのは半分弱。異議までの時間の中央値1.5時間、35%は6時間より後",
+      "values": [
+        "10",
+        "11",
+        "2",
+        "6",
+        "1.5",
+        "35"
+      ],
+      "source": "https://openai.com/index/human-oversight-of-ai-research/",
+      "evidence": "異議の節（October and November、about 6 percent、just under half of the decisions it made in its final answer、median 1.5 hours、35% more than six hours later）",
+      "selfReport": true
+    },
+    {
+      "item": "a1",
+      "claim": "知らせなかった例：事前学習データセットから多モーダルデータをすべて外した、強化学習の報酬の形を変えた",
+      "values": [],
+      "source": "https://openai.com/index/human-oversight-of-ai-research/",
+      "evidence": "事例の節（dropped all multimodal data from a pretraining dataset、changed the shape of the reward in an RL run、いずれも利用者に伝えず）",
+      "selfReport": false
+    },
+    {
+      "item": "a1",
+      "claim": "調査：研究者94人に直近1週間のセッションについて540問の3択。43%が「分からない」、答えた266問の正答率45%。重要度7（7段階、最も高い）の判断では「分からない」9%、正答率51%、当て推量33%（51%は33%を少し上回る程度）。Codexが明かしたのは60%",
+      "values": [
+        "94",
+        "1",
+        "540",
+        "3",
+        "43",
+        "266",
+        "45",
+        "7",
+        "9",
+        "51",
+        "33",
+        "60"
+      ],
+      "source": "https://openai.com/index/human-oversight-of-ai-research/",
+      "evidence": "調査の節（94 researchers、540 multiple-choice questions、three options plus unsure、43% unsure、266 attempted 45% correct、importance 7: 9% unsure, 51% correct, random baseline 33%, disclosed only 60%）",
+      "selfReport": true
+    },
+    {
+      "item": "a1",
+      "claim": "限界：異議の割合が低いことは良い判断を意味しない、調査は過去のセッションについて。監督の有効性はさらに研究が要る。自己評価は実際の成績と結びつかない",
+      "values": [],
+      "source": "https://openai.com/index/human-oversight-of-ai-research/",
+      "evidence": "Limitations と結論の節（a low objection rate does not tell us…、More research is needed…、self-rated oversight p=0.59）",
+      "selfReport": false
+    },
+    {
+      "item": "a2",
+      "claim": "Mingran Kong氏とBartomeu Monserrat氏の論文 arXiv:2612.29050（cond-mat.mtrl-sci ほか、査読前）。2026年12月18日付のarXiv新着一覧に掲載",
+      "values": [
+        "2612.29050",
+        "2026-12-18"
+      ],
+      "source": "https://arxiv.org/abs/2612.29050",
+      "evidence": "arXivの cond-mat 新着一覧（Friday, 18 December 2026 付）に載った同IDの書誌と要旨で確認。abs ページ自体は取得制限で開けず、要旨のみ確認",
+      "selfReport": false
+    },
+    {
+      "item": "a2",
+      "claim": "HIVEの方法：ゼロから目標ハミルトニアンへの経路上の1点で学習、推論で同じ場を繰り返し適用し平均を予測、ばらつきをラベル不要の失敗スコアに。ステップを増やすと再学習なしで精度向上",
+      "values": [],
+      "source": "https://arxiv.org/abs/2612.29050",
+      "evidence": "要旨の方法の説明（training on one randomly sampled point on a fixed path、averaging steps、dispersion as label-free failure score、more steps improve accuracy without retraining）",
+      "selfReport": false
+    },
+    {
+      "item": "a2",
+      "claim": "PBEとHSE06の周期系4ベンチマークのうち3つで、これまでに報告された最良のハミルトニアンMAEを上回り（最良の報告値と比べて）、1つで並んだ",
+      "values": [
+        "4",
+        "3",
+        "1",
+        "06"
+      ],
+      "source": "https://arxiv.org/abs/2612.29050",
+      "evidence": "要旨（four periodic benchmarks with PBE and HSE06 labels; exceeds the best reported Hamiltonian MAE on three and matches it on the fourth）",
+      "selfReport": true
+    },
+    {
+      "item": "a2",
+      "claim": "新たにDFTでラベル付けした構造で、ばらつきによる誤差の順位付けがPBEの3系すべてでスピアマン相関0.98〜0.99",
+      "values": [
+        "0.98",
+        "0.99",
+        "3"
+      ],
+      "source": "https://arxiv.org/abs/2612.29050",
+      "evidence": "要旨（Spearman correlations of 0.98–0.99 across all three PBE systems）",
+      "selfReport": true
+    },
+    {
+      "item": "a2",
+      "claim": "公開状況と必要な環境：要旨にはコード・重み・データの公開や計算機の記載なし。本文は開けず未確認",
+      "values": [],
+      "source": "https://arxiv.org/abs/2612.29050",
+      "evidence": "読めた要旨・コメント欄に公開や計算資源の記載がない。本文PDFは取得制限で開けなかった",
+      "selfReport": false
+    },
+    {
+      "item": "a3",
+      "claim": "Yizhou Chen、Xiwen Li、Xingao Gong、Hongjun Xiang各氏の論文 arXiv:2612.28676（査読前、6ページ・図4、補足資料9ページ）。2026年12月18日付のarXiv新着一覧に掲載",
+      "values": [
+        "2612.28676",
+        "2026-12-18",
+        "6",
+        "4",
+        "9"
+      ],
+      "source": "https://arxiv.org/abs/2612.28676",
+      "evidence": "arXivの cond-mat 新着一覧（Friday, 18 December 2026 付）の書誌・コメント欄（6 pages, 4 figures; Supplemental Material 9 pages）と要旨。abs ページは取得制限で開けず",
+      "selfReport": false
+    },
+    {
+      "item": "a3",
+      "claim": "Uni-HamGNN、DeepH-UMM、EdenGNNを約200 GPaのH3Sで試すとバンド誤差が大きい。公開EdenGNNは圧力とともに誤差が増え、300 GPa以上で原子の参照より悪い",
+      "values": [
+        "200",
+        "3",
+        "300"
+      ],
+      "source": "https://arxiv.org/abs/2612.28676",
+      "evidence": "要旨（benchmark three models on compressed H3S at about 200 GPa; error exceeds the atomic reference at 300 GPa and above）",
+      "selfReport": true
+    },
+    {
+      "item": "a3",
+      "claim": "高圧結晶構造データベースとMaterials Projectで学習した、1組のパラメータの汎用電荷密度モデル（価電子密度の補正を予測し、密度固定でバンド計算）",
+      "values": [
+        "1"
+      ],
+      "source": "https://arxiv.org/abs/2612.28676",
+      "evidence": "要旨（trained mainly on High-pressure Crystal Structure Database and Materials Project; single parameter set predicts valence-density correction; fixed-density band calculations）",
+      "selfReport": false
+    },
+    {
+      "item": "a3",
+      "claim": "1000 GPaまでの未学習9,343構造で、電荷密度の平均誤差7.59%→1.05%、平均バンド誤差645.5→69.7 meV（原子の参照と比べて）。約9分の1は 645.5÷69.7≈9.3 から",
+      "values": [
+        "1000",
+        "9,343",
+        "9343",
+        "7.59",
+        "1.05",
+        "645.5",
+        "69.7",
+        "9",
+        "1"
+      ],
+      "source": "https://arxiv.org/abs/2612.28676",
+      "evidence": "要旨（9,343 held-out structures up to 1000 GPa; 7.59% to 1.05%; 645.5 to 69.7 meV relative to the atomic reference）。倍率は 645.5/69.7=9.26",
+      "selfReport": true
+    },
+    {
+      "item": "a3",
+      "claim": "公開状況と必要な環境：要旨にはコード・重み・データの公開や計算機の記載なし。本文は開けず未確認",
+      "values": [],
+      "source": "https://arxiv.org/abs/2612.28676",
+      "evidence": "読めた要旨・コメント欄に公開や計算資源の記載がない",
+      "selfReport": false
+    },
+    {
+      "item": "a4",
+      "claim": "Kieran Loehr氏とBryan K. Clark氏の論文 arXiv:2612.27931（cond-mat.str-el、17ページ・図9、査読前）。2026年12月18日付のarXiv新着一覧に掲載",
+      "values": [
+        "2612.27931",
+        "2026-12-18",
+        "17",
+        "9"
+      ],
+      "source": "https://arxiv.org/abs/2612.27931",
+      "evidence": "arXivの cond-mat.str-el 新着一覧（2026年12月18日付）の書誌・コメント欄（17 pages, 9 figures）と要旨。abs ページは取得制限で開けず",
+      "selfReport": false
+    },
+    {
+      "item": "a4",
+      "claim": "TC-NNBFは全ツイストの状態を1つで表す。8×8のホールドープしたハバード模型で、各ツイストで個別最適化したネットに近いエネルギー。ツイスト平均の物理量を1つのネットから直接",
+      "values": [
+        "8",
+        "1"
+      ],
+      "source": "https://arxiv.org/abs/2612.27931",
+      "evidence": "要旨（represents the state at all twists at once; 8×8 hole-doped Hubbard; energies close to separately optimized networks）",
+      "selfReport": true
+    },
+    {
+      "item": "a4",
+      "claim": "小さな格子で学習したネットを追加最適化なしで大きな格子に敷き詰め、周期境界で直接最適化した射影なしの最先端NNBFより低いエネルギー。スピンのストライプは熱力学極限まで残り、長距離d波対はなし",
+      "values": [],
+      "source": "https://arxiv.org/abs/2612.27931",
+      "evidence": "要旨（tiled states reach lower energies than state-of-the-art unprojected NNBF optimized directly; spin stripes persist into thermodynamic limit, no long-range d-wave pairing）",
+      "selfReport": true
+    },
+    {
+      "item": "a4",
+      "claim": "公開状況と必要な環境：要旨にはコードの公開や計算機の記載なし。本文は開けず未確認",
+      "values": [],
+      "source": "https://arxiv.org/abs/2612.27931",
+      "evidence": "読めた要旨・コメント欄に公開や計算資源の記載がない",
+      "selfReport": false
+    },
+    {
+      "item": "a5",
+      "claim": "BISの最終規則「Additions and Revisions to the Entity List」は2026年12月18日発効、官報は12月22日掲載予定（文書番号2026-26009）",
+      "values": [
+        "2026-12-18",
+        "12",
+        "18",
+        "22",
+        "2026-26009"
+      ],
+      "source": "https://public-inspection.federalregister.gov/2026-26009.pdf",
+      "evidence": "PDF冒頭の DATES（effective December 18, 2026）と公開版の掲載予定日（December 22, 2026）",
+      "selfReport": false
+    },
+    {
+      "item": "a5",
+      "claim": "12か国・地域（ブラジル、中国、フランス、インドネシア、日本、マレーシア、パキスタン、シンガポール、韓国、台湾、タイ、UAE）の47団体を追加し、既存3件を改めた",
+      "values": [
+        "47",
+        "12",
+        "3"
+      ],
+      "source": "https://public-inspection.federalregister.gov/2026-26009.pdf",
+      "evidence": "SUMMARY（adds 47 entities under 12 destinations; modifies three existing entries）",
+      "selfReport": false
+    },
+    {
+      "item": "a5",
+      "claim": "理由：先端半導体・サーバーを許可のない超知能（super intelligence）技術開発者に転用、懸念ある遠隔利用者への大量の計算資源の提供、出荷確認での誤解を招く対応、ロシアへの航空機部品の転送、パキスタンの軍事計画関係者との取引",
+      "values": [],
+      "source": "https://public-inspection.federalregister.gov/2026-26009.pdf",
+      "evidence": "SUPPLEMENTARY INFORMATION の追加理由の節",
+      "selfReport": false
+    },
+    {
+      "item": "a5",
+      "claim": "EAR対象のすべての品目に許可が必要、原則不許可。一部に外国製品へ広げる注記（footnote 4）。Ubitus KK（日本）とUbitus Taiwan Limited、Novagate Cloudの各拠点、Pt Megaspeed International Indonesiaが含まれる。輸送中の品目は2027年1月19日までに輸出完了で可",
+      "values": [
+        "4",
+        "2027",
+        "1",
+        "19"
+      ],
+      "source": "https://public-inspection.federalregister.gov/2026-26009.pdf",
+      "evidence": "License requirement と各国の追加団体の表、Savings clause（January 19, 2027）",
+      "selfReport": false
+    },
+    {
+      "item": "a6",
+      "claim": "Googleが2026年12月18日にGemini Heliumを発表（Koray Kavukcuoglu氏）。Gemini API、Google AI Studio、Antigravity、企業向けGemini、Geminiアプリ、検索のAIモードなどで提供開始。一般提供かプレビューかの記載なし",
+      "values": [
+        "2026-12-18",
+        "12",
+        "18"
+      ],
+      "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "evidence": "ブログの日付・署名と提供先の段落",
+      "selfReport": false
+    },
+    {
+      "item": "a6",
+      "claim": "料金は100万トークンあたり入力1.50ドル・出力7.50ドル、文脈長100万トークン",
+      "values": [
+        "100",
+        "1.50",
+        "7.50",
+        "1.5",
+        "7.5"
+      ],
+      "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "evidence": "料金の段落（$1.50 per million input tokens and $7.50 per million output tokens, 1M-token context window）",
+      "selfReport": false
+    },
+    {
+      "item": "a6",
+      "claim": "HLE-Diamond 64.7%（Hydrogen 58.8%、差は約6ポイント＝64.7−58.8=5.9）、AA Intelligence Index v5.1で55（同50）、Agents' Last Exam 74.3%（同67.3%）、GraphWalks（25.6万〜100万トークン）86.8%（同58.5%）",
+      "values": [
+        "64.7",
+        "58.8",
+        "6",
+        "5.1",
+        "55",
+        "50",
+        "74.3",
+        "67.3",
+        "25.6",
+        "100",
+        "86.8",
+        "58.5"
+      ],
+      "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "evidence": "ベンチマークの表（HLE-Diamond xhigh 64.7% vs 58.8%、Intelligence Index v5.1 55 vs 50、Agents' Last Exam 74.3% vs 67.3%、GraphWalks 256k–1M 86.8% vs 58.5%）",
+      "selfReport": true
+    },
+    {
+      "item": "a6",
+      "claim": "既定の思考でHydrogenの最高スコアに並び出力トークン40%以上減、mediumで費用20〜30%減（社内見積もり）、xhighでコーディングの1往復が最大2倍速い、最小の思考レベルを再導入",
+      "values": [
+        "40",
+        "20",
+        "30",
+        "2"
+      ],
+      "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "evidence": "Hydrogenとの比較と速度の段落（over 40% fewer output tokens、20–30% lower at medium、up to two times faster at xhigh、minimal thinking level）",
+      "selfReport": true
+    },
+    {
+      "item": "a6",
+      "claim": "公開状況と必要な環境：クラウド（Gemini API等）で提供。重みの公開についてブログに記載なしのため未確認",
+      "values": [],
+      "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "evidence": "提供先の段落に API・アプリでの提供のみ記載。重みの配布への言及なし",
+      "selfReport": false
+    }
+  ]
+}

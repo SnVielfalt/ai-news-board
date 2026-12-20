@@ -1,15 +1,6 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-21",
   "events": [
-    {
-      "id": "ai4s27oral",
-      "date": "2026-12-20",
-      "kind": "締切",
-      "title": "理化学研究所 国際シンポジウム「AI for Science」：口頭発表の要旨締切",
-      "note": "日本時間。会期は2027年3月7〜10日、神戸国際会議場",
-      "url": "https://www.riken.jp/pr/events/symposia/20270307_1/index.html",
-      "checked": "2026-11-30"
-    },
     {
       "id": "jhpcn27",
       "date": "2027-01-05",
@@ -36,6 +27,15 @@
       "note": "受付は12月1日から。会期は3月16〜19日、上智大学四谷キャンパスとオンライン",
       "url": "https://www.jsap.or.jp/jsap-meeting/symposium",
       "checked": "2026-11-18"
+    },
+    {
+      "id": "hphi-mvmc27",
+      "date": "2027-01-11",
+      "kind": "参加登録締切",
+      "title": "RIST・大阪大学 HΦ・mVMC講習会（1月18日・19日）の参加申込締切",
+      "note": "17時締切。大阪大学吹田キャンパスとZoomのハイブリッド。参加無料、各回約15名で先着順",
+      "url": "https://cmp-ml.issp.u-tokyo.ac.jp/2026/12/03/h%cf%86%e3%83%bbmvmc%e8%ac%9b%e7%bf%92%e4%bc%9a%ef%bc%881-18%e3%83%bb1-19%e3%80%81%e5%a4%a7%e9%98%aa%e5%a4%a7%e5%ad%a6octopus%ef%bc%89%e3%81%ae%e3%81%94%e6%a1%88%e5%86%85/",
+      "checked": "2026-12-21"
     },
     {
       "id": "scj2027",
@@ -81,6 +81,24 @@
       "note": "14時30分〜16時。柏の葉キャンパス駅前サテライトとオンライン（Zoom）。参加無料、事前申込制",
       "url": "https://prtimes.jp/main/html/rd/p/000000012.000088291.html",
       "checked": "2026-12-03"
+    },
+    {
+      "id": "cpss27",
+      "date": "2027-01-31",
+      "kind": "参加登録締切",
+      "title": "Computational Physics Spring School 2027（2月28日〜3月4日）の現地参加登録締切",
+      "note": "沖縄県青年会館（那覇）とオンライン。講義は主に日本語、ハッカソンは英語。参加無料（懇親会は別途有料）。先着順で早く締め切る場合あり。オンライン参加は直前まで受付",
+      "url": "https://cmp-ml.issp.u-tokyo.ac.jp/2026/11/24/registration-open-computational-physics-spring-school-2027-lectures-english-hackathon-feb-28-mar-4-2027-okinawa-online/",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "materiai26",
+      "date": "2027-02-04",
+      "kind": "開催",
+      "title": "東京大学物性研究所ほか「MateriAI 2026 ― AIエージェントを活用した物性・材料研究ハッカソン」（2月4〜6日）",
+      "note": "静岡県御殿場市。定員40名。申込締切は告知に記載なし",
+      "url": "https://cmp-ml.issp.u-tokyo.ac.jp/2026/12/15/%e3%80%90%e5%8f%82%e5%8a%a0%e8%80%85%e5%8b%9f%e9%9b%86%e3%80%91materiai-2026-%e2%80%95-ai%e3%82%a8%e3%83%bc%e3%82%b8%e3%82%a7%e3%83%b3%e3%83%88%e3%82%92%e6%b4%bb%e7%94%a8%e3%81%97%e3%81%9f%e7%89%a9/",
+      "checked": "2026-12-21"
     },
     {
       "id": "jps27s-gaiyou",
