@@ -13,6 +13,19 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>第12号　OpenAI、Codexが研究中に下した設計判断を研究者がどこまで把握しているか調査　重要度が最も高い判断でも正答は51%</title>
+      <description>OpenAIは12月18日、社内の研究でCodexが実験の中身を変える判断をどれだけ下し、研究者がそれに気づけているかを調べた報告を出しました。同じ日に米商務省は先端半導体の転用などを理由に47の団体を輸出規制リストに加え、日本のUbitus KKも対象になっています。
+
+記事一覧: https://snvielfalt.github.io/ai-news-board/#2026-12-21
+音声：VOICEVOX:四国めたん、VOICEVOX:ずんだもん</description>
+      <link>https://snvielfalt.github.io/ai-news-board/#2026-12-21</link>
+      <guid isPermaLink="false">2026-12-21</guid>
+      <pubDate>Mon, 21 Dec 2026 07:00:00 +0900</pubDate>
+      <enclosure url="https://snvielfalt.github.io/ai-news-board/audio/2026-12-21.mp3" length="1355493" type="audio/mpeg"/>
+      <itunes:duration>169</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>第11号　Google DeepMind、Gemini 4でCP2KやLAMMPSなど8系統の計算ソフトを高速化　63件の変更が本体に取り込まれる</title>
       <description>Google DeepMindは12月15日、Gemini 4を使ってCP2KやLAMMPSなどのシミュレーションソフトに入れた高速化の変更が63件取り込まれたと発表しました。同じ日にAnthropicは社内で約4万3,000のAIエージェントが同時に動いているとする報告を出し、前日の14日には東京科学大学のグループが、原子間ポテンシャルとハミルトニアンを1つにまとめたモデルの論文をarXivに出しています。
 
