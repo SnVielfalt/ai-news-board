@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-24",
   "events": [
     {
       "id": "jhpcn27",
@@ -27,6 +27,15 @@
       "note": "受付は12月1日から。会期は3月16〜19日、上智大学四谷キャンパスとオンライン",
       "url": "https://www.jsap.or.jp/jsap-meeting/symposium",
       "checked": "2026-11-18"
+    },
+    {
+      "id": "cmd50reg",
+      "date": "2027-01-10",
+      "kind": "参加登録締切",
+      "title": "第50回 CMD（計算機マテリアルデザイン）ワークショップ（2月22〜26日）の参加登録締切",
+      "note": "大阪大学CMD事務局ほか。オンライン開催、参加無料、定員40名。X Windowが使えるLinux環境の用意が必要",
+      "url": "https://cmp-ml.issp.u-tokyo.ac.jp/2026/11/27/%e3%80%90cmd50%e3%80%91%e9%96%8b%e5%82%ac%e9%80%9a%e7%9f%a5%ef%bc%882027-2-22-26%ef%bc%89/",
+      "checked": "2026-12-24"
     },
     {
       "id": "hphi-mvmc27",
@@ -107,6 +116,15 @@
       "title": "日本物理学会 2027年春季大会：講演概要原稿（PDF）の送信締切",
       "url": "https://www.jps.or.jp/activities/meetings/spring/spring_index.php",
       "checked": "2026-11-18"
+    },
+    {
+      "id": "phase0-27",
+      "date": "2027-02-16",
+      "kind": "開催",
+      "title": "PHASEシステム研究会・RIST・北海道大学情報基盤センター「第一原理電子状態計算プログラムPHASE/0講習会」",
+      "note": "13時〜17時、Zoomによるオンライン。参加無料、定員約16名で先着順。申込はHPCIの講習会ページから",
+      "url": "https://cmp-ml.issp.u-tokyo.ac.jp/2026/12/18/%e7%ac%ac%e4%b8%80%e5%8e%9f%e7%90%86%e9%9b%bb%e5%ad%90%e7%8a%b6%e6%85%8b%e8%a8%88%e7%ae%97%e3%83%97%e3%83%ad%e3%82%b0%e3%83%a9%e3%83%a0phase-0%e8%ac%9b%e7%bf%92%e4%bc%9a%ef%bc%882-16%ef%bc%89%e9%96%8b/",
+      "checked": "2026-12-24"
     },
     {
       "id": "apsgps27-early",

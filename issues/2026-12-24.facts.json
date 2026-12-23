@@ -1,0 +1,293 @@
+{
+  "issue": "2026-12-24",
+  "checkedAt": "2026-12-24",
+  "claims": [
+    {
+      "item": "a1",
+      "claim": "AnthropicがClaude Opus 5.6とSonnet 5.6を2026年12月21日（米国時間）に公開。API名 claude-opus-5-6／claude-sonnet-5-6",
+      "values": [
+        "2026-12-21",
+        "12",
+        "21",
+        "5.6",
+        "5.5"
+      ],
+      "source": "https://www.anthropic.com/news/claude-opus-5-6",
+      "evidence": "発表ページの日付（December 21, 2026）とモデル名・API名の記載。利用量2倍の対象が「12月21日午前10時（太平洋時間）より前に作られたアカウント」とあり、日本時間では22日未明の公開",
+      "selfReport": false
+    },
+    {
+      "item": "a1",
+      "claim": "料金は前の版と同じ。Opus 5.6は100万トークンあたり入力4ドル・出力20ドル、高速モードは入力8ドル・出力40ドル、Sonnet 5.6は入力2ドル・出力10ドル",
+      "values": [
+        "100",
+        "4",
+        "20",
+        "8",
+        "40",
+        "2",
+        "10"
+      ],
+      "source": "https://www.anthropic.com/news/claude-opus-5-6",
+      "evidence": "発表ページの料金の段落（prices match the predecessors）。TechCrunchも料金は両モデルとも据え置きと報道",
+      "selfReport": false
+    },
+    {
+      "item": "a1",
+      "claim": "提供先：Claude Platform、AWS、Google Cloud、Microsoft Foundry。有料プランすべてで両モデル、無料の既定はSonnet 5.6（利用に必要な環境はクラウドAPI）",
+      "values": [],
+      "source": "https://www.anthropic.com/news/claude-opus-5-6",
+      "evidence": "発表ページの提供状況の段落",
+      "selfReport": false
+    },
+    {
+      "item": "a1",
+      "claim": "重みの公開状況は発表に記載がなく未確認",
+      "values": [],
+      "source": "https://www.anthropic.com/news/claude-opus-5-6",
+      "evidence": "発表ページに重みの公開・非公開の記載なし",
+      "selfReport": false
+    },
+    {
+      "item": "a1",
+      "claim": "社内の計算材料科学ベンチマーク：Medium設定でOpus 5.6が46、Opus 5.5が33、1課題あたりの費用はOpus 5.5の約3分の2",
+      "values": [
+        "46",
+        "33",
+        "3",
+        "2"
+      ],
+      "source": "https://www.anthropic.com/news/claude-opus-5-6",
+      "evidence": "発表ページの計算材料科学の段落（an internal benchmark on computational materials science）。課題の中身・採点方法の説明はない。13は46−33の計算",
+      "selfReport": true
+    },
+    {
+      "item": "a1",
+      "claim": "Medium設定のSonnet 5.6は37で、Sonnet 5.5のHigh設定の30を上回った",
+      "values": [
+        "37",
+        "30",
+        "5.5",
+        "5.6"
+      ],
+      "source": "https://www.anthropic.com/news/claude-opus-5-6",
+      "evidence": "発表ページの計算材料科学の段落",
+      "selfReport": true
+    },
+    {
+      "item": "a1",
+      "claim": "表の値：計算材料科学 Opus 5.6が56.6、Sonnet 5.6が45.5（表の注記により各モデルの最も高い思考の設定での値。前版の値なし、他社の値なし）",
+      "values": [
+        "56.6",
+        "45.5"
+      ],
+      "source": "https://www.anthropic.com/news/claude-opus-5-6",
+      "evidence": "発表ページのベンチマーク表と注記（scores are at each model's highest effort setting where reported）",
+      "selfReport": true
+    },
+    {
+      "item": "a1",
+      "claim": "Terminal-Bench-Science 0.1：Opus 5.6 79.3%、Sonnet 5.6 74.9%、GPT-6.3 Astra 78.9%、Gemini 4 Neon 70.5%、Gemini Helium 61.0%",
+      "values": [
+        "0.1",
+        "79.3",
+        "74.9",
+        "6.3",
+        "78.9",
+        "4",
+        "70.5",
+        "61.0"
+      ],
+      "source": "https://www.anthropic.com/news/claude-opus-5-6",
+      "evidence": "発表ページのベンチマーク表（Terminal-Bench-Science 0.1の行）",
+      "selfReport": true
+    },
+    {
+      "item": "a1",
+      "claim": "Opus 5.6はLLM事前学習（データ、トークナイザー、アーキテクチャ、最適化手法、スケーリング）を分類器で見分けOpus 5.5に回す。影響はセッションの0.1%未満と同社見積もり。一般のコーディング・従来型ML・ファインチューニング・強化学習は対象外。Sonnet 5.6には分類器なし。生物学の一部の依頼は別の安全対策でOpus 5.6ではOpus 5に回されることがある",
+      "values": [
+        "0.1",
+        "5.5",
+        "5.6",
+        "5"
+      ],
+      "source": "https://www.anthropic.com/news/claude-opus-5-6",
+      "evidence": "発表ページの安全対策・研究制限の節",
+      "selfReport": false
+    },
+    {
+      "item": "a1",
+      "claim": "対象の有料プランで12月21日から1月3日の太平洋時間午後4時まで利用量が最大2倍",
+      "values": [
+        "12",
+        "21",
+        "1",
+        "3",
+        "4",
+        "2"
+      ],
+      "source": "https://www.anthropic.com/news/claude-opus-5-6",
+      "evidence": "発表ページの利用量の段落（up to 2x usage from December 21 until January 3 at 4 p.m. PT）",
+      "selfReport": false
+    },
+    {
+      "item": "a1",
+      "claim": "TechCrunchが12月21日に両モデルの5.6への更新と料金据え置きを報道",
+      "values": [
+        "2026-12-21"
+      ],
+      "source": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+      "evidence": "記事の日付と本文（pricing unchanged）",
+      "selfReport": false
+    },
+    {
+      "item": "a2",
+      "claim": "Jia-Lin Chen、Jiahang Hu、Jiajun Yu、Tao Xiang、Yantao Wuの論文 arXiv 2612.36677 が cond-mat.str-el の2026年12月23日の新着一覧に掲載（査読前）",
+      "values": [
+        "2026-12-23",
+        "2612.36677",
+        "23"
+      ],
+      "source": "https://arxiv.org/list/cond-mat.str-el/new",
+      "evidence": "arXiv cond-mat.str-el の新着一覧（Wednesday, 23 December 2026）に載った書誌情報と要旨",
+      "selfReport": false
+    },
+    {
+      "item": "a2",
+      "claim": "以前に報告された計算と比べ1回の更新の実時間が、8×8ホフスタッター・ハバード模型の基底状態最適化で8.8倍短縮（8.8分の1、8.8倍速く）、12×12ボソン分数チャーン絶縁体の実時間発展で8.1倍短縮（8.1分の1）",
+      "values": [
+        "8",
+        "8.8",
+        "12",
+        "8.1",
+        "1"
+      ],
+      "source": "https://arxiv.org/list/cond-mat.str-el/new",
+      "evidence": "要旨の数値（reduction in wall time per update by 8.8x and 8.1x relative to previously reported calculations）",
+      "selfReport": true
+    },
+    {
+      "item": "a2",
+      "claim": "AIエージェントがCUDA C++への移植と調整を助けられることを示した。J2/J1=0.5のスピン1/2 J1-J2ハイゼンベルク模型（開いた境界）を8×8と16×16で計算",
+      "values": [
+        "0.5",
+        "1",
+        "2",
+        "8",
+        "16"
+      ],
+      "source": "https://arxiv.org/list/cond-mat.str-el/new",
+      "evidence": "要旨の2文目と4文目",
+      "selfReport": false
+    },
+    {
+      "item": "a2",
+      "claim": "コードの公開状況は要旨に記載がなく未確認",
+      "values": [],
+      "source": "https://arxiv.org/list/cond-mat.str-el/new",
+      "evidence": "要旨にコードの記載なし",
+      "selfReport": false
+    },
+    {
+      "item": "a2",
+      "claim": "必要な環境（GPUの種類など）は要旨に記載なし",
+      "values": [],
+      "source": "https://arxiv.org/list/cond-mat.str-el/new",
+      "evidence": "要旨に使用GPUの記載なし",
+      "selfReport": false
+    },
+    {
+      "item": "a3",
+      "claim": "Mistral AIが2026年12月22日にMistral Discoveryを発表。科学者は約12人（about a dozen）、数か月前から活動、来年大きく増やす",
+      "values": [
+        "2026-12-22",
+        "12",
+        "22"
+      ],
+      "source": "https://mistral.ai/news/mistral-discovery/",
+      "evidence": "発表ページの日付とチームの説明（about a dozen scientists）",
+      "selfReport": false
+    },
+    {
+      "item": "a3",
+      "claim": "連携先：CNRS、INRIA、大学、CERN、ASML、Samsung。物理の対象：量子物質とその性質を予測する計算ツール、物理を踏まえたトランスフォーマー、統計物理、量子シミュレーター。新しいシミュレーション手法の応用先：クリーンエネルギー・化学工学・創薬。公開の数学データセット。手法・データセット・推論の過程を公開。CERNとはLHC衝突の模擬データ数十億件で学習する意向",
+      "values": [],
+      "source": "https://mistral.ai/news/mistral-discovery/",
+      "evidence": "発表ページの連携先・研究分野・公開方針の段落",
+      "selfReport": false
+    },
+    {
+      "item": "a3",
+      "claim": "同社の発表：2026年のIMOでMistral 5 FlashとClaude Fable 5がともに42点満点、費用はFlashが1ドル未満・Claudeが51ドル。12月5日のパトナムで同社の2モデルがいずれも12問中11問",
+      "values": [
+        "2026",
+        "5",
+        "42",
+        "1",
+        "51",
+        "12",
+        "11"
+      ],
+      "source": "https://mistral.ai/news/mistral-discovery/",
+      "evidence": "発表ページの成果の段落（42/42、under $1、about $51、11 of 12）",
+      "selfReport": true
+    },
+    {
+      "item": "a3",
+      "claim": "募集：化学・材料科学・物理学・数学・生物学などの専門家、量子物理の研究者、計算化学・材料科学のリーダー、研究インターン",
+      "values": [],
+      "source": "https://mistral.ai/news/mistral-discovery/",
+      "evidence": "発表ページの採用の段落",
+      "selfReport": false
+    },
+    {
+      "item": "a4",
+      "claim": "米下院が2026年12月21日（月曜、米国時間）にAI半導体の輸出管理を強める98ページの法案を331対0で可決。上院は週末に全会一致で可決済み。大統領の署名に回る",
+      "values": [
+        "2026-12-21",
+        "12",
+        "21",
+        "98",
+        "331",
+        "0"
+      ],
+      "source": "https://ktar.com/national-news/house-passes-bill-to-tighten-ai-export-controls-in-aftermath-of-nvidia-hearings",
+      "evidence": "AP通信の記事（KTAR掲載、Dec. 21, 2026）の冒頭と採決の段落",
+      "selfReport": false
+    },
+    {
+      "item": "a4",
+      "claim": "法案の中身：輸出するAI半導体に所在確認など転用防止の仕組み、罰則強化と時効延長、同盟国との連携、中国への販売承認時の議会通知、NvidiaのBlackwell上位品の中国への販売禁止",
+      "values": [],
+      "source": "https://ktar.com/national-news/house-passes-bill-to-tighten-ai-export-controls-in-aftermath-of-nvidia-hearings",
+      "evidence": "AP記事の法案内容の段落",
+      "selfReport": false
+    },
+    {
+      "item": "a4",
+      "claim": "新議会は1月3日に始まる。ラトニック商務長官は12月17日に上院の委員会に出席",
+      "values": [
+        "1",
+        "3",
+        "12",
+        "17"
+      ],
+      "source": "https://ktar.com/national-news/house-passes-bill-to-tighten-ai-export-controls-in-aftermath-of-nvidia-hearings",
+      "evidence": "AP記事（new Democratic-controlled Congress begins Jan. 3、Lutnick appeared Dec. 17）",
+      "selfReport": false
+    },
+    {
+      "item": "u1",
+      "claim": "metatrain 2026.5 が2026年12月22日に公開。experimental.lorem追加、PETの近接数を学習中に変更、SPACEの新目標へのファインチューニング、PETのfloat32でのNaN力の修正、Python 3.11以上が必須",
+      "values": [
+        "2026-12-22",
+        "2026.5",
+        "32",
+        "3.11"
+      ],
+      "source": "https://metatrain.readthedocs.io/en/latest/dev-docs/changelog.html",
+      "evidence": "変更履歴の Version 2026.5 (2026-12-22) の Added／Fixed／Changed。PyPIでも2026-12-22（UTC）にアップロード",
+      "selfReport": false
+    }
+  ]
+}

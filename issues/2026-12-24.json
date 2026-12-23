@@ -1,0 +1,146 @@
+{
+  "id": "2026-12-24",
+  "title": "第13号　Anthropic、Claude Opus 5.6を公開　社内の計算材料科学ベンチマークで前版の33から46に",
+  "period": "2026年12月22日〜24日",
+  "published": "2026-12-24",
+  "editorNote": "Anthropicは12月21日（米国時間）にClaude Opus 5.6とSonnet 5.6を出し、Opus 5.6にはLLMの事前学習の研究を前の版に回す仕組みを入れました。同じ日に米下院はAI半導体の輸出管理を強める法案を331対0で可決し、翌22日にはMistralが科学研究のチームMistral Discoveryを発表しています。",
+  "leadId": "a1",
+  "items": [
+    {
+      "id": "a1",
+      "cat": "環境・ツール",
+      "date": "2026-12-21",
+      "title": "Anthropic、Claude Opus 5.6を公開　社内の計算材料科学ベンチマークで前版の33から46に",
+      "summary": "Anthropicは12月21日（米国時間）、Claude Opus 5.6とSonnet 5.6を公開しました。料金は前の版と同じで、Opus 5.6は100万トークンあたり入力4ドル、出力20ドルです。同社の社内ベンチマーク「計算材料科学」では、思考の度合いをMediumにそろえるとOpus 5.6が46で、Opus 5.5の33から上がり、1課題あたりの費用は約3分の2だったと同社は発表しています。",
+      "detail": "発表はAnthropicの公式ブログで出されました。API名は claude-opus-5-6 と claude-sonnet-5-6 で、Claude Platformのほか、AWS、Google Cloud、Microsoft Foundryで使えます。有料プランではどちらも使え、無料の利用者の既定はSonnet 5.6です。Sonnet 5.6の料金は100万トークンあたり入力2ドル、出力10ドル、Opus 5.6の高速モードは入力8ドル、出力40ドルです。\n\n数字はすべて同社の発表です。計算材料科学のベンチマークは社内のものとだけ書かれていて、課題の中身や採点の方法は説明されていません。Mediumの設定では、Sonnet 5.6が37で、Sonnet 5.5のHigh設定の30を上回ったとしています。表に載っている値はOpus 5.6が56.6、Sonnet 5.6が45.5で、表の注記によれば各モデルの最も高い思考の設定での値です。この表には前の版の値がありません。他社のモデルの値はありません。科学の作業をエージェントとして行うTerminal-Bench-Science 0.1では、Opus 5.6が79.3%、Sonnet 5.6が74.9%で、GPT-6.3 Astraは78.9%、Gemini 4 Neonは70.5%、Gemini Heliumは61.0%でした。物理に絞ったベンチマークの数字は載っていません。\n\nOpus 5.6には、LLMの事前学習に関わる作業（事前学習のデータ、トークナイザー、アーキテクチャ、最適化手法、スケーリング）を見分ける分類器が入り、当てはまる依頼はOpus 5.5に回されます。同社は影響を受けるのはセッションの0.1%未満と見積もり、一般的なコーディングや従来型の機械学習の研究、ファインチューニング、強化学習は対象ではないとしています。Sonnet 5.6にはこの分類器はありません。生物学の一部の研究も、別の安全対策で以前のモデル（Opus 5.6ではOpus 5）に回されることがあります。\n\n対象の有料プランでは、12月21日から1月3日の太平洋時間午後4時まで、利用量が最大2倍になります。",
+      "sources": [
+        {
+          "name": "Anthropic：Claude Opus 5.6",
+          "url": "https://www.anthropic.com/news/claude-opus-5-6",
+          "type": "primary"
+        },
+        {
+          "name": "TechCrunch：Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+          "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+          "type": "news"
+        }
+      ],
+      "visual": {
+        "type": "bars",
+        "title": "社内の計算材料科学ベンチマーク（Medium設定）で、Opus 5.6は46、前版は33（同社の発表）",
+        "unit": "",
+        "highlight": 0,
+        "items": [
+          {
+            "label": "Claude Opus 5.6",
+            "value": 46
+          },
+          {
+            "label": "Claude Opus 5.5",
+            "value": 33
+          }
+        ],
+        "note": "課題の中身と採点方法は発表に記載なし"
+      },
+      "access": {
+        "weights": "未確認"
+      },
+      "resources": "Claude Platform、AWS、Google Cloud、Microsoft FoundryのAPIなどで利用（Opus 5.6は入力100万トークンあたり4ドル、出力20ドル）"
+    },
+    {
+      "id": "a2",
+      "cat": "AI×模型計算",
+      "date": "2026-12-23",
+      "title": "テンソルネットワークの変分モンテカルロをGPU向けに書き直し、AIエージェントがCUDA C++への移植を手伝う　1回の更新が8.8倍速く",
+      "summary": "Tao Xiang氏、Yantao Wu氏らは、テンソルネットワーク状態の変分モンテカルロ法をGPUで速く回すためのPythonでの書き方と、AIエージェントにCUDA C++へ移植・調整させる流れをまとめた論文をarXivに出しました（査読前）。8×8のホフスタッター・ハバード模型の基底状態の最適化では、以前の報告より1回の更新にかかる時間が8.8分の1になったとしています。",
+      "detail": "テンソルネットワーク状態を変分モンテカルロ法で最適化するやり方は、2次元の強相関の格子模型を調べる方法の一つです。著者らは、Pythonのレベルで工夫するだけでGPUの効率を大きく上げられる書き方を整理し、さらにAIエージェントがその実装をCUDA C++に移して調整するのを助けられることを示しました。\n\n要旨によると、以前に報告された計算と比べて、1回の更新にかかる実時間は、8×8のホフスタッター・ハバード模型の基底状態の最適化で8.8分の1、12×12のボソンの分数チャーン絶縁体の実時間発展で8.1分の1になりました。比べた相手は「以前に報告された計算」とだけ書かれています。さらに、J2/J1 = 0.5のスピン1/2のJ1-J2ハイゼンベルク模型を開いた境界条件で、8×8と16×16の格子で計算しました。\n\nここに書いた内容と日付は、arXivの新着一覧（cond-mat.str-el、12月23日分）に載った要旨に基づきます。投稿日と論文ページそのものは、こちらで開けず確かめられていません。AIエージェントの種類や、どこまでを人が手直ししたか、コードの公開、使ったGPUは、要旨からは分かりません。",
+      "sources": [
+        {
+          "name": "arXiv：GPU Infrastructure for Variational Monte Carlo of Tensor Network States（2612.36677）",
+          "url": "https://arxiv.org/abs/2612.36677",
+          "type": "primary"
+        },
+        {
+          "name": "arXiv：cond-mat.str-el 新着一覧（2026年12月23日分）",
+          "url": "https://arxiv.org/list/cond-mat.str-el/new",
+          "type": "primary"
+        }
+      ],
+      "visual": {
+        "type": "stats",
+        "headline": "以前の報告と比べ、1回の更新にかかる時間が8.8分の1に（著者らの報告）",
+        "items": [
+          {
+            "value": "8.8倍",
+            "label": "8×8ホフスタッター・ハバード模型の基底状態最適化",
+            "note": "以前に報告された計算との比較"
+          },
+          {
+            "value": "8.1倍",
+            "label": "12×12の分数チャーン絶縁体の実時間発展"
+          }
+        ]
+      },
+      "access": {
+        "code": "未確認"
+      },
+      "resources": "本文を確認できず未確認（要旨に記載なし）"
+    },
+    {
+      "id": "a3",
+      "cat": "AIの大きな動き",
+      "date": "2026-12-22",
+      "title": "Mistral、科学研究のチーム「Mistral Discovery」を発表　量子物質の計算ツールも対象に",
+      "summary": "フランスのMistral AIは12月22日、科学の発見に取り組む研究チームMistral Discoveryを発表しました。科学者は約12人で、CNRS、INRIA、CERN、ASML、Samsungなどと組みます。物理では量子物質や、物性を予測する計算ツール、シミュレーション手法を挙げ、手法やデータセット、推論の過程を公開するとしています。",
+      "detail": "発表によると、チームはすでに数か月前から活動していて、来年にかけて大きく増やす予定です。目的は二つで、社内外の科学者と研究を進めることと、難しい科学の問題を通してオープンなモデルや科学者向けのツールを作ることです。\n\n対象の分野として、物理では量子物質とその性質を予測する計算ツール、物理を踏まえたトランスフォーマー、統計物理、量子シミュレーターを挙げています。新しいシミュレーション手法の応用先としては、クリーンエネルギー、化学工学、創薬を挙げています。数学ではCNRS、INRIAや数学者と作る公開の数学データセットを用意しています。CERNとは、LHCの衝突を模擬した数十億件のデータでモデルを学習する意向を示しています。\n\n同社の発表では、2026年の国際数学オリンピックの問題で、Mistral 5 FlashとClaude Fable 5がともに42点満点を取り、費用はFlashが1ドル未満、Claudeが51ドルでした。12月5日のパトナム数学競技会の問題では、同社の2つのモデルがいずれも12問中11問を解いたとしています。いずれも同社による評価で、外部の検証は示されていません。\n\n化学、材料科学、物理学、数学、生物学などの専門家や、量子物理の研究者、計算化学・材料科学のリーダー、研究インターンを募集しています。",
+      "sources": [
+        {
+          "name": "Mistral AI：Mistral Discovery",
+          "url": "https://mistral.ai/news/mistral-discovery/",
+          "type": "primary"
+        }
+      ]
+    },
+    {
+      "id": "a4",
+      "cat": "政策・資金",
+      "date": "2026-12-21",
+      "title": "米下院、AI半導体の輸出管理を強める法案を331対0で可決　輸出品に所在確認の仕組みを義務づけ",
+      "summary": "米下院は12月21日（米国時間）、AI半導体の輸出管理を強める98ページの法案を331対0で可決しました。上院はすでに全会一致で可決していて、法案はトランプ大統領の署名に回ります。輸出するAI半導体に所在を確かめる仕組みなどを求め、NvidiaのBlackwellの上位品の中国への販売を禁じる内容です。",
+      "detail": "AP通信の報道によると、採決は新しい議会が1月3日に始まる前、下院が開かれる最後の日とみられていた月曜日に行われました。上院は珍しい週末の審議で全会一致で可決していました。\n\n法案は、輸出するAI半導体に所在の確認など転用を防ぐ仕組みを付けることを求めます。輸出管理の違反に対する罰則を重くし、時効を延ばします。半導体の製造装置などが懸念国に渡らないよう、連邦政府の機関に同盟国との連携を強めることも求めます。特定の半導体の中国への販売を認めたときは議会に知らせることを政府に義務づけ、NvidiaのBlackwellの上位品の中国への販売を禁じます。\n\n記事は、Nvidiaをめぐる調査や議会の公聴会を受けて議会が動いたと伝えています。ラトニック商務長官は12月17日に上院の委員会に出席していました。大統領が署名するかどうか、いつ施行されるかは、記事の時点では決まっていません。",
+      "sources": [
+        {
+          "name": "AP通信（KTAR掲載）：House passes bill to tighten AI export controls in aftermath of Nvidia hearings",
+          "url": "https://ktar.com/national-news/house-passes-bill-to-tighten-ai-export-controls-in-aftermath-of-nvidia-hearings",
+          "type": "news"
+        }
+      ],
+      "visual": {
+        "type": "stats",
+        "headline": "下院の採決は反対ゼロ。上院も全会一致で、大統領の署名を待つ",
+        "items": [
+          {
+            "value": "331対0",
+            "label": "下院の採決",
+            "note": "上院は全会一致"
+          }
+        ]
+      }
+    }
+  ],
+  "updates": [
+    {
+      "id": "u1",
+      "name": "metatrain 2026.5",
+      "date": "2026-12-22",
+      "text": "機械学習ポテンシャルなどを学習するツール。新しい構造experimental.lorem、PETの近接数を学習中に変える機能、SPACEモデルの新しい目標へのファインチューニングなどを加え、PETのfloat32で力がNaNになる問題などを直した（Python 3.11以上が必須に）。",
+      "sources": [
+        {
+          "name": "metatrain 変更履歴",
+          "url": "https://metatrain.readthedocs.io/en/latest/dev-docs/changelog.html",
+          "type": "primary"
+        }
+      ]
+    }
+  ]
+}
