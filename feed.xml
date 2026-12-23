@@ -13,6 +13,19 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>第13号　Anthropic、Claude Opus 5.6を公開　社内の計算材料科学ベンチマークで前版の33から46に</title>
+      <description>Anthropicは12月21日（米国時間）にClaude Opus 5.6とSonnet 5.6を出し、Opus 5.6にはLLMの事前学習の研究を前の版に回す仕組みを入れました。同じ日に米下院はAI半導体の輸出管理を強める法案を331対0で可決し、翌22日にはMistralが科学研究のチームMistral Discoveryを発表しています。
+
+記事一覧: https://snvielfalt.github.io/ai-news-board/#2026-12-24
+音声：VOICEVOX:四国めたん、VOICEVOX:ずんだもん</description>
+      <link>https://snvielfalt.github.io/ai-news-board/#2026-12-24</link>
+      <guid isPermaLink="false">2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 07:00:00 +0900</pubDate>
+      <enclosure url="https://snvielfalt.github.io/ai-news-board/audio/2026-12-24.mp3" length="1343976" type="audio/mpeg"/>
+      <itunes:duration>168</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>第12号　OpenAI、Codexが研究中に下した設計判断を研究者がどこまで把握しているか調査　重要度が最も高い判断でも正答は51%</title>
       <description>OpenAIは12月18日、社内の研究でCodexが実験の中身を変える判断をどれだけ下し、研究者がそれに気づけているかを調べた報告を出しました。同じ日に米商務省は先端半導体の転用などを理由に47の団体を輸出規制リストに加え、日本のUbitus KKも対象になっています。
 
