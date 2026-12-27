@@ -1,0 +1,225 @@
+{
+  "issue": "2026-12-28",
+  "checkedAt": "2026-12-28",
+  "claims": [
+    {
+      "item": "a1",
+      "claim": "2027年度予算案を2026年12月25日に閣議決定。一般会計の総額151兆6587億円で過去最大",
+      "values": [
+        "2026-12-25",
+        "2027",
+        "12",
+        "25",
+        "151",
+        "6587"
+      ],
+      "source": "https://news.web.nhk/newsweb/na/nd-20261225de97287",
+      "evidence": "NHKの記事（12月25日）の見出しと冒頭（25日の閣議で決定、総額151兆6587億円、過去最大）",
+      "selfReport": false
+    },
+    {
+      "item": "a1",
+      "claim": "文部科学省予算（案）8兆595億円、2026年度5兆8,809億円より37.0%多い。うち新たな特別会計2,228億円。科学技術予算1兆9,953億円（2026年度9,863億円）",
+      "values": [
+        "8",
+        "595",
+        "5",
+        "8,809",
+        "37.0",
+        "2,228",
+        "1",
+        "9,953",
+        "9,863",
+        "2026"
+      ],
+      "source": "https://www.mext.go.jp/content/20261215-ope_dev02-000051778_1.pdf",
+      "evidence": "予算（案）のポイント p.1–2の総表（80,595億円、前年度58,809億円、+37.0%、新たな特別会計2,228億円）とp.7の科学技術予算",
+      "selfReport": false
+    },
+    {
+      "item": "a1",
+      "claim": "AI for Science関連 2,640億円（2026年度563億円）。うち投資枠1,569億円、新しい特別会計317億円",
+      "values": [
+        "2,640",
+        "563",
+        "1,569",
+        "317"
+      ],
+      "source": "https://www.mext.go.jp/content/20261215-ope_dev02-000051778_1.pdf",
+      "evidence": "AI for Scienceの頁の見出し（令和9年度予算額（案）2,640億円、前年度予算額563億円、投資枠1,569億円、新たな特別会計317億円）",
+      "selfReport": false
+    },
+    {
+      "item": "a1",
+      "claim": "AI for Science関連の2,640億円は2026年度の約4.7倍",
+      "values": [
+        "4.7"
+      ],
+      "source": "https://www.mext.go.jp/content/20261215-ope_dev02-000051778_1.pdf",
+      "evidence": "計算：2640÷563＝4.69 → 約4.7倍（前年度予算額との比較）",
+      "selfReport": false
+    },
+    {
+      "item": "a1",
+      "claim": "科研費 3,898億円（2026年度2,479億円）",
+      "values": [
+        "3,898",
+        "2,479"
+      ],
+      "source": "https://www.mext.go.jp/content/20261215-ope_dev02-000051778_1.pdf",
+      "evidence": "科研費の頁（令和9年度予算（案）3,898億円、前年度予算額2,479億円）",
+      "selfReport": false
+    },
+    {
+      "item": "a1",
+      "claim": "AI駆動型研究開発及びAI基盤技術の研究開発の推進951億円（137億円）、その内訳に富岳の次のフラッグシップシステム279億円（10億円）と富岳・HPCI運営198億円（167億円）。SPReAD111億円（前年度額の記載なし）",
+      "values": [
+        "951",
+        "137",
+        "198",
+        "167",
+        "279",
+        "10",
+        "111"
+      ],
+      "source": "https://www.mext.go.jp/content/20261215-ope_dev02-000051778_1.pdf",
+      "evidence": "AI for Science関連の内訳（後半の頁）。富岳・HPCIは19,845百万円（16,703百万円）、次世代は27,909百万円（1,008百万円）とも記載",
+      "selfReport": false
+    },
+    {
+      "item": "a1",
+      "claim": "財務省資料：科研費は2026年度当初予算より1,419億円増。投資枠995億円を含め総額3,898億円",
+      "values": [
+        "1,419",
+        "995",
+        "3,898"
+      ],
+      "source": "https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2027/seifuan2027/01.pdf",
+      "evidence": "令和9年度予算のポイントの教育・科学技術の節（科研費＋1,419億円、投資枠995億円、通常分と合わせ3,898億円）",
+      "selfReport": false
+    },
+    {
+      "item": "a2",
+      "claim": "Jiefeng Ye氏らのE(3)等変GNNで結晶構造から原子の磁気モーメントを予測。Materials Projectで自己教師あり事前学習、MAGNDATA約2,500構造で微調整。arXiv 12月24日の新着、投稿は12月23日",
+      "values": [
+        "2026-12-24",
+        "3",
+        "2,500",
+        "12",
+        "24",
+        "2612.38605"
+      ],
+      "source": "https://arxiv.org/list/cond-mat.mtrl-sci/new",
+      "evidence": "cond-mat.mtrl-sci新着一覧（Thursday, 24 December 2026）の2612.38605の要旨とコメント欄（v1は12月23日投稿）",
+      "selfReport": true
+    },
+    {
+      "item": "a2",
+      "claim": "公開状況：コード・重みの公開は要旨・コメント欄に記載なしのため未確認。必要な環境も要旨に記載なし",
+      "values": [],
+      "source": "https://arxiv.org/list/cond-mat.mtrl-sci/new",
+      "evidence": "新着一覧の2612.38605の要旨とコメント欄に、コードのリンクや計算機の記載がない",
+      "selfReport": false
+    },
+    {
+      "item": "a3",
+      "claim": "Hart氏とReith氏、2種の汎用MLIPで2元164系と3〜5元1,100系、各約7万の規則セル、合計約9,000万セルを計算。小さなSQSの学習外合金での誤差は生成エネルギーの標準偏差の0.02〜0.13倍（x=1/8〜7/8）",
+      "values": [
+        "2026-12-24",
+        "2",
+        "164",
+        "3",
+        "5",
+        "1,100",
+        "7",
+        "9,000",
+        "0.02",
+        "0.13",
+        "1",
+        "8",
+        "7",
+        "2612.37977",
+        "12",
+        "24"
+      ],
+      "source": "https://arxiv.org/list/cond-mat.mtrl-sci/new",
+      "evidence": "cond-mat.mtrl-sci新着一覧（12月24日分）の2612.37977の要旨（about 70,000 ordered cells, 164 binary, 1,100 ternary–quinary, nearly 90 million, 0.02–0.13 standard deviations）",
+      "selfReport": true
+    },
+    {
+      "item": "a3",
+      "claim": "公開状況：構造ファイル（データ）はGitHub（sqs-ssos-cells）で公開と著者がコメント欄に記載。コードは未確認。必要な環境は要旨に記載なし",
+      "values": [],
+      "source": "https://arxiv.org/list/cond-mat.mtrl-sci/new",
+      "evidence": "2612.37977のコメント欄（27 pages, 9 figures, Submitted to Physical Review Materials、構造ファイルはGitHubのsqs-ssos-cells）",
+      "selfReport": false
+    },
+    {
+      "item": "a4",
+      "claim": "トランプ大統領が2026年12月24日（米国時間）、NBCの電話取材で輸出管理近代化法案に署名すると表明",
+      "values": [
+        "2026-12-24",
+        "12",
+        "24"
+      ],
+      "source": "https://www.axios.com/2026/12/24/trump-chip-export-control-veto-nvidia",
+      "evidence": "Axios（Dec 24, 2026）の冒頭（Thursday told NBC News he will sign）",
+      "selfReport": false
+    },
+    {
+      "item": "a4",
+      "claim": "大統領は月曜日に法案を受け取り、1月1日までに判断。罰金上限30万ドル→120万ドル、時効10年。中国外務省の郭嘉昆報道官が木曜日（12月24日）に断固とした対抗措置を警告。米中は貿易休戦を6か月延長で合意（合意日は記事内で水曜と木曜が食い違う）",
+      "values": [
+        "1",
+        "30",
+        "120",
+        "10",
+        "12",
+        "24",
+        "6",
+        "25"
+      ],
+      "source": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know",
+      "evidence": "Al Jazeera（25 Dec 2026、ロイター含む）の各段落。記事の木曜＝12月24日。休戦延長の日付は on Wednesday と extended on Thursday の両方の記述あり。記事の日付は2026年12月25日（各報道はAxios・ABCが12月24日、Al Jazeeraが25日）",
+      "selfReport": false
+    },
+    {
+      "item": "a4",
+      "claim": "法案は半導体を「制限」（Blackwell上位品、中国企業向け許可不可）と「対象」（H200、議会に15日前通知で許可可）に分け、クラウド経由の貸し出しの取り締まり、海外向けAIデータセンター半導体の追跡を求める。上院・下院とも全会一致",
+      "values": [
+        "15",
+        "2"
+      ],
+      "source": "https://abcnews.com/Politics/trump-hell-sign-chip-export-control-bill-congress/story?id=139175009",
+      "evidence": "ABC News（Dec 24, 2026）の法案内容の段落",
+      "selfReport": false
+    },
+    {
+      "item": "a5",
+      "claim": "Abdelmaqsoud氏とGadelrab氏、汎用MLIP4種でAl–Ge、Al–Si状態図とAl–Ge–Si3元共晶の谷を計算。PBE学習は融点・共晶温度を低く見積もり、r²SCAN学習で誤差が大きく減少。Computational Materials Science 278巻（2027）115348に受理",
+      "values": [
+        "2026-12-24",
+        "4",
+        "2",
+        "3",
+        "278",
+        "2027",
+        "115348",
+        "2612.38088",
+        "12",
+        "24"
+      ],
+      "source": "https://arxiv.org/list/cond-mat.mtrl-sci/new",
+      "evidence": "cond-mat.mtrl-sci新着一覧（12月24日分）の2612.38088の要旨とコメント欄・journal ref",
+      "selfReport": true
+    },
+    {
+      "item": "a5",
+      "claim": "公開状況：コードの公開は要旨・コメント欄に記載なしで未確認。必要な環境も要旨に記載なし",
+      "values": [],
+      "source": "https://arxiv.org/list/cond-mat.mtrl-sci/new",
+      "evidence": "2612.38088の要旨とコメント欄にコード・計算機の記載がない",
+      "selfReport": false
+    }
+  ]
+}
