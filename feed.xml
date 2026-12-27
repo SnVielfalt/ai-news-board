@@ -13,6 +13,19 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>第14号　政府の2027年度予算案、AI for Scienceに2,640億円　科研費は3,898億円</title>
+      <description>政府は12月25日に2027年度予算案を閣議決定し、文部科学省の資料ではAI for Science関連が2,640億円、科研費が3,898億円になりました。arXivでは、結晶構造だけから磁気構造を予測するグラフニューラルネットワークや、汎用の機械学習ポテンシャルで約9,000万の規則構造のエネルギーを計算した研究が出ています。
+
+記事一覧: https://snvielfalt.github.io/ai-news-board/#2026-12-28
+音声：VOICEVOX:四国めたん、VOICEVOX:ずんだもん</description>
+      <link>https://snvielfalt.github.io/ai-news-board/#2026-12-28</link>
+      <guid isPermaLink="false">2026-12-28</guid>
+      <pubDate>Mon, 28 Dec 2026 07:00:00 +0900</pubDate>
+      <enclosure url="https://snvielfalt.github.io/ai-news-board/audio/2026-12-28.mp3" length="1473975" type="audio/mpeg"/>
+      <itunes:duration>184</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>第13号　Anthropic、Claude Opus 5.6を公開　社内の計算材料科学ベンチマークで前版の33から46に</title>
       <description>Anthropicは12月21日（米国時間）にClaude Opus 5.6とSonnet 5.6を出し、Opus 5.6にはLLMの事前学習の研究を前の版に回す仕組みを入れました。同じ日に米下院はAI半導体の輸出管理を強める法案を331対0で可決し、翌22日にはMistralが科学研究のチームMistral Discoveryを発表しています。
 
