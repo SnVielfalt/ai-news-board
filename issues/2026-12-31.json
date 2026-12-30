@@ -1,0 +1,129 @@
+{
+  "id": "2026-12-31",
+  "title": "第15号　グーグル、Gemini 4のモデル2種のコードを盗まれたとSECに開示",
+  "period": "2026年12月29日〜31日",
+  "published": "2026-12-31",
+  "editorNote": "Alphabetは12月29日、Gemini 4のモデル2種のコードが12月24〜25日にテスト環境から盗まれたと米証券取引委員会に開示しました。米国では、トランプ大統領が署名しないとした半導体の輸出管理法が1月1日に発効する見込みで、下院の委員会は2月9日にAI企業5社のトップを招く公聴会を予定しています。",
+  "leadId": "a1",
+  "items": [
+    {
+      "id": "a1",
+      "cat": "AIの大きな動き",
+      "date": "2026-12-29",
+      "title": "グーグル、テスト環境に侵入されGemini 4のモデル2種のコードを盗まれたと開示",
+      "summary": "Alphabetは12月29日（米国時間）に米証券取引委員会（SEC）へ出した書類で、12月24日と25日に、Gemini 4 HydrogenとGemini 4 Carbonのコードが攻撃者に複製されたと明らかにしました。従業員の認証情報に関わる弱点を突かれ、Geminiのモデルを置いた独立したクラウドのテスト環境に入られたとしています。",
+      "detail": "開示は、重大なサイバーセキュリティ事案を報告するForm 8-KのItem 1.05として出されました。書類によると、侵入されたのはGeminiのモデルを置く単独のクラウドのテスト環境で、攻撃者は従業員の認証情報に関わる弱点を使い、一般に提供されている2つのモデルのコードを複製しました。\n\n同社の説明では、グーグルのセキュリティチームは攻撃者のアクセスを遮断しました。モデルの改ざん、内部者の関与、顧客・利用者・学習データへの不正アクセスの兆候はないこと、まだ公開していない次世代のモデルを含め、ほかのモデルに攻撃者が触れた形跡もないこと、製品と業務は通常どおり動いていることも書かれています。捜査機関と協力して攻撃者の特定を進めています。\n\nBleepingComputerによると、グーグルは、自社や他のAI企業のモデルにアクセスしたり、蒸留したり、盗んだりしようとする試みが繰り返されているとブログで説明し、自動検知や蒸留対策などの防御策を挙げています。\n\n弱点の具体的な内容、盗まれた「コード」にモデルの重みが含まれるかどうか、攻撃者が誰かは、書類と報道からは分かりません。",
+      "sources": [
+        {
+          "name": "Alphabet：Form 8-K（2026年12月29日提出、Item 1.05）",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001652044/000165204426000091/goog-20261224.htm",
+          "type": "primary"
+        },
+        {
+          "name": "BleepingComputer：Google confirms hackers stole Gemini 4 AI model code in breach",
+          "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+          "type": "news"
+        },
+        {
+          "name": "Yahoo Finance：Google says hacker stole code from 2 Gemini AI models",
+          "url": "https://finance.yahoo.com/technology/article/google-says-hacker-stole-code-from-2-gemini-ai-models-144350942.html",
+          "type": "news"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "cat": "AI×第一原理計算",
+      "date": "2026-12-25",
+      "title": "グラフニューラルネット11個で非線形光学結晶を探索、非中心対称の67,619構造から23候補",
+      "summary": "Yomn Alkabakibi氏、Abudukadi Tudi氏、Artem R. Oganov氏は、2次の非線形光学（NLO）材料をグラフニューラルネットワークでふるい分け、第一原理計算で確かめる研究をarXivに出しました（査読前）。Alexandriaデータベースの安定な非中心対称構造67,619個から、赤外・紫外の有望な候補23個を挙げています。",
+      "detail": "著者らは、粉末の第2高調波の強さを表すKurtz–Perry係数を予測するALIGNNモデルを11個用意し、アンサンブルとして使いました。11個の予測のばらつきを、予測の確からしさの目安にしています。Alexandriaの安定な非中心対称構造67,619個を立方晶とそれ以外に分け、予測した係数とバンドギャップのパレート前線を作りました。既知のNLO結晶であるCdGeAs₂、LiB₃O₅、Ga₄PbS₇は前線上に現れ、予測値は実測に近かったとしています。\n\n前線上の物質を第一原理計算で確かめ、23個を赤外・紫外の有望な候補としました。例として、Na₂HfWN₄（HSE06のバンドギャップ3.79 eV、係数はAgGaS₂の0.76倍）、Be(GaS₂)₂（3.00 eV、1.17倍）、In₂HgTe₄とCd(Ga₃Te₅)₂（1.39 eVと1.31 eV、11.9倍と8.6倍）、Na₃NbOF₆（6.07 eV、KDPの1.2倍）を挙げています。要旨には、合成や測定の記述はありません。\n\n内容は、arXivのcond-matの12月25日（米国時間）の新着一覧に載った要旨（2612.41232）に基づきます。学習データの量、コードの公開、計算に使った機材は要旨に書かれておらず、論文ページそのものはこちらで開けていません。",
+      "sources": [
+        {
+          "name": "arXiv：cond-mat 新着一覧（2026年12月25日分）、2612.41232「Discovery of Novel Second-Order Nonlinear Optical Materials via Ensemble Graph Neural Networks and First-Principles Calculations」",
+          "url": "https://www.arxiv.org/list/cond-mat/new",
+          "type": "primary"
+        }
+      ],
+      "visual": {
+        "type": "stats",
+        "headline": "安定な非中心対称構造67,619個をふるい分け、第一原理計算で23個を有望と判断（著者らの報告）",
+        "items": [
+          {
+            "value": "23個",
+            "label": "第一原理計算で確かめた有望候補"
+          },
+          {
+            "value": "67,619個",
+            "label": "ふるい分けた構造（Alexandria）"
+          },
+          {
+            "value": "11.9倍",
+            "label": "In₂HgTe₄の係数",
+            "note": "AgGaS₂との比"
+          }
+        ]
+      },
+      "access": {
+        "code": "未確認",
+        "weights": "未確認"
+      },
+      "resources": "要旨に記載なし（本文は未確認）"
+    },
+    {
+      "id": "a3",
+      "cat": "政策・資金",
+      "date": "2026-12-27",
+      "title": "トランプ大統領、半導体の輸出管理法に署名せず　署名のないまま1月1日に発効へ",
+      "summary": "トランプ大統領は12月27日（米国時間）、自身のSNSで、議会が全会一致で可決した2026年輸出管理近代化法に署名しないと書きました。AP通信によると、法律は署名がないまま1月1日に発効します。数日前には署名する考えを示していた法案です。",
+      "detail": "AP通信によると、大統領は投稿で、この法律は必要がなく、中国との関係を大きく損なうと述べ、輸出管理を「ばかげている」としながらも、成立は妨げないとしました。中国が小麦や大豆などの米国産農産物を買う約束をやめたのも、この法案のせいだとしています。その3日前の12月24日（木）には、署名する意向を示していました。\n\n法律は、輸出した半導体が不正に横流しされないよう位置を確かめる技術などを求め、輸出管理違反の罰則を重くし、半導体製造装置を特定の国に渡さないよう同盟国との連携を強めます。特定の半導体の中国向け販売を認めるときは議会に知らせることを求め、Nvidiaの上位のBlackwellの中国向け販売を禁じます。\n\nラトニック商務長官は、半導体の追跡を強める規則を政権が準備していると述べています。中国政府は報復を警告し、抗議しています。",
+      "sources": [
+        {
+          "name": "AP通信（WRAL掲載）：Trump says he won't sign chips export control bill but it can become law without him",
+          "url": "https://www.wral.com/news/ap/c71d4-trump-says-he-won-t-sign-chips-export-control-bill-but-it-can-become-law-without-him/",
+          "type": "news"
+        },
+        {
+          "name": "AP通信（Spectrum News掲載）：Chip export controls to become law without Trump signature",
+          "url": "https://spectrumlocalnews.com/snplus/politics/2026/12/28/chip-export-controls-to-become-law-without-trump-signature",
+          "type": "news"
+        }
+      ]
+    },
+    {
+      "id": "a4",
+      "cat": "政策・資金",
+      "date": "2026-12-29",
+      "title": "米下院エネルギー・商業委員会、2月9日にAI企業5社のトップから話を聞く公聴会",
+      "summary": "次の議会で同委員会の委員長になる民主党のフランク・パローン議員は12月29日（米国時間）、2月9日にOpenAIのサム・アルトマン氏、Anthropicのダリオ・アモデイ氏、グーグルのスンダー・ピチャイ氏、SpaceXのイーロン・マスク氏、メタのマーク・ザッカーバーグ氏が証言すると発表しました。テーマはAIの安全性です。",
+      "detail": "Daily Callerによると、パローン議員は声明で、2月9日に米国の最先端AI企業のトップから直接話を聞くと述べました。Axiosも同じ内容を報じています。退任する共和党のブレット・ガスリー委員長は、AIは引き続き議会が向き合う最重要の技術課題だと述べています。\n\n同紙の取材に対し、5社はすぐには回答しておらず、各社が出席を確約したかどうかは記事からは分かりません。パローン議員は12月16日の発表で、AI企業のトップを招く公聴会の計画を明らかにしており、12月14日にはパローン、ガスリー両議員の共同声明が出ていたと同紙は伝えています。記事には、公聴会の具体的な議題は書かれていません。",
+      "sources": [
+        {
+          "name": "The Daily Caller：Biggest Names In Big Tech To Testify Together In Front Of Congress",
+          "url": "https://dailycaller.com/2026/12/29/big-tech-ai-ceos-testify-congress-frank-pallone-amodei-altman-musk/",
+          "type": "news"
+        }
+      ]
+    }
+  ],
+  "updates": [
+    {
+      "id": "u1",
+      "name": "DeePMD-kit 3.2.2",
+      "date": "2026-12-30",
+      "text": "pt_exptバックエンドでのDPA4長距離モデルへの対応、ASEでの磁気モーメントの緩和、スピンを扱う機能へのsoc／non-socの別名の追加、LAMMPSでの推論の高速化などが入りました（リリースノートより）。",
+      "sources": [
+        {
+          "name": "PyPI：deepmd-kit 3.2.2",
+          "url": "https://pypi.org/project/deepmd-kit/3.2.2/",
+          "type": "primary"
+        },
+        {
+          "name": "Safety DB：deepmd-kit changelog（GitHubのリリースノートの転載）",
+          "url": "https://data.safetycli.com/packages/pypi/deepmd-kit/changelog",
+          "type": "aggregator"
+        }
+      ]
+    }
+  ]
+}

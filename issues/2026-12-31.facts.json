@@ -1,0 +1,142 @@
+{
+  "issue": "2026-12-31",
+  "checkedAt": "2026-12-31",
+  "claims": [
+    {
+      "item": "a1",
+      "claim": "Alphabetが2026年12月29日に提出したForm 8-KのItem 1.05で開示。報告日（最初の事象の日）は12月24日",
+      "values": ["2026-12-29", "29", "8", "1.05", "2026-12-24"],
+      "source": "https://www.sec.gov/Archives/edgar/data/0001652044/000165204426000091/goog-20261224.htm",
+      "evidence": "8-Kの表紙（Date of report: December 24, 2026、提出日December 29, 2026）とItem 1.05 Material Cybersecurity Incidents",
+      "selfReport": false
+    },
+    {
+      "item": "a1",
+      "claim": "12月24日と25日に、Geminiのモデルを置く独立したクラウドのテスト環境に侵入され、従業員の認証情報に関わる弱点を突かれて、一般提供されている2つのモデル Gemini 4 Hydrogen と Gemini 4 Carbon のコードが複製された",
+      "values": ["24", "25", "4", "2"],
+      "source": "https://www.sec.gov/Archives/edgar/data/0001652044/000165204426000091/goog-20261224.htm",
+      "evidence": "Item 1.05の第1段落（standalone cloud testing environment、employee's credential、copied code from two widely available model versions, Gemini 4 Hydrogen and Gemini 4 Carbon）",
+      "selfReport": false
+    },
+    {
+      "item": "a1",
+      "claim": "アクセスを遮断。改ざん・内部者関与・顧客/利用者/学習データへの不正アクセスの兆候なし、未公開の次世代を含むほかのモデルへの形跡なし、業務は通常どおり、捜査機関と協力（同社の説明）",
+      "values": [],
+      "source": "https://www.sec.gov/Archives/edgar/data/0001652044/000165204426000091/goog-20261224.htm",
+      "evidence": "Item 1.05の第2段落",
+      "selfReport": true
+    },
+    {
+      "item": "a1",
+      "claim": "グーグルはブログで、モデルへのアクセス・蒸留・窃取の試みが繰り返されていると説明し、自動検知や蒸留対策などを挙げた。弱点の詳細や重みの有無は不明",
+      "values": [],
+      "source": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+      "evidence": "BleepingComputer記事（2026年12月29日）の後半、Googleのブログの説明。記事は重みが含まれるかを明らかにしていない",
+      "selfReport": false
+    },
+    {
+      "item": "a1",
+      "claim": "Yahoo Financeも12月29日にAlphabetの開示として、2モデルのコードが12月24日・25日に盗まれたと報道",
+      "values": ["2026-12-29", "2", "24", "25"],
+      "source": "https://finance.yahoo.com/technology/article/google-says-hacker-stole-code-from-2-gemini-ai-models-144350942.html",
+      "evidence": "Yahoo Finance（Rani Molla、2026年12月29日）本文",
+      "selfReport": false
+    },
+    {
+      "item": "a2",
+      "claim": "Alkabakibi、Tudi、Oganovの3氏の論文 2612.41232。arXiv cond-matの2026年12月25日分の新着一覧に掲載（査読前）",
+      "values": ["2026-12-25", "2612.41232", "25"],
+      "source": "https://www.arxiv.org/list/cond-mat/new",
+      "evidence": "新着一覧（Fri, 25 Dec 2026）の新規投稿欄、2612.41232の著者・題名。コメント欄に学術誌の情報なし",
+      "selfReport": false
+    },
+    {
+      "item": "a2",
+      "claim": "Kurtz–Perry係数を予測するALIGNNモデル11個のアンサンブルで、Alexandriaの安定な非中心対称構造67,619個を立方晶とそれ以外に分けてふるい分け、係数とバンドギャップのパレート前線を作った。2次の非線形光学",
+      "values": ["11", "67,619", "2"],
+      "source": "https://www.arxiv.org/list/cond-mat/new",
+      "evidence": "2612.41232の要旨の前半（ensemble of eleven ALIGNN models、67,619 stable non-centrosymmetric structures、Pareto fronts）",
+      "selfReport": true
+    },
+    {
+      "item": "a2",
+      "claim": "第一原理計算で23個を赤外・紫外の有望な候補と確認。既知のCdGeAs₂、LiB₃O₅、Ga₄PbS₇を再現（著者らの報告）",
+      "values": ["23"],
+      "source": "https://www.arxiv.org/list/cond-mat/new",
+      "evidence": "2612.41232の要旨の後半（23 front members confirmed by first-principles）",
+      "selfReport": true
+    },
+    {
+      "item": "a2",
+      "claim": "例：Na₂HfWN₄（HSE06 3.79 eV、AgGaS₂の0.76倍）、Be(GaS₂)₂（3.00 eV、1.17倍）、In₂HgTe₄とCd(Ga₃Te₅)₂（1.39 eV・1.31 eV、11.9倍・8.6倍）、Na₃NbOF₆（6.07 eV、KDPの1.2倍）",
+      "values": ["06", "3.79", "0.76", "3.00", "1.17", "1.39", "1.31", "11.9", "8.6", "6.07", "1.2"],
+      "source": "https://www.arxiv.org/list/cond-mat/new",
+      "evidence": "2612.41232の要旨の候補物質の列挙",
+      "selfReport": true
+    },
+    {
+      "item": "a2",
+      "claim": "公開状況：要旨・コメント欄にコードやモデルの公開の記載なし（未確認）。必要な環境：要旨に記載なし",
+      "values": [],
+      "source": "https://www.arxiv.org/list/cond-mat/new",
+      "evidence": "新着一覧の2612.41232の要旨とコメント欄（21 pages, 3 figures, 3 tables）。論文ページ本体は開けていない",
+      "selfReport": false
+    },
+    {
+      "item": "a3",
+      "claim": "トランプ大統領は12月27日（日）にSNSで、2026年輸出管理近代化法に署名しないと表明。法律は署名なしで1月1日に発効。議会は全会一致で可決。12月24日（木）には署名の意向を示していた（その3日前）",
+      "values": ["2026-12-27", "27", "2026", "1", "24", "3"],
+      "source": "https://www.wral.com/news/ap/c71d4-trump-says-he-won-t-sign-chips-export-control-bill-but-it-can-become-law-without-him/",
+      "evidence": "AP記事（2026年12月27日 9:58 PM掲載）冒頭とOn Thursday he had indicated…の段落。12月27日は日曜、その前の木曜は12月24日。計算：27−24＝3日",
+      "selfReport": false
+    },
+    {
+      "item": "a3",
+      "claim": "法律の中身：位置確認技術など横流し防止、罰則強化、同盟国との製造装置での連携、中国向け販売の承認時に議会へ通知、Nvidiaの上位Blackwellの中国向け販売禁止。ラトニック長官は追跡強化の規則を準備。中国は報復を警告",
+      "values": [],
+      "source": "https://www.wral.com/news/ap/c71d4-trump-says-he-won-t-sign-chips-export-control-bill-but-it-can-become-law-without-him/",
+      "evidence": "AP記事の法案の内容の箇条と、後半のLutnick・中国の段落",
+      "selfReport": false
+    },
+    {
+      "item": "a3",
+      "claim": "署名なしで1月1日に発効（別の掲載先でも同内容）",
+      "values": ["1"],
+      "source": "https://spectrumlocalnews.com/snplus/politics/2026/12/28/chip-export-controls-to-become-law-without-trump-signature",
+      "evidence": "Spectrum News掲載のAP記事（2026年12月28日）冒頭",
+      "selfReport": false
+    },
+    {
+      "item": "a4",
+      "claim": "パローン議員（次の委員長）が12月29日に、2月9日のエネルギー・商業委員会の公聴会でアルトマン、アモデイ、ピチャイ、マスク（SpaceX）、ザッカーバーグの5社トップが証言すると発表。テーマはAIの安全性",
+      "values": ["2026-12-29", "29", "2", "9", "5"],
+      "source": "https://dailycaller.com/2026/12/29/big-tech-ai-ceos-testify-congress-frank-pallone-amodei-altman-musk/",
+      "evidence": "Daily Caller（2026年12月29日 2:22 PM ET）冒頭と声明の引用（On February 9, the Energy and Commerce Committee will hear…）",
+      "selfReport": false
+    },
+    {
+      "item": "a4",
+      "claim": "5社はすぐには回答せず。Axiosも報道。ガスリー委員長のコメント（the key technology issue＝最重要の技術課題）。パローン議員の12月16日の発表と12月14日の共同声明",
+      "values": ["16", "14"],
+      "source": "https://dailycaller.com/2026/12/29/big-tech-ai-ceos-testify-congress-frank-pallone-amodei-altman-musk/",
+      "evidence": "Daily Caller記事の後半（did not immediately respond、Axios reported、リンク先のDec. 16の発表とDec. 14の共同声明）",
+      "selfReport": false
+    },
+    {
+      "item": "u1",
+      "claim": "DeePMD-kit 3.2.2 が2026年12月30日（UTC 04:43）にPyPIで公開",
+      "values": ["2026-12-30", "3.2.2"],
+      "source": "https://pypi.org/project/deepmd-kit/3.2.2/",
+      "evidence": "PyPIのdeepmd-kit 3.2.2のファイルのアップロード時刻（2026-12-30T04:43 UTC＝日本時間12月30日13時43分）",
+      "selfReport": false
+    },
+    {
+      "item": "u1",
+      "claim": "3.2.2の変更：pt_exptバックエンドでのDPA4長距離モデルへの対応、ASEでの磁気モーメント緩和、ネイティブスピンのsoc/non-soc別名、LAMMPSでの推論の高速化",
+      "values": ["4", "3.2.2"],
+      "source": "https://data.safetycli.com/packages/pypi/deepmd-kit/changelog",
+      "evidence": "changelogの3.2.2の節（GitHubのリリースノートの転載。New features、Performanceの項）",
+      "selfReport": false
+    }
+  ]
+}

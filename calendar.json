@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-31",
   "events": [
     {
       "id": "jhpcn27",
@@ -9,6 +9,15 @@
       "note": "10時締切。受付開始は12月10日、任意の事前確認は12月21日まで",
       "url": "https://jhpcn.itc.u-tokyo.ac.jp/",
       "checked": "2026-11-30"
+    },
+    {
+      "id": "abics27",
+      "date": "2027-01-05",
+      "kind": "参加登録締切",
+      "title": "東京大学物性研究所 NML Webハンズオン「abICS講習会 ― 汎用機械学習ポテンシャルを活用した原子配置の統計熱力学計算」（1月8日）の参加申込締切",
+      "note": "17時締切。講習会は1月8日13時30分〜16時40分、オンライン。定員15名、事前申込制",
+      "url": "https://cmp-ml.issp.u-tokyo.ac.jp/2026/12/24/1-8-1330-nml-web%e3%83%8f%e3%83%b3%e3%82%ba%e3%82%aa%e3%83%b3-abics%e8%ac%9b%e7%bf%92%e4%bc%9a%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b/",
+      "checked": "2026-12-31"
     },
     {
       "id": "jps27s-ippan",
@@ -81,6 +90,15 @@
       "note": "沖縄科学技術大学院大学（OIST）。参加登録は締切済み",
       "url": "https://www.oist.jp/conference/bridging-theoretical-and-experimental-frontiers-quantum-materials",
       "checked": "2026-11-30"
+    },
+    {
+      "id": "aip-rsc27",
+      "date": "2027-01-20",
+      "kind": "締切",
+      "title": "理研AIPで開くワークショップ「Reimagining Scientific Computing: Numerical Software in the Era of Agentic AI」（2月17〜18日）の一般講演の申込締切",
+      "note": "参加登録フォームで申し込む。20分講演を5件選ぶ。会場は理研AIP（東京・日本橋）、定員約50名",
+      "url": "https://cmp-ml.issp.u-tokyo.ac.jp/2026/12/29/feb-17-18-riken-aip-reimagining-scientific-computing-numerical-software-in-the-era-of-agentic-ai/",
+      "checked": "2026-12-31"
     },
     {
       "id": "issp-lec27",
