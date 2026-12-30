@@ -13,6 +13,19 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>第15号　グーグル、Gemini 4のモデル2種のコードを盗まれたとSECに開示</title>
+      <description>Alphabetは12月29日、Gemini 4のモデル2種のコードが12月24〜25日にテスト環境から盗まれたと米証券取引委員会に開示しました。米国では、トランプ大統領が署名しないとした半導体の輸出管理法が1月1日に発効する見込みで、下院の委員会は2月9日にAI企業5社のトップを招く公聴会を予定しています。
+
+記事一覧: https://snvielfalt.github.io/ai-news-board/#2026-12-31
+音声：VOICEVOX:四国めたん、VOICEVOX:ずんだもん</description>
+      <link>https://snvielfalt.github.io/ai-news-board/#2026-12-31</link>
+      <guid isPermaLink="false">2026-12-31</guid>
+      <pubDate>Thu, 31 Dec 2026 07:00:00 +0900</pubDate>
+      <enclosure url="https://snvielfalt.github.io/ai-news-board/audio/2026-12-31.mp3" length="1305009" type="audio/mpeg"/>
+      <itunes:duration>163</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>第14号　政府の2027年度予算案、AI for Scienceに2,640億円　科研費は3,898億円</title>
       <description>政府は12月25日に2027年度予算案を閣議決定し、文部科学省の資料ではAI for Science関連が2,640億円、科研費が3,898億円になりました。arXivでは、結晶構造だけから磁気構造を予測するグラフニューラルネットワークや、汎用の機械学習ポテンシャルで約9,000万の規則構造のエネルギーを計算した研究が出ています。
 
